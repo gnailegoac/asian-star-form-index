@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
-  <meta name="description" content="从 150 张可溯源的公开活动照片，观察 50 位亚洲女明星的姿态、身体线条与动作表达。逐张查看评语、分数与出处。">
+  <meta name="description" content="查看 50 位亚洲女明星的身材比例榜。150 张公开实拍逐张标注上下身比例、肩胯比例和腰胯轮廓，并公开打分依据。">
   <title>明星身材排行榜 · 姿态志</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script type="module" src="app.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script type="module" src="app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#ranking">跳至榜单</a>
@@ -21,7 +21,7 @@
       <div class="cover-intro">
         <p class="issue"><i></i> 亚洲特辑 <span></span> 第 01 期</p>
         <h1 id="title">明星身材<br>排行榜<span class="red-dot">.</span></h1>
-        <p class="deck">从红毯到舞台，用三张照片读懂一个人的姿态、线条与动作。</p>
+        <p class="deck">每人三张公开实拍，从上下身比例、肩胯比例和腰胯轮廓看身材。</p>
         <div class="cover-stats"><span><b>50</b> 位人物</span><span><b>150</b> 张实拍</span></div>
       </div>
       <div class="covers" id="covers" aria-label="本期选照"></div>
@@ -45,22 +45,24 @@
     </section>
     <section id="method" class="method" aria-labelledby="method-heading">
       <div class="shell method-inner">
-        <div class="method-heading"><p class="eyebrow" lang="en">METHODOLOGY</p><h2 id="method-heading">评选规则</h2><p>每个人的三张照片使用同一把尺。点开人物，可以从总分一直查到单张照片的观察记录。</p></div>
+        <div class="method-heading"><p class="eyebrow" lang="en">METHODOLOGY</p><h2 id="method-heading">评选规则</h2><p>点开人物可查看三项身材指标各自依据哪几张照片。遮挡或透视使比例失真时，该项标为“无法判断”。</p></div>
         <div class="method-body">
-          <div class="criterion"><b>35<span>%</span></b><div><h3>姿态与平衡</h3><p>看肩、躯干与支撑点的关系，以及站、坐、转身时呈现的舒展感。</p></div></div>
-          <div class="criterion"><b>35<span>%</span></b><div><h3>身体线条</h3><p>看肩臂、躯干和四肢构成的延伸、曲线与方向变化。不同体型都能呈现清晰的线条。</p></div></div>
-          <div class="criterion"><b>30<span>%</span></b><div><h3>动作表达</h3><p>看手势、步幅、身体朝向或重心转移，怎样共同表达一个动作。</p></div></div>
+          <div class="criterion"><b>35<span>%</span></b><div><h3>上下身比例</h3><p>比较躯干和腿部的相对长度，本期偏好上下身均衡、下身略显修长的比例。高腰裤的裤头或拖地裙的裙摆都不能单独用来判断腿长。</p></div></div>
+          <div class="criterion"><b>35<span>%</span></b><div><h3>肩胯比例</h3><p>比较双肩与胯部的横向宽度，本期以两者接近为参照。能看清肩线、看不清胯部时，这一项留空。</p></div></div>
+          <div class="criterion"><b>30<span>%</span></b><div><h3>腰胯轮廓</h3><p>看腰部两侧如何过渡到胯部，本期以腰部适度内收、向胯部平顺展开为参照。束腰和蓬裙撑出的轮廓不能作为身体依据。</p></div></div>
           <details><summary>每张照片如何打分及计算名次？</summary>
-            <p>每项按可见依据记 0 至 4 分。0 表示画面无法观察，1 表示仅显露局部，2 表示姿势清楚但基本中性，3 表示有一处明确特征，4 表示有多处明确且相互呼应的特征。例如，侧向伸臂可为线条项提供一处依据，若躯干转向和腿部延伸也形成连贯方向，则可评为 4 分。</p>
-            <p>每项取三张照片的平均值，除以 4，分别乘以 35、35、30 后相加。用未四舍五入的总分排位，同分并列，后续名次按人数顺延。页面保留一位小数。举例：三项平均分为 3、4、2 时，总分为 76.3。</p>
+            <p>每项按与该项审美参照的接近程度记 0 至 4 分。4 表示高度符合，3 为大致符合，2 为部分符合，1 为有明显差异，0 为有很大差异。照片无法可靠判断时留空。比如，一张半身照可能足以观察腰胯，但不提供上下身比例分。</p>
+            <p>每项只取该项有效分数的平均值，再分别乘以 35、35、30 并除以 4，三项相加得到百分制总分。比如，肩胯在三张照片上分别为 3、无法判断、4，则肩胯项贡献 30.6 分（满分 35）。任一指标三张都无法判断时，保留人物档案，暂缓排名。按未取整总分排序，同分并列。</p>
           </details>
           <details><summary>这些标准来自哪里？</summary>
-            <p>世界体育舞蹈联合会在表演评审中讨论姿态、身体线条与动作。本刊借用这些可观察的概念，自行制定权重与分档。对“健康审美”的处理是尊重多种体型，围绕舒展、平衡和协调评分。世界卫生组织讨论身体健康时关注实际身体活动；照片只能支持对这一瞬间的视觉判断。<a href="https://www.worlddancesport.org/About/Competition/Evaluating-The-Performance">WDSF 评审说明</a> · <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">WHO 身体活动资料</a></p>
+            <p>一项覆盖 27 国的实验让参与者对不同腿身比例的剪影打分；另有研究发现，艺术作品中受到偏好的腰胯比例随时代变化。三项审美参照和权重由本项目设定。照片只支持对可见比例的视觉判断，无法据此量出实际三围或判定健康。<a href="https://doi.org/10.1177/0022022110392229">腿身比例实验</a> · <a href="https://doi.org/10.1371/journal.pone.0123284">腰胯比例研究</a></p>
           </details>
           <details><summary>样本与照片如何选择？</summary>
-            <p>首期从亚洲演艺市场选取 50 位女明星，每人三张身份可辨认、拍摄时已成年且具有再利用许可的活动照片。每人设一个关联地区，参考其成长背景或演艺经历，例如马来西亚出生的杨紫琼归入马来西亚，泰国出生、在韩国组合出道的 Lisa 归入韩国。选照优先考虑能看到躯干与肢体、能互相补充的镜头。活动类型、衣着、构图和摄影资源都会影响得分，尤其是舞台动作与红毯静态造型之间的比较。</p>
+            <p>本期面向演员、歌手等演艺人员，排除现役职业模特，包括同时以模特为正式职业的艺人。已经结束职业模特生涯、转为全职演员的人可以入选。职业身份按公开履历核对，广告代言、杂志拍摄或偶尔受邀走秀都不足以单独认定为职业模特。人物页提供职业资料来源。</p>
+            <p>首期收录 50 位在亚洲演艺市场活跃的女明星，每人三张拍摄时已成年、身份和授权可核对的实拍照。全身照优先用于观察上下身比例，正面或接近正面的照片有助于比较肩、腰与胯。每人按成长背景或演艺经历归入一个关联地区。</p>
             <p id="sample-scope"></p>
-            <p>本期由 AI 对入选照片逐张撰写观察并打分。体重、三围、肤色和个人健康情况均不计分。照片可追溯到公开来源，无法独立鉴定摄影者发布前的全部处理。每张附出处、作者及许可，点击图片可放大，点击原始来源可查看源文件。</p>
+            <p>例如，奚梦瑶不在本期名单内。迪皮卡·帕度柯妮早年从事模特工作，转为全职演员后入选。<a href="#star/deepika-padukone">查看迪皮卡的人物档案与职业履历</a>。</p>
+            <p>本期由 AI 逐张撰写观察并打分。拍摄年份、取景和服装会影响哪些指标可以判断。每张附出处、作者及许可，点击原始来源可查看源文件。</p>
           </details>
         </div>
       </div>

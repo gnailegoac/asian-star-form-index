@@ -124,6 +124,8 @@ body:has(dialog[open]) { overflow: hidden }
 .breakdown { margin-block: 18px; display: grid; grid-template-columns: repeat(3,1fr); gap: 10px }
 .breakdown div { border-top: 2px solid var(--ink); padding-top: 5px; font-size: .88rem; display: flex; justify-content: space-between; gap: 5px; flex-wrap: wrap }
 .breakdown b { font-variant-numeric: tabular-nums }
+.breakdown small { flex-basis: 100%; color: var(--muted); font-size: .8rem }
+.unranked { color: var(--muted); font-size: .82rem }
 .photo-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px }
 .detail-img { display: block; background: #e9e6e0 }
 .detail-img img { display: block; width: 100%; height: clamp(190px,26vw,330px); object-fit: contain }

@@ -1,7 +1,7 @@
 export const dimensions = [
-  { key: "stance", label: "姿态与平衡", short: "姿态", weight: 35 },
-  { key: "lines", label: "身体线条", short: "线条", weight: 35 },
-  { key: "motion", label: "动作表达", short: "动作", weight: 30 }
+  { key: "vertical", label: "上下身比例", short: "上下身", weight: 35 },
+  { key: "shoulderHip", label: "肩胯比例", short: "肩胯", weight: 35 },
+  { key: "waistHip", label: "腰胯轮廓", short: "腰胯", weight: 30 }
 ];
 
 export const batches = ["east", "korea", "south"];
@@ -20,17 +20,25 @@ export function sampleScope(people) {
 
 export function rankPeople(people) {
   const records = people.map(person => {
-    const totals = {};
+    const breakdown = {};
     let numerator = 0;
     for (const { key, weight } of dimensions) {
-      totals[key] = person.photos.reduce((sum, photo) => sum + photo[key], 0);
-      numerator += weight * totals[key];
+      const values = person.photos.map(photo => photo[key]).filter(Number.isInteger);
+      const count = values.length;
+      const sum = values.reduce((total, value) => total + value, 0);
+      // 6 is divisible by each possible evidence count (1, 2 or 3).
+      // Keeping the weighted total in units of 1/24 preserves exact ties.
+      const units = count ? weight * sum * (6 / count) : null;
+      breakdown[key] = { count, points: units === null ? null : units / 24 };
+      if (units === null) numerator = null;
+      else if (numerator !== null) numerator += units;
     }
-    return { ...person, totals, numerator, score: numerator / 12 };
+    return { ...person, breakdown, numerator, score: numerator === null ? null : numerator / 24 };
   });
-  records.sort((a, b) => b.numerator - a.numerator || a.id.localeCompare(b.id, "en"));
+  records.sort((a,b) => (b.numerator ?? -1) - (a.numerator ?? -1) || a.id.localeCompare(b.id, "en"));
   let rank = 0;
   return records.map((record, index) => {
+    if (record.numerator === null) return { ...record, rank: null, tied: false };
     if (index === 0 || record.numerator !== records[index - 1].numerator) rank = index + 1;
     const tied = records[index - 1]?.numerator === record.numerator || records[index + 1]?.numerator === record.numerator;
     return { ...record, rank, tied };

@@ -1,4 +1,4 @@
-import { batches, dimensions, photoTitle, rankPeople, sampleScope } from "./scoring.mjs";
+import { batches, dimensions, photoTitle, rankPeople, sampleScope } from "./scoring.mjs?v=2";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
@@ -16,8 +16,12 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 }
 const h = escapeHtml;
-const rankText = person => String(person.rank).padStart(2, "0");
-const scoreText = person => person.score.toFixed(1);
+const rankText = person => person.rank === null ? "—" : String(person.rank).padStart(2, "0");
+const scoreText = person => person.score === null ? "待补资料" : person.score.toFixed(1);
+const rankLabel = person => person.rank === null ? "未排名" : "No. " + rankText(person);
+const photoUrl = photo => h(photo.src) + "?v=2";
+const coverage = photo => dimensions.filter(d => Number.isInteger(photo[d.key])).length;
+const previewPhoto = photos => photos.reduce((best, photo) => coverage(photo) > coverage(best) ? photo : best);
 const starHref = person => "#star/" + encodeURIComponent(person.id);
 const searchKey = value => value.normalize("NFKD").replace(/\p{M}/gu, "").toLocaleLowerCase().replace(/[\s\p{P}]+/gu, "");
 
@@ -29,34 +33,34 @@ function chooseCovers() {
   const markets = new Set();
   const chosen = [];
   for (const person of people) {
-    if (!markets.has(person.market)) {
+    if (person.rank !== null && !markets.has(person.market)) {
       chosen.push(person);
       markets.add(person.market);
       if (chosen.length === 3) break;
     }
   }
   $("covers").innerHTML = chosen.map(person => {
-    const photo = person.photos[1];
+    const photo = previewPhoto([...person.photos.slice(1), person.photos[0]]);
     return `
     <a class="cover-tile" href="${starHref(person)}" aria-label="查看${h(person.name)}的三张选照">
-      <div class="cover-photo"><img fetchpriority="high" src="${h(photo.src)}" alt="${h(photo.caption)}"></div>
+      <div class="cover-photo"><img fetchpriority="high" src="${photoUrl(photo)}" alt="${h(photo.caption)}"></div>
       <div class="cover-caption"><small>No. ${rankText(person)}</small><b>${h(person.name)}</b></div>
     </a>`;
   }).join("");
 }
 
 function card(person) {
-  return `<a class="star-card" href="${starHref(person)}" aria-label="第 ${person.rank} 名，${h(person.name)}，${scoreText(person)} 分">
-    <div class="card-photo"><img src="${h(person.photos[0].src)}" alt="" loading="lazy" decoding="async"><span class="rank-label">No. ${rankText(person)}</span></div>
-    <div class="card-title"><b class="star-name">${h(person.name)}</b><span class="score">${scoreText(person)}</span></div>
+  return `<a class="star-card" href="${starHref(person)}" aria-label="${rankLabel(person)}，${h(person.name)}，${scoreText(person)}">
+    <div class="card-photo"><img src="${photoUrl(previewPhoto(person.photos))}" alt="" loading="lazy" decoding="async"><span class="rank-label">${rankLabel(person)}</span></div>
+    <div class="card-title"><b class="star-name">${h(person.name)}</b><span class="${person.score === null ? "unranked" : "score"}">${scoreText(person)}</span></div>
     <div class="card-meta">${h(person.market)} · ${h(person.field)}</div></a>`;
 }
 
 function row(person) {
   return `<a class="star-row" href="${starHref(person)}">
-    <span class="row-rank">${rankText(person)}</span><img class="row-thumb" src="${h(person.photos[0].src)}" alt="" loading="lazy">
+    <span class="row-rank">${rankText(person)}</span><img class="row-thumb" src="${photoUrl(previewPhoto(person.photos))}" alt="" loading="lazy">
     <span class="row-name"><b class="star-name">${h(person.name)}</b><span class="latin">${h(person.latin)}</span></span>
-    <span class="row-meta">${h(person.market)} · ${h(person.field)}</span><span class="score">${scoreText(person)}</span></a>`;
+    <span class="row-meta">${h(person.market)} · ${h(person.field)}</span><span class="${person.score === null ? "unranked" : "score"}">${scoreText(person)}</span></a>`;
 }
 
 function renderResults(focusIndex = -1) {
@@ -66,7 +70,8 @@ function renderResults(focusIndex = -1) {
     (!term || [p.name, p.latin, p.id].some(name => searchKey(name).includes(term))));
   const list = layout === "list";
   const visible = list ? filtered : filtered.slice(0, shown);
-  $("count").textContent = `显示 ${visible.length} / ${filtered.length} 位`;
+  const pending = filtered.filter(p => p.rank === null).length;
+  $("count").textContent = `显示 ${visible.length} / ${filtered.length} 位${pending ? " · " + pending + " 位待补资料" : ""}`;
   const results = $("results");
   results.className = visible.length ? (list ? "rank-list" : "gallery") : "";
   results.innerHTML = visible.length ? visible.map(list ? row : card).join("") :
@@ -99,25 +104,29 @@ function photoEvidence(photo, index, person) {
   const license = external(photo.licenseUrl, photo.license);
   const author = photo.authorUrl ? external(photo.authorUrl, photo.author) : h(photo.author);
   return `<figure>
-    <a class="detail-img" href="${h(photo.src)}" target="_blank" rel="noopener" aria-label="查看${h(person.name)}照片 ${index + 1} 的完整图像"><img src="${h(photo.src)}" alt="${h(photo.caption)}"></a>
+    <a class="detail-img" href="${photoUrl(photo)}" target="_blank" rel="noopener" aria-label="查看${h(person.name)}照片 ${index + 1} 的完整图像"><img src="${photoUrl(photo)}" alt="${h(photo.caption)}"></a>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
       <p class="observation">${h(photo.caption)}</p>
-      <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key]}/4`).join(" · ")}</p>
+      <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key] === null ? "无法判断" : photo[d.key] + "/4"}`).join(" · ")}</p>
       <div class="credits">摄影 / ${author}<br>${credit} · ${license}${photo.kind ? "<br>" + h(photo.kind) : ""}${photo.edit ? "<br>" + h(photo.edit) : ""}</div>
     </figcaption></figure>`;
 }
 
 function openProfile(person) {
-  $("profile-content").innerHTML = `<div class="profile-head"><div class="profile-info"><p class="eyebrow">RANK ${rankText(person)}${person.tied ? " · 并列" : ""}</p>
-    <h2 id="profile-name">${h(person.name)}</h2><p class="latin">${h(person.latin)} · ${h(person.market)} · ${h(person.field)}${person.birthDate ? " · " + h(person.birthDate.slice(0,4)) + " 年生" : ""} · ${external(person.bioSource, "人物资料")}</p>
-    </div><div class="profile-total"><b>${scoreText(person)}</b><span>综合分 / 100</span></div></div>
-    <div class="breakdown">${dimensions.map(d => `<div><span>${d.label}</span><b>${(person.totals[d.key] * d.weight / 12).toFixed(1)} / ${d.weight}</b></div>`).join("")}</div>
+  $("profile-content").innerHTML = `<div class="profile-head"><div class="profile-info"><p class="eyebrow">${rankLabel(person)}${person.tied ? " · 并列" : ""}</p>
+    <h2 id="profile-name">${h(person.name)}</h2><p class="latin">${h(person.latin)} · ${h(person.market)} · ${h(person.field)}${person.birthDate ? " · " + h(person.birthDate.slice(0,4)) + " 年生" : ""} · ${external(person.careerSource, "职业履历")}${person.bioSource === person.careerSource ? "" : " · " + external(person.bioSource, "人物资料")}</p>
+    ${person.careerNote ? `<p class="latin">${h(person.careerNote)}</p>` : ""}
+    </div><div class="profile-total"><b>${person.score === null ? "—" : scoreText(person)}</b><span>${person.score === null ? "资料不足，暂不排名" : "综合分 / 100"}</span></div></div>
+    <div class="breakdown">${dimensions.map(d => {
+      const { count, points } = person.breakdown[d.key];
+      return `<div><span>${d.label}</span><b>${points === null ? "无法判断" : points.toFixed(1) + " / " + d.weight}</b><small>${count} 张提供依据</small></div>`;
+    }).join("")}</div>
     <div class="photo-grid">${person.photos.map((p,i) => photoEvidence(p,i,person)).join("")}</div>
-    <p class="profile-note">三项原始评分均为 0–4 分。分项及总分各自独立四舍五入。本站使用 JPEG 展示，缩放版图片沿用各自的原许可；点击“原始来源”可查看文件名与完整署名记录。</p>`;
+    <p class="profile-note">每项按能判断该比例的照片单独取平均。“无法判断”不参与平均。分项和总分保留一位小数。</p>`;
   if (!profile.open) profile.showModal();
   profile.scrollTop = 0;
   $("close").focus({ preventScroll: true });
-  document.title = `${person.name} · 第 ${person.rank} 名 · 姿态志`;
+  document.title = `${person.name} · ${person.rank === null ? "资料待补" : "第 " + person.rank + " 名"} · 姿态志`;
 }
 
 function syncHash() {
@@ -143,7 +152,7 @@ function closeProfile() {
 
 async function start() {
   const sets = await Promise.all(batches.map(async name => {
-    const response = await fetch(`data/${name}.json`);
+    const response = await fetch(`data/${name}.json?v=2`);
     if (!response.ok) throw new Error("无法载入榜单数据");
     return response.json();
   }));
