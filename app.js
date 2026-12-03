@@ -1,4 +1,4 @@
-import { batches, dimensions, issueSummary, measurementText, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "./scoring.mjs?v=3";
+import { batches, dimensions, measurementText, photoTitle, rankPeople } from "./scoring.mjs?v=4";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
@@ -74,8 +74,7 @@ function renderResults(focusIndex = -1) {
     (!term || [p.name, p.latin, p.id].some(name => searchKey(name).includes(term))));
   const list = layout === "list";
   const visible = list ? filtered : filtered.slice(0, shown);
-  const pending = filtered.filter(p => p.rank === null).length;
-  $("count").textContent = `显示 ${visible.length} / ${filtered.length} 位${pending ? " · " + pending + " 位待补资料" : ""}`;
+  $("count").textContent = `显示 ${visible.length} / ${filtered.length} 位`;
   const results = $("results");
   results.className = visible.length ? (list ? "rank-list" : "gallery") : "";
   results.innerHTML = visible.length ? visible.map(list ? row : card).join("") :
@@ -110,26 +109,22 @@ function photoEvidence(photo, index, person) {
   return `<figure>
     <a class="detail-img" href="${photoUrl(photo)}" target="_blank" rel="noopener" aria-label="查看${h(person.name)}照片 ${index + 1} 的完整图像"><img src="${photoUrl(photo)}" alt="${h(photo.caption)}"></a>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
-      <p class="observation">${h(photo.caption)}</p><p class="observation">${h(photo.formNote)}</p>
-      <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key] === null ? "无法判断" : photo[d.key] + "/4"}`).join(" · ")}</p>
+      <p class="observation">${h(photo.caption)}</p>
+      <details class="photo-detail"><summary>逐图评分</summary><p class="observation">${h(photo.formNote)}</p>
+      <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key] === null ? "无法判断" : photo[d.key] + "/4"}`).join(" · ")}</p></details>
       <div class="credits">摄影 / ${author}<br>${credit} · ${license}${photo.kind ? "<br>" + h(photo.kind) : ""}${photo.edit ? "<br>" + h(photo.edit) : ""}</div>
     </figcaption></figure>`;
 }
 
 function publicData(person) {
   const rows = person.measurements.map(record => {
-    const ratios = Object.entries(person.breakdown).filter(([,d]) => d.measured?.record === record)
-      .map(([key,d]) => (d.measured.method === "bustWaistHip" ? "S 型按三围评估，" : dimensions.find(axis => axis.key === key).short + "采用 ") + d.measured.formula + "，记 " + d.measured.grade + "/4");
-    const v = record.values;
-    if (v.bust && v.underbust) ratios.push("胸围与下胸围差约 " + Number((v.bust - v.underbust).toFixed(2)) + " cm，作胸部量感参考");
-    if (record.use?.includes("bustWaistHip") && person.breakdown.sCurve.measured?.record !== record) ratios.push("本条三围可作参照，S 型项已有直接轮廓证据");
-    const use = ratios.length ? ratios.join("。") : "资料背景，单条记录未用于换算分数";
-    return `<li><div><strong>${h(measurementText(record))}</strong></div><div class="data-meta">${h(record.date || "日期未载")} · ${h(record.type)} · ${external(record.source, record.label)}</div><p>${h(record.note)}</p><p>${h(use)}。</p></li>`;
+    return `<li><div><strong>${h(measurementText(record))}</strong></div><div class="data-meta">${h(record.date || "日期未载")} · ${h(record.type)} · ${external(record.source, record.label)}</div></li>`;
   }).join("");
   const scan = person.contourScan;
   const scanRow = scan ? `<p>三维体扫 · ${h(scan.date)} · ${external(scan.source,scan.label)} · ${h(scan.note)}</p>` : "";
+  const notes = person.measurements.map(record => `<p>${h(record.label)} · ${h(record.note)}</p>`).join("");
   const links = person.researchSources.map((url,i) => external(url, "查阅资料 " + (i + 1), new URL(url).hostname)).join(" · ");
-  return `<section class="public-data"><h3>公开身体数据</h3>${scanRow}${rows ? '<ul>' + rows + '</ul>' : '<p>本期查阅范围内，尚无可核实的公开尺寸。</p>'}<details><summary>查阅来源（${person.researchSources.length}）</summary><p>${links}</p></details></section>`;
+  return `<section class="public-data"><h3>公开身体数据</h3>${scanRow}${rows ? '<ul>' + rows + '</ul>' : '<p>本期查阅范围内，尚无可核实的公开尺寸。</p>'}<details><summary>资料说明与来源</summary>${notes}<p>${links}</p></details></section>`;
 }
 
 function openProfile(person) {
@@ -141,11 +136,15 @@ function openProfile(person) {
     <div class="breakdown">${dimensions.map(d => {
       const detail = person.breakdown[d.key];
       const { points, measured } = detail;
-      return `<div><span>${d.label}</span><b>${points === null ? "无法判断" : points.toFixed(1) + " / " + d.weight}</b><small>${h(scoreBasis(detail))}${measured ? " · " + external(measured.record.source,"数值出处") : ""}${points === null ? "" : "，按 " + d.weight + " ÷ 4 加权"}</small></div>`;
+      let basis = detail.count ? "照片 " + detail.photoNumbers.join("、") : "";
+      if (measured) {
+        const label = measured.method === "bustWaistHip" ? "按三围评估" : measured.method === "scan" ? "按三维体扫评估" : "按公开尺寸评估";
+        basis = external(measured.record.source, label, measured.record.label);
+      }
+      return `<div><span>${h(d.label)}</span><b>${points === null ? "待补证据" : points.toFixed(1) + " / " + d.weight}</b>${basis ? "<small>" + basis + "</small>" : ""}</div>`;
     }).join("")}</div>
     ${publicData(person)}
-    <h3 class="photo-heading">三张实拍与逐图评分</h3><div class="photo-grid">${person.photos.map((p,i) => photoEvidence(p,i,person)).join("")}</div>
-    <p class="profile-note">公开尺寸与实拍均标出已知日期。本期评分反映这些资料所覆盖的时期。照片分项中的“无法判断”留空，七项齐全时计算总分。</p>`;
+    <h3 class="photo-heading">三张实拍</h3><div class="photo-grid">${person.photos.map((p,i) => photoEvidence(p,i,person)).join("")}</div>`;
   if (!profile.open) profile.showModal();
   profile.scrollTop = 0;
   $("close").focus({ preventScroll: true });
@@ -180,10 +179,9 @@ async function start() {
     return response.json();
   }));
   people = rankPeople(sets.flat());
-  $("sample-scope").textContent = sampleScope(people);
-  $("issue-summary").textContent = issueSummary(people);
-  $("criteria").innerHTML = dimensions.map(d => `<div class="criterion"><b>${d.weight}<span>%</span></b><div><h3>${h(d.label)}</h3><p>${h(d.description)}</p></div></div>`).join("");
-  $("ratio-rules").innerHTML = Object.values(ratioRules).map(r => `<li>${h(r.label)} · 满分区间 ${r.low}–${r.high}，每档间距 ${r.step}</li>`).join("");
+  const rankedCount = people.filter(person => person.rank !== null).length;
+  $("issue-summary").textContent = `${rankedCount} 位已排名，${people.length - rankedCount} 位待补证据。七项均有依据后计入总榜。`;
+  $("criteria").innerHTML = dimensions.map(d => `<div class="criterion"><dt>${h(d.label)}</dt><dd>${d.weight}<span>%</span></dd></div>`).join("");
   for (const [select, key] of [[market,"market"], [field,"field"]]) {
     const values = [...new Set(people.map(p => p[key]))].sort((a,b) => a.localeCompare(b,"zh-CN"));
     for (const value of values) select.add(new Option(value, value));

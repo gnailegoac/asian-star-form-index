@@ -94,16 +94,14 @@ h2 { font-size: clamp(1.9rem,3.2vw,3rem); line-height: 1.2; font-weight: 750; le
 .empty button { margin-top: 12px }
 .method { border-top: 1px solid var(--line); background: #efede7 }
 .method-inner { display: grid; grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: 9%; padding-block: clamp(32px,5vw,75px) }
-.method-heading > p:last-child { margin-top: 15px; line-height: 1.85; max-width: 25em; color: var(--muted) }
-.criterion { display: flex; gap: 24px; border-top: 1px solid #aba59b; padding-block: 15px }
-.criterion > b { font: 500 2.3rem/1.2 Georgia,serif; min-width: 72px; color: var(--accent) }
-.criterion > b span { font-size: 1rem }
-.criterion h3 { font-size: 1.06rem }
-.criterion p,.method details p { color: #534e47; margin-top: 3px; line-height: 1.85 }
-.method details { border-top: 1px solid #bcb6ac; padding: 13px 0 }
-.method details:last-child { border-bottom: 1px solid #bcb6ac }
-.method summary { cursor: pointer; font-weight: 650 }
-.method details p { margin-top: 12px }
+.method-heading > p:last-of-type { margin-top: 15px; line-height: 1.7; max-width: 25em; color: var(--muted) }
+.method-link { display: inline-block; margin-top: 12px; font-size: .9rem; text-underline-offset: 3px }
+#criteria { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 24px; align-self: start; margin: 0 }
+.criterion { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-block: 10px; border-top: 1px solid #aba59b }
+.criterion dt { font-weight: 600 }
+.criterion dd { margin: 0; color: var(--accent); font: 500 1.7rem/1.2 Georgia,serif }
+.criterion dd span { font-size: .9rem }
+@media(max-width: 500px) { #criteria { grid-template-columns: 1fr } }
 .footer { padding-block: 25px; display: flex; align-items: center; flex-wrap: wrap; gap: 18px; font-size: .85rem; color: var(--muted) }
 .footer .brand b { font-size: 1.1rem; color: var(--ink) }
 .footer p { margin-right: auto }
@@ -132,9 +130,9 @@ body:has(dialog[open]) { overflow: hidden }
 .photo-grid figcaption { padding-top: 9px }
 .photo-grid .photo-index { font: 700 .77rem/1.3 Arial,sans-serif; color: var(--accent); letter-spacing: .12em }
 .photo-grid .observation { margin-block: 5px; font-size: .94rem; line-height: 1.7 }
-.photo-score,.credits,.profile-note { font-size: .83rem; color: var(--muted); overflow-wrap: anywhere }
+.photo-score,.credits,.photo-detail summary { font-size: .83rem; color: var(--muted); overflow-wrap: anywhere }
 .credits { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 7px }
-.profile-note { margin-top: 18px }
+.photo-detail summary { cursor: pointer; margin-block: 6px }
 @media(max-width: 960px) {
  .shell { width: 92% } .gallery { grid-template-columns: repeat(3,minmax(0,1fr)) }
  .cover { grid-template-columns: .82fr 1.3fr; gap: 20px } .cover-caption { display: block } .cover-caption small { margin-right: 5px }
@@ -158,14 +156,13 @@ body:has(dialog[open]) { overflow: hidden }
 .issue-summary { color:var(--muted); font-size:.92rem; line-height:1.65; margin:0 0 1.1rem }
 .public-data { border-top:1px solid var(--line); margin-block:1.4rem; padding-top:1rem }
 .public-data h3,.photo-heading { font-size:1.05rem; margin-bottom:.6rem }
-.public-data ul,.method details ul { padding-left:1.35rem }
+.public-data ul { padding-left:1.35rem }
 .public-data li { margin-block:.75rem; overflow-wrap:anywhere }
-.public-data p,.public-data details,.method details ul { font-size:.92rem; line-height:1.65 }
+.public-data p,.public-data details { font-size:.92rem; line-height:1.65 }
 .public-data details { margin-top:.7rem }
 .public-data summary { cursor:pointer }
 .public-data a,.breakdown a { text-decoration:underline; text-underline-offset:2px }
 .data-meta { color:var(--muted); font-size:.86rem }
 .breakdown { grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr)) }
 .breakdown small { line-height:1.5 }
-.photo-grid .observation + .observation { margin-top:.3rem }
 .pending-evidence { color:var(--accent); font-size:.9rem; margin-top:1rem }

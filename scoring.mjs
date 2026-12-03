@@ -1,9 +1,9 @@
 export const dimensions = [
   { key: "vertical", label: "上下身比例", short: "上下身", weight: 20, description: "以躯干与腿部均衡、下身略显修长为参照。优先检查身高与坐高或胯下内长，照片须能辨认腿部与躯干的分界。" },
-  { key: "shoulderHip", label: "肩胯比例", short: "肩胯", weight: 20, description: "以肩宽与胯宽接近为参照。采用同口径的横向宽度，或在接近正面的实拍中观察。" },
+  { key: "shoulderHip", label: "肩胯比例", short: "肩胯", weight: 15, description: "以肩宽与胯宽接近为参照。采用同口径的横向宽度，或在接近正面的实拍中观察。" },
   { key: "waistHip", label: "腰胯轮廓", short: "腰胯", weight: 15, description: "以腰侧适度内收、向胯部平顺展开为参照。有同次可比的腰围和臀围时优先用腰臀比评定，实拍补充局部形状。" },
-  { key: "bust", label: "胸部比例与轮廓", short: "胸部", weight: 20, description: "观察胸部相对于胸廓和上身的量感与轮廓过渡。同期胸围与下胸围可辅助描述量感，各种胸型都可以得到高分。" },
-  { key: "sCurve", label: "S 型曲线", short: "S 型", weight: 10, description: "在自然站立的侧面或接近侧面实拍中，观察胸前、腰侧与臀后三段起伏能否连贯过渡。可追溯的自然站立三维体扫可直接观察侧面。缺少直接轮廓时，以同次公开的胸、腰、臀围评估腰部相对收束，标注“按三围评估”。" },
+  { key: "bust", label: "胸部比例与轮廓", short: "胸部", weight: 15, description: "观察胸部相对于胸廓和上身的量感与轮廓过渡。同期胸围与下胸围可辅助描述量感，各种胸型都可以得到高分。" },
+  { key: "sCurve", label: "S 型曲线", short: "S 型", weight: 20, description: "在自然站立的侧面或接近侧面实拍中，观察胸前、腰侧与臀后三段起伏能否连贯过渡。可追溯的自然站立三维体扫可直接观察侧面。缺少直接轮廓时，以同次公开的胸、腰、臀围评估腰部相对收束，标注“按三围评估”。" },
   { key: "muscle", label: "肌肉线条紧致感", short: "肌肉", weight: 10, description: "观察放松部位的肌腹起伏与两端过渡。注明日期与方法的身体成分测量可作背景；肌力或训练频率不换算为分数。" },
   { key: "skin", label: "皮肤外观紧致感", short: "皮肤", weight: 5, description: "在适宜光线下看放松部位的皮肤与局部轮廓是否贴合。肤色、毛孔、正常关节折纹均不计分，明显修图或无法分辨时留空。" }
 ];

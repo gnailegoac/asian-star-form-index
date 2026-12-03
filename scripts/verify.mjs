@@ -18,8 +18,8 @@ const names = new Set();
 assert.equal(people.length, 50, "本期应收录 50 位人物");
 
 assert.deepEqual(dimensions.map(d => [d.key,d.weight]), [
-  ["vertical",20], ["shoulderHip",20], ["waistHip",15], ["bust",20],
-  ["sCurve",10], ["muscle",10], ["skin",5]
+  ["vertical",20], ["shoulderHip",15], ["waistHip",15], ["bust",15],
+  ["sCurve",20], ["muscle",10], ["skin",5]
 ]);
 // A disclosed ratio replaces a photo rating, including when the photo is missing.
 // Single values from different records must never become one synthetic ratio.
@@ -40,13 +40,13 @@ assert.ok(rankPeople([{...unsupported,measurements:[measuredWaist(75)]}])[0].ran
 const sizeSet = { values:{bust:90,waist:72,hip:100}, use:["bustWaistHip"] };
 const missingSide = {...example,photos:example.photos.map(p => ({...p,sCurve:null}))};
 const withSizes = records => rankPeople([{...missingSide,measurements:records}])[0];
-assert.equal(withSizes([sizeSet]).breakdown.sCurve.points,10);
-assert.equal(withSizes([{...sizeSet,values:{bust:90,waist:63,hip:110}}]).breakdown.sCurve.points,5);
+assert.equal(withSizes([sizeSet]).breakdown.sCurve.points,20);
+assert.equal(withSizes([{...sizeSet,values:{bust:90,waist:63,hip:110}}]).breakdown.sCurve.points,10);
 assert.equal(fixture([sizeSet]).breakdown.sCurve.measured,undefined);
 assert.throws(() => withSizes([{...sizeSet,values:{waist:72,hip:100}}]));
 assert.equal(withSizes([{values:{bust:90}},{values:{waist:72,hip:100}}]).score,null);
 const scanExample={...missingSide,measurements:[sizeSet],contourScan:{source:"https://example.org/scan",note:"test",grade:2}};
-assert.equal(rankPeople([scanExample])[0].breakdown.sCurve.points,5);
+assert.equal(rankPeople([scanExample])[0].breakdown.sCurve.points,10);
 assert.throws(() => rankPeople([{...scanExample,contourScan:{...scanExample.contourScan,grade:6}}]));
 
 function checkLink(link, label) {
@@ -160,12 +160,13 @@ const output = [
   "# 明星身材排行榜 · 亚洲特辑第一期", "",
   "50 位人物，150 张公开实拍。每人七项，逐项公开资料出处、可用数值、计算过程及照片观察。", "",
   "本期排除现役职业模特。曾以模特为业、现已转为全职演员的人可以入选，人物条目附有职业履历来源。", "",
-  issueSummary(ranking), "", sampleScope(people), "",
-  `[图文榜单](${site}) · [完整规则](${site}#method)`, "",
+  `本期 ${ranked.length} 位进入总榜，${people.length - ranked.length} 位待补证据。`, "",
+  `[图文榜单](${site}) · [完整规则](README.md#七项评选体系)`, "",
   "| 名次 | 人物 | 关联地区 | 领域 | 综合分 / 100 |",
   "| ---: | --- | --- | --- | ---: |",
   ...ranking.map(p => `| ${p.rank ?? "未排名"} | [${md(p.name)}](${site}#star/${p.id}) | ${md(p.market)} | ${md(p.field)} | ${p.score?.toFixed(1) ?? "资料不足"} |`), "",
-  "## 照片与原始记录", "",
+  "## 照片与原始记录", "", "<details>", "<summary>查看逐人评分、照片与资料出处</summary>", "",
+  issueSummary(ranking), "", sampleScope(people), "",
   `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。可比的成组尺寸优先用于对应比例；其余以有效照片的 0–4 分求平均。全期 ${people.length * 3 * dimensions.length} 个照片分项中，${validCells} 项可判断，其余留空。仅七项齐全者计算总分。照片缩放版沿用原许可。`, ""
 ];
 for (const p of ranking) {
@@ -190,6 +191,7 @@ for (const p of ranking) {
   output.push("");
 }
 const rankFile = resolve(root, "RANKING.md");
+output.push("</details>", "");
 const expected = output.join("\n");
 if (process.argv.includes("--write")) await writeFile(rankFile, expected);
 else assert.equal((await readFile(rankFile, "utf8")).replaceAll("\r\n","\n"), expected, "运行 node scripts/verify.mjs --write 以同步文字榜单");

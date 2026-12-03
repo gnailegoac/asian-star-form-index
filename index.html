@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#faf9f6">
-  <meta name="description" content="查看 50 位亚洲女明星的身材比例榜。逐人核查公开身体数据，以 150 张真实照片评估七项身材指标，展示原始出处和计算过程。">
+  <meta name="description" content="查看 50 位亚洲女明星的身材比例榜。逐人核查公开身体数据，以 150 张真实照片评估七项身材指标，附评分依据和资料出处。">
   <title>明星身材排行榜 · 姿态志</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script type="module" src="app.js?v=3"></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script type="module" src="app.js?v=4"></script>
 </head>
 <body>
   <a class="skip" href="#ranking">跳至榜单</a>
@@ -47,28 +47,12 @@
     </section>
     <section id="method" class="method" aria-labelledby="method-heading">
       <div class="shell method-inner">
-        <div class="method-heading"><p class="eyebrow" lang="en">METHODOLOGY</p><h2 id="method-heading">评选规则</h2><p>人物页逐项列出比例计算、来源、照片观察与缺失证据。本期评分描述所选历史资料和照片中的身材外观。</p></div>
-        <div class="method-body">
-          <div id="criteria"></div>
-          <details><summary>公开数据与照片如何计分？</summary>
-            <p>可计算的尺寸须来自同一份可追溯披露，使用可比的测量部位与单位。优先采用有记录的现场实测，其次为本人披露、机构资料。同级有多份可比资料时取较近且口径明确的一份。身高、独立围度、未交代起止点的“腿长”仅作背景。英寸按 2.54 厘米换算，跨年份的腰围与臀围分开列出。</p>
-            <p>有可比数值时，直接用下列比例决定相应分项，照片补充形状。各区间是本项目的编辑偏好。处于满分区间时记 4 分，超出任一端一个档距以内记 3 分，每多一个档距递减 1 分，最低为 0 分。由坐高计算的下身占比为（身高 − 坐高）÷ 身高。</p>
-            <ul id="ratio-rules"></ul>
-            <p>缺少成组尺寸时逐图按相同视觉参照给 0–4 分，依次表示差异很大、明显差异、部分符合、大致符合、高度符合。每项只平均有依据的照片；已由尺寸计分的项目只记一次。S 型项优先观察可核验的自然站姿三维体扫或侧面实拍。没有直接轮廓时，同次胸、腰、臀三围可独立给分，标注“按三围评估”。腰围÷胸围与腰围÷臀围分别按表中区间定档，取较低一档作为该项原始分。每人只用一种 S 型评分依据。胸部相对量感、肌肉与皮肤外观另看相应实拍。更大的胸围或更低的体脂率不自动提高分数。</p>
-            <p>本期尚未找到可复核的自然站姿全身体扫。金请夏有公开的立体舞蹈拍摄记录，普里扬卡也为蜡像制作留过样；这两份公开材料均缺少可评本项的自然站姿体扫。<a href="https://www.lg.co.kr/media/release/20451">LG 拍摄说明</a> · <a href="https://www.madametussauds.com/london/information/news/priyanka-chopra-jonas-joins-the-a-list-at-madame-tussauds-london/">杜莎夫人蜡像馆记录</a></p>
-            <p>分项贡献 = 原始分 × 该项权重 ÷ 4，七项相加得到百分制总分。同分并列，显示到小数点后一位。任一项没有有效证据时保留人物档案和已完成分项，暂缓排名。</p>
-          </details>
-          <details><summary>这些标准来自哪里？</summary>
-            <p>一项覆盖 27 国的实验让参与者对不同腿身比例的剪影打分；另有研究发现，艺术作品中受到偏好的腰胯比例随时代变化。七项审美参照、区间和权重均由本项目设定。评分仅反映本期的审美取向；照片观察只描述可见外观。<a href="https://doi.org/10.1177/0022022110392229">腿身比例实验</a> · <a href="https://doi.org/10.1371/journal.pone.0123284">腰胯比例研究</a></p>
-          </details>
-          <details><summary>样本与照片如何选择？</summary>
-            <p>本期面向演员、歌手等演艺人员，排除现役职业模特，包括同时以模特为正式职业的艺人。已经结束职业模特生涯、转为全职演员的人可以入选。职业身份按公开履历核对，广告代言、杂志拍摄或偶尔受邀走秀都不足以单独认定为职业模特。人物页提供职业资料来源。</p>
-            <p>首期收录 50 位在亚洲演艺市场活跃的女明星，每人三张拍摄时已成年、身份和授权可核对的实拍照。全身照适合观察躯干与四肢，正面照适合肩腰胯，接近侧面的自然站立照用于观察 S 型曲线。三围评估的是腰部相对胸、臀的收束。同样的三围可以对应不同的前后轮廓。站姿用于控制拍摄条件，姿势与动作本身均不计分。每人按成长背景或演艺经历归入一个关联地区。</p>
-            <p id="sample-scope"></p>
-            <p>例如，奚梦瑶不在本期名单内。迪皮卡·帕度柯妮早年从事模特工作，转为全职演员后入选。<a href="#star/deepika-padukone">查看迪皮卡的人物档案与职业履历</a>。</p>
-            <p>本期由 AI 查核资料并逐张撰写外观观察。拍摄年份、取景和服装会影响哪些指标可以判断。每张附出处、作者及许可，点击原始来源可查看源文件。</p>
-          </details>
+        <div class="method-heading">
+          <p class="eyebrow" lang="en">METHODOLOGY</p><h2 id="method-heading">评选规则</h2>
+          <p>七项合计 100 分，按本榜审美标准评选。S 型曲线可依据侧面轮廓或同次公开的胸、腰、臀围评分。</p>
+          <a class="method-link" href="https://github.com/gnailegoac/asian-star-form-index/blob/main/README.md#七项评选体系">完整评分规则</a>
         </div>
+        <dl id="criteria" aria-label="七项评分权重"></dl>
       </div>
     </section>
   </main>
