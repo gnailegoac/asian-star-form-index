@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <meta name="description" content="从 150 张可溯源的公开活动照片，观察 50 位亚洲女明星的姿态、身体线条与动作表达。逐张查看评语、分数与出处。">
+  <title>明星身材排行榜 · 姿态志</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#ranking">跳至榜单</a>
+  <header class="masthead shell">
+    <a class="brand" href="./" aria-label="姿态志首页"><img src="favicon.svg" alt="" width="34" height="34"><b>姿态志</b><span lang="en">FORM INDEX</span></a>
+    <nav aria-label="主导航"><a href="#ranking">人物榜单</a><a href="#method">评选规则</a><a class="repo-link" href="https://github.com/gnailegoac/asian-star-form-index">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="cover shell" aria-labelledby="title">
+      <div class="cover-intro">
+        <p class="issue"><i></i> 亚洲特辑 <span></span> 第 01 期</p>
+        <h1 id="title">明星身材<br>排行榜<span class="red-dot">.</span></h1>
+        <p class="deck">从红毯到舞台，用三张照片读懂一个人的姿态、线条与动作。</p>
+        <div class="cover-stats"><span><b>50</b> 位人物</span><span><b>150</b> 张实拍</span></div>
+      </div>
+      <div class="covers" id="covers" aria-label="本期选照"></div>
+    </section>
+    <section id="ranking" class="section-ranking shell" aria-labelledby="ranking-heading">
+      <div class="section-head"><div><p class="eyebrow" lang="en">THE RANKING</p><h2 id="ranking-heading">人物榜单</h2></div>
+        <div class="view-switch" role="group" aria-label="显示方式">
+          <button type="button" id="grid-view" aria-pressed="true"><span aria-hidden="true" class="grid-icon"></span>图录</button>
+          <button type="button" id="list-view" aria-pressed="false"><span aria-hidden="true" class="list-icon"></span>列表</button>
+        </div>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span class="search-icon" aria-hidden="true"></span><input type="search" id="search" aria-label="搜索中文名或外文名" placeholder="搜索中文名或外文名"></label>
+        <label class="select-wrap"><select id="market" aria-label="筛选主要演艺市场"><option value="">全部市场</option></select></label>
+        <label class="select-wrap"><select id="field" aria-label="筛选领域"><option value="">全部领域</option></select></label>
+        <span id="count" role="status" aria-live="polite">正在载入榜单…</span>
+      </div>
+      <noscript><p>启用 JavaScript 即可浏览照片与筛选榜单。也可以直接查看<a href="RANKING.md">完整文字榜单</a>。</p></noscript>
+      <div id="results"></div>
+      <div class="pager" id="pager"></div>
+    </section>
+    <section id="method" class="method" aria-labelledby="method-heading">
+      <div class="shell method-inner">
+        <div class="method-heading"><p class="eyebrow" lang="en">METHODOLOGY</p><h2 id="method-heading">评选规则</h2><p>每个人的三张照片使用同一把尺。点开人物，可以从总分一直查到单张照片的观察记录。</p></div>
+        <div class="method-body">
+          <div class="criterion"><b>35<span>%</span></b><div><h3>姿态与平衡</h3><p>看肩、躯干与支撑点的关系，以及站、坐、转身时呈现的舒展感。</p></div></div>
+          <div class="criterion"><b>35<span>%</span></b><div><h3>身体线条</h3><p>看肩臂、躯干和四肢构成的延伸、曲线与方向变化。不同体型都能呈现清晰的线条。</p></div></div>
+          <div class="criterion"><b>30<span>%</span></b><div><h3>动作表达</h3><p>看手势、步幅、身体朝向或重心转移，怎样共同表达一个动作。</p></div></div>
+          <details><summary>每张照片如何打分及计算名次？</summary>
+            <p>每项按可见依据记 0 至 4 分。0 表示画面无法观察，1 表示仅显露局部，2 表示姿势清楚但基本中性，3 表示有一处明确特征，4 表示有多处明确且相互呼应的特征。例如，侧向伸臂可为线条项提供一处依据，若躯干转向和腿部延伸也形成连贯方向，则可评为 4 分。</p>
+            <p>每项取三张照片的平均值，除以 4，分别乘以 35、35、30 后相加。用未四舍五入的总分排位，同分并列，后续名次按人数顺延。页面保留一位小数。举例：三项平均分为 3、4、2 时，总分为 76.3。</p>
+          </details>
+          <details><summary>这些标准来自哪里？</summary>
+            <p>世界体育舞蹈联合会在表演评审中讨论姿态、身体线条与动作。本刊借用这些可观察的概念，自行制定权重与分档。对“健康审美”的处理是尊重多种体型，围绕舒展、平衡和协调评分。世界卫生组织讨论身体健康时关注实际身体活动；照片只能支持对这一瞬间的视觉判断。<a href="https://www.worlddancesport.org/About/Competition/Evaluating-The-Performance">WDSF 评审说明</a> · <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">WHO 身体活动资料</a></p>
+          </details>
+          <details><summary>样本与照片如何选择？</summary>
+            <p>首期从亚洲演艺市场选取 50 位女明星，入选依据包括人物可辨认、拍摄时已成年、至少三张能公开展示姿态且具有再利用许可的活动照片。市场按主要活动地标注。选照优先考虑能看到躯干与肢体、能互相补充的镜头。照片覆盖不同年份，活动类型、衣着、构图和摄影资源都会影响得分，尤其是舞台动作与红毯静态造型之间的比较。</p>
+            <p>本榜为这组照片的编辑审美评分。体重、三围、肤色和个人健康情况均不计分；照片可追溯到公开来源，无法独立鉴定摄影者发布前的全部处理。每张附出处、作者及许可，点击图片可看完整画幅。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer shell"><div class="brand"><img src="favicon.svg" width="25" height="25" alt=""><b>姿态志</b></div><p>亚洲特辑 · 第一期</p><a href="RANKING.md">文字榜单</a><a href="https://github.com/gnailegoac/asian-star-form-index">项目与数据</a></footer>
+  <dialog id="profile" aria-labelledby="profile-name">
+    <div class="dialog-bar"><span>姿态志 <i>/</i> 人物档案</span><button id="close" type="button" aria-label="关闭人物档案">关闭 <span aria-hidden="true">×</span></button></div>
+    <div id="profile-content"></div>
+  </dialog>
+</body>
+</html>
