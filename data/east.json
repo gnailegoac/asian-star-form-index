@@ -599,7 +599,17 @@
         "publisher": "NOWnews 今日新闻",
         "summary": "报道宁艺卓在比佛利山庄泳池旁拍的度假照，点出她的腰部线条和修长双腿，并记录照片获得的热烈反响。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "MK Sports（2024-12-27）报道黑色西装、短裤造型时，以腿相对身高显长解释她的全身比例；MHN（2025-07-16）在另一组黑色荷叶边上衣照片中，也点出长腿与整体比例，并明确说及膝袜和高跟鞋加强了视觉效果。两者都是穿鞋观感，没有同次坐高或内长数据。",
+        "sources": [
+          "https://www.mksports.co.kr/news/entertain/11205268",
+          "https://v.daum.net/v/20250716230205884"
+        ]
+      }
+    }
   },
   {
     "id": "victoria-song",
@@ -1191,7 +1201,25 @@
         "publisher": "THE FIRST TIMES",
         "summary": "报道她为韩国版 Harper’s Bazaar 拍摄摩托车主题照片，读者称她的身体曲线是自己向往的样子。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "THE FIRST TIMES（2025-10-24）点评秋冬短裙造型，点出膝以下修长并引述对腿长占比的评价；NEWSIS（2026-10-02）报道米兰街头的另一组短裙照片，也称长腿令整体比例突出。坐姿、裙长和鞋型都会影响观感，报道没有测量腿长。",
+        "sources": [
+          "https://www.thefirsttimes.jp/news/0000709038/",
+          "https://www.newsis.com/view/NISX20261002_0003812001"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "Kstyle（2024-05-06）点评纱夏公开的拍摄花絮，指出她腹部肌肉紧实；韩国《每日经济》Star Today（2026-07-07）报道《Harper’s Bazaar》夏季拍摄，具体点出腹部两道纵向肌肉线条。两次均只涉及腹部，拍摄时是否收紧腹部没有记录。",
+        "sources": [
+          "https://kstyle.com/article.ksn?articleNo=2239357",
+          "https://www.mk.co.kr/news/hot-issues/12091968"
+        ]
+      }
+    }
   },
   {
     "id": "mina-myoui",
@@ -1467,7 +1495,17 @@
         "publisher": "Modelpress",
         "summary": "在牛仔短裤的街头近照中，读者特别称赞她的腿部线条，报道也记录了对全身比例的赞赏。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "ABEMA TIMES（2025-11-25）报道东京巨蛋演出时，记录观众对一叶腿长的评论；《体育首尔》日本版（2026-06-18）在红色短裤造型中也记录了对腿长和整体比例的称赞。只取对腿长的描述，表演动作与造型会改变观感，两篇均未提供同口径测量。",
+        "sources": [
+          "https://times.abema.tv/articles/-/10210521",
+          "https://sportsseoulweb.jp/star_topic/id=151999"
+        ]
+      }
+    }
   },
   {
     "id": "yang-mi",

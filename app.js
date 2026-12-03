@@ -1,4 +1,4 @@
-import { ageOn, selectionDate, batches, dimensions, measurementText, photoTitle, rankPeople } from "./scoring.mjs?v=5";
+import { ageOn, selectionDate, batches, dimensions, measurementText, photoTitle, rankPeople } from "./scoring.mjs?v=6";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
@@ -8,7 +8,7 @@ const field = $("field");
 const status = $("rank-status");
 const pageSize = 12;
 let people = [];
-let layout = "grid";
+let layout = "list";
 let shown = pageSize;
 let previousLocation = null;
 let profileTrigger = null;
@@ -17,12 +17,10 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 }
 const h = escapeHtml;
-const rankText = person => person.rank === null ? "—" : String(person.rank).padStart(2, "0");
-const scoreText = person => person.score === null ? "待补资料" : person.score.toFixed(1);
-const completedCount = person => Object.values(person.breakdown).filter(d => d.points !== null).length;
-const entryStatus = person => person.rank === null ? "已评 " + completedCount(person) + "/7" : scoreText(person);
-const rankLabel = person => person.rank === null ? "未排名" : "No. " + rankText(person);
-const photoUrl = photo => h(photo.src) + "?v=5";
+const rankText = person => String(person.rank).padStart(2, "0");
+const scoreText = person => person.score.toFixed(1);
+const rankLabel = person => "No. " + rankText(person);
+const photoUrl = photo => h(photo.src) + "?v=6";
 const imageFit = photo => /\bND\b/.test(photo.license) ? ' data-full-frame' : '';
 const coverage = photo => dimensions.filter(d => Number.isInteger(photo[d.key])).length;
 const previewPhoto = photos => photos.reduce((best, photo) => coverage(photo) > coverage(best) ? photo : best);
@@ -31,6 +29,13 @@ const searchKey = value => value.normalize("NFKD").replace(/\p{M}/gu, "").toLoca
 
 function external(href, label, title = "") {
   return `<a href="${h(href)}" target="_blank" rel="noopener noreferrer"${title ? ` title="${h(title)}"` : ""}>${h(label)}</a>`;
+}
+
+function evidenceSummary(person) {
+  const parts = [];
+  if (person.textCount) parts.push(person.textCount + " 项文字估评");
+  if (person.referenceCount) parts.push(person.referenceCount + " 项用参考值");
+  return parts.length ? parts.join(" · ") : "七项均有直接依据";
 }
 
 function chooseCovers() {
@@ -55,10 +60,10 @@ function chooseCovers() {
 
 function card(person) {
   const photo = previewPhoto(person.photos);
-  return `<a class="star-card" href="${starHref(person)}" aria-label="${rankLabel(person)}，${h(person.name)}，${scoreText(person)}">
+  return `<a class="star-card" href="${starHref(person)}" aria-label="${rankLabel(person)}，${h(person.name)}，${scoreText(person)} 分，${evidenceSummary(person)}">
     <div class="card-photo"><img${imageFit(photo)} src="${photoUrl(photo)}" alt="" loading="lazy" decoding="async"><span class="rank-label">${rankLabel(person)}</span></div>
-    <div class="card-title"><b class="star-name">${h(person.name)}</b><span class="${person.score === null ? "unranked" : "score"}">${entryStatus(person)}</span></div>
-    <div class="card-meta">${h(person.market)} · ${h(person.field)}</div></a>`;
+    <div class="card-title"><b class="star-name">${h(person.name)}</b><span class="score">${scoreText(person)}</span></div>
+    <div class="card-meta">${h(person.market)} · ${h(person.field)}<small class="score-note">${evidenceSummary(person)}</small></div></a>`;
 }
 
 function row(person) {
@@ -66,14 +71,14 @@ function row(person) {
   return `<a class="star-row" href="${starHref(person)}">
     <span class="row-rank">${rankText(person)}</span><img class="row-thumb"${imageFit(photo)} src="${photoUrl(photo)}" alt="" loading="lazy">
     <span class="row-name"><b class="star-name">${h(person.name)}</b><span class="latin">${h(person.latin)}</span></span>
-    <span class="row-meta">${h(person.market)} · ${h(person.field)}</span><span class="${person.score === null ? "unranked" : "score"}">${entryStatus(person)}</span></a>`;
+    <span class="row-meta">${h(person.market)} · ${h(person.field)}</span><span class="row-total"><span class="score">${scoreText(person)}</span><small class="score-note">${evidenceSummary(person)}</small></span></a>`;
 }
 
 function renderResults(focusIndex = -1) {
   const term = searchKey(search.value);
   const filtered = people.filter(p =>
     (!market.value || market.value === p.market) && (!field.value || field.value === p.field) &&
-    (!status.value || (status.value === "ranked") === (p.rank !== null)) &&
+    (!status.value || (status.value === "reference") === (p.referenceCount > 0)) &&
     (!term || [p.name, p.latin, p.id].some(name => searchKey(name).includes(term))));
   const list = layout === "list";
   const visible = list ? filtered : filtered.slice(0, shown);
@@ -135,21 +140,31 @@ function publicData(person) {
   return `<section class="public-data"><h3>公开身体数据</h3>${scanRow}${rows ? '<ul>' + rows + '</ul>' : '<p>本期查阅范围内，尚无可核实的公开尺寸。</p>'}<details><summary>资料说明与来源</summary>${notes}<p>${links}</p></details></section>`;
 }
 
+function dimensionBasis(detail, person) {
+  const { measured, textEstimate, reference } = detail;
+  if (measured) {
+    const label = measured.method === "bustWaistHip" ? "按三围评估" : measured.method === "scan" ? "按三维体扫评估" : "按公开尺寸评估";
+    return `<small>${external(measured.record.source, label, measured.record.label)}</small>`;
+  }
+  if (detail.count) return `<small>照片 ${detail.photoNumbers.join("、")}</small>`;
+  if (textEstimate) {
+    const links = textEstimate.sources.map(url => {
+      const report = person.praise.find(item => item.source === url);
+      return external(url, report?.publisher || new URL(url).hostname.replace(/^www\./, ""), report?.date);
+    });
+    return `<details class="text-estimate"><summary>按文字估评</summary><p>${h(textEstimate.note)}</p><p>${links.join(" · ")}</p></details>`;
+  }
+  return `<small>参考值 · ${reference.sampleSize} 人中位数</small>`;
+}
+
 function openProfile(person) {
   $("profile-content").innerHTML = `<div class="profile-head"><div class="profile-info"><p class="eyebrow">${rankLabel(person)}${person.tied ? " · 并列" : ""}</p>
     <h2 id="profile-name">${h(person.name)}</h2><p class="latin">${h(person.latin)} · ${h(person.market)} · ${h(person.field)} · <span title="出生于 ${h(person.birthDate)}，年龄截至 ${selectionDate}">${ageOn(person.birthDate)} 岁</span> · ${external(person.careerSource, person.careerSource === person.bioSource ? "人物与职业资料" : "职业履历")}${person.bioSource === person.careerSource ? "" : " · " + external(person.bioSource, "人物资料")}</p>
     ${person.careerNote ? `<p class="latin">${h(person.careerNote)}</p>` : ""}
-    </div><div class="profile-total"><b>${person.score === null ? "—" : scoreText(person)}</b><span>${person.score === null ? "资料不足，暂不排名" : "综合分 / 100"}</span></div></div>
-    ${person.rank === null ? '<p class="pending-evidence">待补证据 · ' + dimensions.filter(d => person.breakdown[d.key].points === null).map(d => h(d.label)).join("、") + '</p>' : ''}
+    </div><div class="profile-total"><b>${scoreText(person)}</b><span>综合分 / 100</span><small class="score-note">${evidenceSummary(person)}</small></div></div>
     <div class="breakdown">${dimensions.map(d => {
       const detail = person.breakdown[d.key];
-      const { points, measured } = detail;
-      let basis = detail.count ? "照片 " + detail.photoNumbers.join("、") : "";
-      if (measured) {
-        const label = measured.method === "bustWaistHip" ? "按三围评估" : measured.method === "scan" ? "按三维体扫评估" : "按公开尺寸评估";
-        basis = external(measured.record.source, label, measured.record.label);
-      }
-      return `<div><span>${h(d.label)}</span><b>${points === null ? "待补证据" : points.toFixed(1) + " / " + d.weight}</b>${basis ? "<small>" + basis + "</small>" : ""}</div>`;
+      return `<div><span>${h(d.label)}</span><b>${detail.points.toFixed(1)} / ${d.weight}</b>${dimensionBasis(detail, person)}</div>`;
     }).join("")}</div>
     ${praiseEvidence(person)}
     ${publicData(person)}
@@ -157,7 +172,7 @@ function openProfile(person) {
   if (!profile.open) profile.showModal();
   profile.scrollTop = 0;
   $("close").focus({ preventScroll: true });
-  document.title = `${person.name} · ${person.rank === null ? "资料待补" : "第 " + person.rank + " 名"} · 姿态志`;
+  document.title = `${person.name} · 第 ${person.rank} 名 · 姿态志`;
 }
 
 function syncHash() {
@@ -183,13 +198,13 @@ function closeProfile() {
 
 async function start() {
   const sets = await Promise.all(batches.map(async name => {
-    const response = await fetch(`data/${name}.json?v=5`);
+    const response = await fetch(`data/${name}.json?v=6`);
     if (!response.ok) throw new Error("无法载入榜单数据");
     return response.json();
   }));
   people = rankPeople(sets.flat());
-  const rankedCount = people.filter(person => person.rank !== null).length;
-  $("issue-summary").textContent = `${rankedCount} 位已排名，${people.length - rankedCount} 位待补证据。七项均有依据后计入总榜。`;
+  const withReferences = people.filter(person => person.referenceCount > 0).length;
+  $("issue-summary").textContent = `${people.length} 位按七项综合分排名，其中 ${withReferences} 位有分项采用本期参考值。点击人物可查看评分依据。`;
   $("criteria").innerHTML = dimensions.map(d => `<div class="criterion"><dt>${h(d.label)}</dt><dd>${d.weight}<span>%</span></dd></div>`).join("");
   for (const [select, key] of [[market,"market"], [field,"field"]]) {
     const values = [...new Set(people.map(p => p[key]))].sort((a,b) => a.localeCompare(b,"zh-CN"));

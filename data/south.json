@@ -823,6 +823,32 @@
   {
     "id": "natty",
     "name": "纳蒂",
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "MHN 在 2025 年 12 月的练习室与室内镜前自拍报道中指出，她穿短上衣时腹部线条清晰。Pickcon 在 2026 年 7 月音乐节场外车前拍照的报道中也点出紧实的腹肌。该估评依据可见的腹部线条，原文未说明是否刻意收腹。",
+        "sources": [
+          "https://www.mhnse.com/news/articleView.html?idxno=489292",
+          "https://pickcon.co.kr/site/data/html_dir/2026/07/25/2026072580004.html"
+        ]
+      },
+      "vertical": {
+        "grade": 3,
+        "note": "allkpop 在 2024 年 6 月记录了机场抓拍引发的长腿与全身比例讨论。2026 年 3 月首尔快闪店照片的 Nate Pann 原帖中，读者也具体提到四肢修长、腿部衬托全身比例。两次观感支持下身偏修长的估评，腿身比未经测量。",
+        "sources": [
+          "https://www.allkpop.com/article/2024/06/kiss-of-life-nattys-epic-body-proportions-go-viral",
+          "https://m.pann.nate.com/talk/375278031?currMenu=talker&order=PRO&page=2"
+        ]
+      },
+      "sCurve": {
+        "grade": 3,
+        "note": "Pickcon 在 2026 年 2 月描述了海边站立侧影中腰线收束、臀线向外展开的 S 型。Star News 同年 10 月在另一组街头咖啡日常照中，也指出腰身收束与饱满轮廓呈 S 型。前一篇明确交代了侧面角度，后一篇未说明角度。",
+        "sources": [
+          "https://www.pickcon.co.kr/site/data/html_dir/2026/02/19/2026021980007.html",
+          "https://www.starnewskorea.com/star/2026/10/30/2026103000093787893"
+        ]
+      }
+    },
     "latin": "Natty (Anatchaya Suputhipong)",
     "market": "泰国",
     "field": "歌手",

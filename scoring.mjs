@@ -90,6 +90,8 @@ export function scoreBasis(detail) {
     const label = method === "bustWaistHip" ? "按三围评估 · " + record.type : method === "scan" ? "按三维体扫评估" : record.type;
     return label + " · " + formula + " → " + grade + "/4";
   }
+  if (detail.textEstimate) return "按文字估评 · " + detail.textEstimate.grade + "/4 · " + detail.textEstimate.note;
+  if (detail.reference) return "本期参考值 · " + detail.reference.sampleSize + " 位有尺寸或实拍依据者的该项中位数";
   if (!detail.count) return "待补证据";
   return "仅据照片 " + detail.photoNumbers.join("、") + " · (" + detail.photoValues.join(" + ") + ") ÷ " + detail.count;
 }
@@ -103,11 +105,12 @@ export function issueSummary(ranking) {
   const fromThree = ranking.filter(p => p.breakdown.sCurve.measured?.method === "bustWaistHip").length;
   const fromSide = ranking.filter(p => !p.breakdown.sCurve.measured && p.breakdown.sCurve.count).length;
   const fromScan = ranking.filter(p => p.breakdown.sCurve.measured?.method === "scan").length;
-  const shapeSummary = `S 型曲线有 ${fromSide} 位依据侧面实拍、${fromThree} 位按三围评估${fromScan ? "、" + fromScan + " 位依据三维体扫" : ""}。`;
-  const ranked = ranking.filter(p => p.rank !== null).length;
-  const sideMissing = ranking.filter(p => p.breakdown.sCurve.points === null).length;
-  const missingSummary = sideMissing ? `其中 ${sideMissing} 位的 S 型曲线仍缺直接轮廓或可比的完整三围。` : "";
-  return `本期 ${ranking.length} 位人物中，${withData} 位有可追溯的公开身体数据，共 ${records} 条记录。${measuredSummary}${shapeSummary}七项齐全的 ${ranked} 位进入排名，其余 ${ranking.length - ranked} 位列为待补证据。${missingSummary}`;
+  const shapeText = ranking.filter(p => p.breakdown.sCurve.textEstimate).length;
+  const shapeReference = ranking.filter(p => p.breakdown.sCurve.reference).length;
+  const shapeSummary = `S 型曲线有 ${fromSide} 位依据侧面实拍、${fromThree} 位按三围评估${fromScan ? "、" + fromScan + " 位依据三维体扫" : ""}、${shapeText} 位按文字估评、${shapeReference} 位采用参考值。`;
+  const withReference = ranking.filter(p => p.referenceCount > 0).length;
+  const fromText = ranking.reduce((n,p) => n + p.textCount, 0);
+  return `本期 ${ranking.length} 位均参与综合排名。公开身体数据共 ${records} 条，涉及 ${withData} 位。${measuredSummary}${shapeSummary}共 ${fromText} 个分项按文字估评，${withReference} 位的总分含本期参考值。`;
 }
 
 export const batches = ["east", "korea", "south"];
@@ -126,23 +129,48 @@ export function sampleScope(people) {
 
 export function rankPeople(people) {
   const records = people.map(person => {
-    const breakdown = {};
     const measured = measuredRatings(person);
-    let numerator = 0;
+    const breakdown = {};
     for (const { key, weight } of dimensions) {
       const values = person.photos.map(photo => photo[key]).filter(Number.isInteger);
-      const count = values.length;
-      const sum = values.reduce((total, value) => total + value, 0);
-      // 6 is divisible by each possible evidence count (1, 2 or 3).
-      // Keeping the weighted total in units of 1/24 preserves exact ties.
-      const units = measured[key] ? weight * measured[key].grade * 6 : count ? weight * sum * (6 / count) : null;
       const photoNumbers = person.photos.flatMap((photo, i) => Number.isInteger(photo[key]) ? [i + 1] : []);
-      breakdown[key] = { count, photoNumbers, photoValues: values, measured: measured[key], points: units === null ? null : units / 24 };
-      if (units === null) numerator = null;
-      else if (numerator !== null) numerator += units;
+      // Units of 1/48 represent each three-photo average and each even-sample median exactly.
+      let units = null;
+      if (measured[key]) units = weight * measured[key].grade * 12;
+      else if (values.length) units = weight * values.reduce((a,b) => a+b,0) * (12 / values.length);
+      breakdown[key] = { count: values.length, photoNumbers, photoValues: values, measured: measured[key], units };
     }
-    return { ...person, breakdown, numerator, score: numerator === null ? null : numerator / 24 };
+    return { ...person, breakdown, textCount: 0, referenceCount: 0 };
   });
+
+  for (const { key, weight } of dimensions) {
+    const observed = records.map(p => p.breakdown[key].units).filter(Number.isInteger).sort((a,b) => a-b);
+    const middle = Math.floor(observed.length / 2);
+    const median = observed.length ? (observed[middle] + observed[Math.floor((observed.length-1)/2)]) / 2 : null;
+    for (const person of records) {
+      const detail = person.breakdown[key];
+      if (detail.units === null) {
+        const estimate = person.textEstimates?.[key];
+        if (estimate) {
+          if (!Number.isInteger(estimate.grade) || estimate.grade < 0 || estimate.grade > 4) throw new Error(person.id + " 文字估评档位无效");
+          detail.textEstimate = estimate;
+          detail.units = weight * estimate.grade * 12;
+          person.textCount++;
+        } else if (median !== null) {
+          detail.reference = { sampleSize: observed.length, points: median / 48 };
+          detail.units = median;
+          person.referenceCount++;
+        }
+      }
+      detail.points = detail.units === null ? null : detail.units / 48;
+    }
+  }
+  for (const record of records) {
+    const cells = Object.values(record.breakdown);
+    // A future cohort with no direct comparison cases for an entire axis has no median.
+    record.numerator = cells.every(d => d.units !== null) ? cells.reduce((n,d) => n + d.units, 0) : null;
+    record.score = record.numerator === null ? null : record.numerator / 48;
+  }
   records.sort((a,b) => (b.numerator ?? -1) - (a.numerator ?? -1) || a.id.localeCompare(b.id, "en"));
   let rank = 0;
   return records.map((record, index) => {

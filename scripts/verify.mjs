@@ -42,6 +42,26 @@ const unsupported = {...example,photos:example.photos.map(p => ({...p,waistHip:n
 assert.equal(rankPeople([unsupported])[0].score,null);
 assert.ok(rankPeople([{...unsupported,measurements:[measuredWaist(75)]}])[0].rank === 1);
 
+// The median uses one direct score per person from the entire unfiltered cohort.
+const missing = {...unsupported,id:"missing"};
+const upper = {...example,id:"upper",photos:example.photos.map(p=>({...p,waistHip:4}))};
+const lower = {...example,id:"lower",photos:example.photos.map((p,i)=>({...p,waistHip:i===0?1:2}))};
+const estimate = { grade: 0, note:"两份独立报道", sources:["https://one.example/a","https://two.example/b"] };
+const textual = {...missing,id:"text",textEstimates:{waistHip:estimate}};
+const cohort = rankPeople([textual,upper,missing,lower]);
+const rankedExample = id => cohort.find(p => p.id===id);
+assert.equal(rankedExample("missing").breakdown.waistHip.reference.points,10.625);
+assert.equal(rankedExample("missing").breakdown.waistHip.reference.sampleSize,2);
+assert.equal(rankedExample("missing").referenceCount,1);
+assert.equal(rankedExample("text").breakdown.waistHip.points,0);
+assert.equal(rankedExample("text").textCount,1);
+assert.equal(rankedExample("text").referenceCount,0);
+const withDirectAndText = rankPeople([{...upper,textEstimates:{waistHip:estimate}}])[0];
+assert.equal(withDirectAndText.breakdown.waistHip.points,15);
+assert.equal(withDirectAndText.textCount,0);
+assert.deepEqual(cohort.map(p=>p.id),["upper","missing","lower","text"]);
+assert.equal(rankPeople([]).length,0);
+
 const sizeSet = { values:{bust:90,waist:72,hip:100}, use:["bustWaistHip"] };
 const missingSide = {...example,photos:example.photos.map(p => ({...p,sCurve:null}))};
 const withSizes = records => rankPeople([{...missingSide,measurements:records}])[0];
@@ -105,6 +125,14 @@ for (const p of people) {
     }
     assert.ok(r.use === undefined || (Array.isArray(r.use) && r.use.every(k => Object.hasOwn(ratioRules,k))), p.id + " 采用口径");
   }
+  for (const [key,estimate] of Object.entries(p.textEstimates ?? {})) {
+    assert.ok(dimensions.some(d => d.key === key), p.id + " 文字分项无效");
+    assert.ok(Number.isInteger(estimate.grade) && estimate.grade >= 0 && estimate.grade <= 4 && estimate.note.trim(), p.id + " 文字评分");
+    assert.ok(Array.isArray(estimate.sources) && estimate.sources.length >= 2, p.id + " 文字出处不足");
+    estimate.sources.forEach(url => checkLink(url,p.id + " 文字出处"));
+    assert.equal(new Set(estimate.sources).size,estimate.sources.length,p.id + " 文字来源重复");
+    assert.ok(new Set(estimate.sources.map(url => new URL(url).hostname.replace(/^www\./,""))).size >= 2, p.id + " 文字独立来源不足");
+  }
   assert.equal(p.photos.length, 3, p.id);
   for (const [index, photo] of p.photos.entries()) {
     const label = p.id + " #" + (index + 1);
@@ -138,9 +166,13 @@ for (const item of await readdir(resolve(root,"images"), { recursive:true, withF
   assert.ok(paths.has(path), "未引用的图片 " + path);
 }
 const ranking = rankPeople(people);
-const ranked = ranking.filter(p => p.rank !== null);
+assert.equal(ranking.length,50);
+assert.ok(ranking.every(p => p.rank >= 1 && Number.isFinite(p.score)), "全员须有有效分数和名次");
+const withReference = ranking.filter(p => p.referenceCount > 0).length;
 const validCells = people.flatMap(p => p.photos).reduce((n,p) => n + dimensions.filter(d => p[d.key] !== null).length, 0);
 for (const [i,p] of ranking.entries()) {
+  assert.equal(p.referenceCount,dimensions.filter(d => p.breakdown[d.key].reference).length);
+  assert.equal(p.textCount,dimensions.filter(d => p.breakdown[d.key].textEstimate).length);
   const contributions = dimensions.map(d => {
     const values = p.photos.map(photo => photo[d.key]).filter(v => v !== null);
     assert.equal(p.breakdown[d.key].count, values.length);
@@ -160,43 +192,57 @@ for (const [i,p] of ranking.entries()) {
       assert.equal(p.breakdown[d.key].points,points,p.id + " 数值换分");
       return points;
     }
-    if (!values.length) return null;
+    if (!values.length) {
+      const detail = p.breakdown[d.key];
+      if (p.textEstimates?.[d.key]) {
+        assert.deepEqual(detail.textEstimate,p.textEstimates[d.key]);
+        assert.equal(detail.reference,undefined);
+        return detail.textEstimate.grade*d.weight/4;
+      }
+      const pool = people.flatMap(q => {
+        const measured = measuredRatings(q)[d.key];
+        if (measured) return [measured.grade*d.weight/4];
+        const grades = q.photos.map(ph=>ph[d.key]).filter(Number.isInteger);
+        return grades.length ? [grades.reduce((a,b)=>a+b)/grades.length*d.weight/4] : [];
+      }).sort((a,b)=>a-b);
+      const median = (pool[Math.floor(pool.length/2)] + pool[Math.floor((pool.length-1)/2)]) / 2;
+      assert.equal(detail.reference?.sampleSize,pool.length);
+      assert.ok(Math.abs(detail.reference.points-median)<1e-9);
+      return median;
+    }
     return (values.reduce((sum, value) => sum + value, 0) / values.length) * d.weight / 4;
   });
-  if (contributions.includes(null)) {
-    assert.equal(p.score, null);
-    assert.equal(p.rank, null);
-    assert.ok(i >= ranked.length);
-  } else {
-    assert.ok(Math.abs(p.score - contributions.reduce((sum,v) => sum + v, 0)) < 1e-9);
-    assert.equal(p.rank, ranked.findIndex(other => other.numerator === p.numerator) + 1);
-    assert.ok(i === 0 || p.score <= ranked[i-1].score);
-  }
+  for (const [j,d] of dimensions.entries()) assert.ok(Math.abs(p.breakdown[d.key].points-contributions[j]) < 1e-9,p.id + " " + d.key);
+  assert.ok(Math.abs(p.score - contributions.reduce((sum,v) => sum + v, 0)) < 1e-9);
+  assert.equal(p.rank, ranking.findIndex(other => other.numerator === p.numerator) + 1);
+  assert.equal(p.tied,ranking.filter(other => other.numerator === p.numerator).length > 1);
+  assert.ok(i === 0 || p.score <= ranking[i-1].score);
 }
 const md = value => String(value).replace(/([\\|\[\]*_])/g,"\\$1").replace(/\s+/g, " ");
 const href = url => "<" + url.replace(/[<>\s]/g, c => encodeURIComponent(c)) + ">";
 const output = [
   "# 明星身材排行榜 · 亚洲特辑第一期", "",
-  "50 位人物，150 张公开实拍。年龄按 2026 年 12 月 3 日计算，入选范围为 18 至 43 周岁。每位入选者在 2023 年 12 月 3 日至 2026 年 12 月 3 日间均有至少两次独立的公开身材赞誉。报道用于筛选名单，七项身材分数另按公开尺寸与实拍计算。", "",
+  "50 位人物，150 张公开实拍。年龄按 2026 年 12 月 3 日计算，入选范围为 18 至 43 周岁。每位入选者在 2023 年 12 月 3 日至 2026 年 12 月 3 日间均有至少两次独立的公开身材赞誉。逐人的入选报道、尺寸、实拍及文字估评来源均可查阅。", "",
   "本期排除现役职业模特。曾以模特为业、现已转为全职演员的人可以入选，人物条目附有职业履历来源。", "",
-  `本期 ${ranked.length} 位进入总榜，${people.length - ranked.length} 位待补证据。`, "",
+  `本期 ${ranking.length} 位一起排名，其中 ${withReference} 位的分数含参考值。同项缺少足够的个人依据时，采用本期有直接依据者的该项中位数。同分并列。`, "",
   `[图文榜单](${site}) · [完整规则](README.md#七项评选体系)`, "",
-  "| 名次 | 人物 | 周岁 | 关联地区 | 领域 | 综合分 / 100 |",
-  "| ---: | --- | ---: | --- | --- | ---: |",
-  ...ranking.map(p => `| ${p.rank ?? "未排名"} | [${md(p.name)}](${site}#star/${p.id}) | ${ageOn(p.birthDate)} | ${md(p.market)} | ${md(p.field)} | ${p.score?.toFixed(1) ?? "资料不足"} |`), "",
+  "| 名次 | 人物 | 周岁 | 关联地区 | 领域 | 综合分 / 100 | 文字估评项 | 参考值项 |",
+  "| ---: | --- | ---: | --- | --- | ---: | ---: | ---: |",
+  ...ranking.map(p => `| ${p.rank} | [${md(p.name)}](${site}#star/${p.id}) | ${ageOn(p.birthDate)} | ${md(p.market)} | ${md(p.field)} | ${p.score.toFixed(1)} | ${p.textCount} | ${p.referenceCount} |`), "",
   "## 照片与原始记录", "", "<details>", "<summary>查看逐人评分、照片与资料出处</summary>", "",
   issueSummary(ranking), "", sampleScope(people), "",
-  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。可比的成组尺寸优先用于对应比例；其余以有效照片的 0–4 分求平均。全期 ${people.length * 3 * dimensions.length} 个照片分项中，${validCells} 项可判断，其余留空。仅七项齐全者计算总分。照片缩放版沿用原许可。`, ""
+  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。可比的成组尺寸优先用于对应比例；其余以有效照片的 0–4 分求平均。全期 ${people.length * 3 * dimensions.length} 个照片分项中，${validCells} 项可判断，其余留空。七项分数按统一权重计入总分。照片缩放版沿用原许可。`, ""
 ];
 for (const p of ranking) {
-  output.push(`### ${p.rank === null ? "未排名" : "第 " + p.rank + " 名"} · ${md(p.name)}（${md(p.latin)}）`, "", `[职业履历](${href(p.careerSource)}) · [人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
+  output.push(`### 第 ${p.rank} 名 · ${md(p.name)}（${md(p.latin)}）`, "", `[职业履历](${href(p.careerSource)}) · [人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
   if (p.careerNote) output.push(md(p.careerNote), "");
   output.push("**近三年入选依据**", "");
   for (const item of p.praise) output.push(`- ${item.date} · ${md(item.summary)} [${md(item.publisher)}](${href(item.source)})`);
   output.push("", "**七项评分**", "");
   for (const d of dimensions) {
     const detail = p.breakdown[d.key];
-    output.push(`- ${d.label} · ${detail.points === null ? "待补证据" : detail.points.toFixed(1) + " / " + d.weight} · ${md(scoreBasis(detail))}${detail.measured ? " · [数值出处](" + href(detail.measured.record.source) + ")" : ""}`);
+    const textLinks = detail.textEstimate?.sources.map((url,i) => "[文字出处 " + (i+1) + "](" + href(url) + ")").join(" · ");
+    output.push(`- ${d.label} · ${detail.points.toFixed(1)} / ${d.weight} · ${md(scoreBasis(detail))}${detail.measured ? " · [数值出处](" + href(detail.measured.record.source) + ")" : ""}${textLinks ? " · " + textLinks : ""}`);
   }
   output.push("", "**公开身体数据**", "");
   if (p.contourScan) output.push(`- ${md(p.contourScan.date)} · 自然站姿三维体扫 · ${md(p.contourScan.note)} [${md(p.contourScan.label)}](${href(p.contourScan.source)})`);
@@ -216,4 +262,4 @@ output.push("</details>", "");
 const expected = output.join("\n");
 if (process.argv.includes("--write")) await writeFile(rankFile, expected);
 else assert.equal((await readFile(rankFile, "utf8")).replaceAll("\r\n","\n"), expected, "运行 node scripts/verify.mjs --write 以同步文字榜单");
-console.log(`已核验 ${people.length} 位人物、${paths.size} 张本地 JPEG、${sources.size} 个图片来源，${validCells} 项有效观察，${ranked.length} 位有名次。`);
+console.log(`已核验 ${people.length} 位人物、${paths.size} 张本地 JPEG、${sources.size} 个图片来源，${validCells} 项有效观察，${ranking.length} 位有名次。`);

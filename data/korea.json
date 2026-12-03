@@ -287,6 +287,16 @@
   {
     "id": "sunmi",
     "name": "宣美",
+    "textEstimates": {
+      "sCurve": {
+        "grade": 3,
+        "note": "《朝鲜 Biz》2024 年 5 月刊载她排练前穿短上衣和牛仔裤的照片，标题点明正侧面可见纤细的 S 型，正文形容腰线收束。NEWSIS 同年 11 月在另一组海边泳装照片中也明确写到 S 型身形，未逐段描述起伏程度。",
+        "sources": [
+          "https://biz.chosun.com/entertainment/tv/2024/05/26/SCHLT3HFVKIPMKJ5US5RODVB6U/",
+          "https://www.newsis.com/view/NISX20241118_0002962525"
+        ]
+      }
+    },
     "latin": "Sunmi",
     "market": "韩国",
     "field": "歌手",
@@ -906,6 +916,16 @@
   {
     "id": "park-jihyo",
     "name": "朴志效",
+    "textEstimates": {
+      "sCurve": {
+        "grade": 3,
+        "note": "《体育朝鲜》在 2024 年 2 月派对主题拍摄花絮中描述了她上身到腹部的起伏，并明确称其呈 S 型。TenAsia 在 2026 年 8 月另一场活动中，描述了贴身黑裙呈现的上身体量、腰线收束和自然延伸至胯部的轮廓。报道没有量出侧面深度。",
+        "sources": [
+          "https://www.sportschosun.com/amp/2024-02-15/202402150100100240013994",
+          "https://www.tenasia.co.kr/article/2026082893444"
+        ]
+      }
+    },
     "latin": "Park Ji-hyo (Jihyo)",
     "market": "韩国",
     "field": "歌手",
