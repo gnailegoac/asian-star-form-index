@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { batches, dimensions, photoTitle, rankPeople, sampleScope } from "../scoring.mjs";
+import { batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const site = "https://gnailegoac.github.io/asian-star-form-index/";
@@ -16,6 +16,38 @@ const fingerprints = new Set();
 const paths = new Set();
 const names = new Set();
 assert.equal(people.length, 50, "本期应收录 50 位人物");
+
+assert.deepEqual(dimensions.map(d => [d.key,d.weight]), [
+  ["vertical",20], ["shoulderHip",20], ["waistHip",15], ["bust",20],
+  ["sCurve",10], ["muscle",10], ["skin",5]
+]);
+// A disclosed ratio replaces a photo rating, including when the photo is missing.
+// Single values from different records must never become one synthetic ratio.
+const example = { id: "example", photos: [1,2,3].map(() => Object.fromEntries(dimensions.map(d => [d.key,3]))), measurements: [] };
+const fixture = records => rankPeople([{ ...example, measurements: records }])[0];
+const measuredWaist = v => ({ values: { waist:v, hip:100 }, use:["waistHip"] });
+for (const [waist,grade] of [[68,4],[82,4],[88,3],[60,2],[110,0]]) {
+  const p = fixture([measuredWaist(waist)]);
+  assert.equal(p.breakdown.waistHip.points,15*grade/4);
+  assert.equal(p.score,75+(grade-3)*15/4);
+}
+assert.deepEqual(measuredRatings({measurements:[{values:{waist:64}},{values:{hip:90}}]}),{});
+assert.throws(() => fixture([{ values:{waist:64}, use:["waistHip"] }]));
+const unsupported = {...example,photos:example.photos.map(p => ({...p,waistHip:null}))};
+assert.equal(rankPeople([unsupported])[0].score,null);
+assert.ok(rankPeople([{...unsupported,measurements:[measuredWaist(75)]}])[0].rank === 1);
+
+const sizeSet = { values:{bust:90,waist:72,hip:100}, use:["bustWaistHip"] };
+const missingSide = {...example,photos:example.photos.map(p => ({...p,sCurve:null}))};
+const withSizes = records => rankPeople([{...missingSide,measurements:records}])[0];
+assert.equal(withSizes([sizeSet]).breakdown.sCurve.points,10);
+assert.equal(withSizes([{...sizeSet,values:{bust:90,waist:63,hip:110}}]).breakdown.sCurve.points,5);
+assert.equal(fixture([sizeSet]).breakdown.sCurve.measured,undefined);
+assert.throws(() => withSizes([{...sizeSet,values:{waist:72,hip:100}}]));
+assert.equal(withSizes([{values:{bust:90}},{values:{waist:72,hip:100}}]).score,null);
+const scanExample={...missingSide,measurements:[sizeSet],contourScan:{source:"https://example.org/scan",note:"test",grade:2}};
+assert.equal(rankPeople([scanExample])[0].breakdown.sCurve.points,5);
+assert.throws(() => rankPeople([{...scanExample,contourScan:{...scanExample.contourScan,grade:6}}]));
 
 function checkLink(link, label) {
   assert.ok(link, label);
@@ -30,23 +62,43 @@ for (const p of people) {
   checkLink(p.bioSource, p.id);
   checkLink(p.careerSource, p.id + " 职业履历");
   assert.ok(!p.field.includes("模特") && p.id !== "ming-xi", p.id + " 不符合本期选人范围");
-  if (p.birthDate) assert.match(p.birthDate, /^\d{4}-\d{2}-\d{2}$/, p.id + " 出生日期");
+  assert.match(p.birthDate, /^\d{4}-\d{2}-\d{2}$/, p.id + " 出生日期");
+  assert.ok(Array.isArray(p.researchSources) && p.researchSources.length, p.id + " 查阅资料");
+  assert.equal(new Set(p.researchSources).size, p.researchSources.length, p.id + " 重复查阅链接");
+  p.researchSources.forEach(url => checkLink(url,p.id + " 查阅资料"));
+  if (p.contourScan) {
+    checkLink(p.contourScan.source,p.id + " 三维体扫");
+    assert.ok(p.contourScan.label && p.contourScan.note,p.id + " 扫描来源与观察");
+    assert.match(p.contourScan.date,/^\d{4}-\d{2}-\d{2}$/,p.id + " 扫描日期");
+    assert.ok(p.contourScan.date >= String(Number(p.birthDate.slice(0,4)) + 18) + p.birthDate.slice(4),p.id + " 扫描时成年");
+  }
+  assert.ok(Array.isArray(p.measurements),p.id + " 公开数据");
+  for (const r of p.measurements) {
+    checkLink(r.source,p.id + " 尺寸出处");
+    assert.ok(typeof r.label === "string" && r.label.trim() && typeof r.note === "string" && r.note.trim(),p.id + " 数据说明");
+    assert.ok(["现场实测","本人披露","机构资料"].includes(r.type),p.id + " 来源类别");
+    assert.ok(r.date === null || /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(r.date),p.id + " 数据日期");
+    assert.ok(r.values && Object.keys(r.values).length + Object.keys(r.ranges ?? {}).length > 0,p.id);
+    for (const [key,limits] of Object.entries(r.ranges ?? {})) {
+      assert.ok(Object.hasOwn(measurementFields,key) && !(key in r.values) && Array.isArray(limits) && limits.length === 2 && limits.every(n => Number.isFinite(n) && n > 0) && limits[0] < limits[1],p.id + " 区间 " + key);
+    }
+    for (const [key,value] of Object.entries(r.values)) {
+      assert.ok(Object.hasOwn(measurementFields,key) && Number.isFinite(value) && value > 0,p.id + " 尺寸 " + key);
+    }
+    assert.ok(r.use === undefined || (Array.isArray(r.use) && r.use.every(k => Object.hasOwn(ratioRules,k))), p.id + " 采用口径");
+  }
   assert.equal(p.photos.length, 3, p.id);
   for (const [index, photo] of p.photos.entries()) {
     const label = p.id + " #" + (index + 1);
     assert.equal(photo.src, `images/${p.id}/${index + 1}.jpg`, label);
-    for (const key of ["caption", "author", "license"]) assert.ok(typeof photo[key] === "string" && photo[key].trim(), label + " " + key);
+    for (const key of ["caption", "formNote", "author", "license"]) assert.ok(typeof photo[key] === "string" && photo[key].trim(), label + " " + key);
     checkLink(photo.source, label);
     checkLink(photo.licenseUrl, label);
     if (photo.authorUrl) checkLink(photo.authorUrl, label);
-    if (photo.date) {
-      assert.match(photo.date, /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/, label + " 拍摄日期");
-      if (p.birthDate) {
-        const adultDate = String(Number(p.birthDate.slice(0,4)) + 18) + p.birthDate.slice(4);
-        const earliestDate = (photo.date + "-01-01").slice(0,10);
-        assert.ok(earliestDate >= adultDate, label + " 日期精度不足以确认拍摄时成年");
-      }
-    }
+    assert.match(photo.date, /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/, label + " 拍摄日期");
+    const adultDate = String(Number(p.birthDate.slice(0,4)) + 18) + p.birthDate.slice(4);
+    const earliestDate = (photo.date + "-01-01").slice(0,10);
+    assert.ok(earliestDate >= adultDate, label + " 日期精度不足以确认拍摄时成年");
     const sourceUrl = decodeURI(photo.source).replaceAll("_"," ");
     assert.ok(!sources.has(sourceUrl), "重复来源 " + label);
     sources.add(sourceUrl);
@@ -73,6 +125,22 @@ for (const [i,p] of ranking.entries()) {
   const contributions = dimensions.map(d => {
     const values = p.photos.map(photo => photo[d.key]).filter(v => v !== null);
     assert.equal(p.breakdown[d.key].count, values.length);
+    if (p.breakdown[d.key].measured) {
+      const match = p.breakdown[d.key].measured;
+      if (match.method === "scan") return match.record.grade * d.weight / 4;
+      const vals = match.record.values;
+      const ratio = { waistHip: vals.waist / vals.hip, shoulderHip: vals.shoulderWidth / vals.hipWidth,
+        sitting: (vals.height - vals.sittingHeight) / vals.height, inseam: vals.inseam / vals.height }[match.method];
+      const rule = ratioRules[match.method];
+      const ratios = match.method === "bustWaistHip" ? [vals.waist/vals.bust,vals.waist/vals.hip] : [ratio];
+      const grades = ratios.map(value => {
+        const gap = [0,1,2,3].find(level => value >= rule.low - level*rule.step - 1e-9 && value <= rule.high + level*rule.step + 1e-9);
+        return gap === undefined ? 0 : 4-gap;
+      });
+      const points = Math.min(...grades) * d.weight / 4;
+      assert.equal(p.breakdown[d.key].points,points,p.id + " 数值换分");
+      return points;
+    }
     if (!values.length) return null;
     return (values.reduce((sum, value) => sum + value, 0) / values.length) * d.weight / 4;
   });
@@ -90,22 +158,34 @@ const md = value => String(value).replace(/([\\|\[\]*_])/g,"\\$1").replace(/\s+/
 const href = url => "<" + url.replace(/[<>\s]/g, c => encodeURIComponent(c)) + ">";
 const output = [
   "# 明星身材排行榜 · 亚洲特辑第一期", "",
-  "50 位人物，150 张公开活动实拍。仅根据照片可见的上下身比例、肩胯比例与腰胯轮廓评分。点击人物页可查看三张照片及每项判分依据。", "",
+  "50 位人物，150 张公开实拍。每人七项，逐项公开资料出处、可用数值、计算过程及照片观察。", "",
   "本期排除现役职业模特。曾以模特为业、现已转为全职演员的人可以入选，人物条目附有职业履历来源。", "",
-  sampleScope(people), "",
+  issueSummary(ranking), "", sampleScope(people), "",
   `[图文榜单](${site}) · [完整规则](${site}#method)`, "",
   "| 名次 | 人物 | 关联地区 | 领域 | 综合分 / 100 |",
   "| ---: | --- | --- | --- | ---: |",
   ...ranking.map(p => `| ${p.rank ?? "未排名"} | [${md(p.name)}](${site}#star/${p.id}) | ${md(p.market)} | ${md(p.field)} | ${p.score?.toFixed(1) ?? "资料不足"} |`), "",
   "## 照片与原始记录", "",
-  `原始评分依次为上下身比例、肩胯比例、腰胯轮廓，权重为 35%、35%、30%。各项以有效照片的 0–4 分取平均。全期 450 项观察中，${validCells} 项有分数，${450 - validCells} 项标为无法判断。三项都具备依据的 ${ranked.length} 位进入排名。缩放版沿用各图原许可。`, ""
+  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。可比的成组尺寸优先用于对应比例；其余以有效照片的 0–4 分求平均。全期 ${people.length * 3 * dimensions.length} 个照片分项中，${validCells} 项可判断，其余留空。仅七项齐全者计算总分。照片缩放版沿用原许可。`, ""
 ];
 for (const p of ranking) {
   output.push(`### ${p.rank === null ? "未排名" : "第 " + p.rank + " 名"} · ${md(p.name)}（${md(p.latin)}）`, "", `[职业履历](${href(p.careerSource)}) · [人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
   if (p.careerNote) output.push(md(p.careerNote), "");
+  output.push("**七项评分**", "");
+  for (const d of dimensions) {
+    const detail = p.breakdown[d.key];
+    output.push(`- ${d.label} · ${detail.points === null ? "待补证据" : detail.points.toFixed(1) + " / " + d.weight} · ${md(scoreBasis(detail))}${detail.measured ? " · [数值出处](" + href(detail.measured.record.source) + ")" : ""}`);
+  }
+  output.push("", "**公开身体数据**", "");
+  if (p.contourScan) output.push(`- ${md(p.contourScan.date)} · 自然站姿三维体扫 · ${md(p.contourScan.note)} [${md(p.contourScan.label)}](${href(p.contourScan.source)})`);
+  if (!p.measurements.length) output.push("本期查阅范围内，尚无可核实的公开尺寸。");
+  for (const r of p.measurements) {
+    output.push(`- ${r.date ?? "日期未载"} · ${r.type} · ${md(measurementText(r))} · ${md(r.note)} [${md(r.label)}](${href(r.source)})`);
+  }
+  output.push("", p.researchSources.map((url,i) => "[查阅资料 " + (i+1) + "](" + href(url) + ")").join(" · "), "", "**三张选照**", "");
   for (const [i,photo] of p.photos.entries()) {
     const author = photo.authorUrl ? `[${md(photo.author)}](${href(photo.authorUrl)})` : md(photo.author);
-    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} ${dimensions.map(d => d.short + " " + (photo[d.key] ?? "无法判断")).join(" / ")}。摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
+    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} ${md(photo.formNote)} ${dimensions.map(d => d.short + " " + (photo[d.key] ?? "无法判断")).join(" / ")}。摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
   }
   output.push("");
 }

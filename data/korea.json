@@ -20,20 +20,30 @@
         "caption": "黑色短上衣露出腰际，腰侧到短裤上缘逐渐向外，双肩与胯部的横向跨度相近。画面止于大腿。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "贴身背心从胸侧过渡到肋缘。近侧上臂自然下垂，局部起伏平顺，皮肤贴合臂形。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/taeyeon/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-yeon_at_Style_Icon_Asia_2016_04.jpg",
-        "title": "Kim Tae-yeon at Style Icon Asia 2016 04.jpg",
-        "author": "Pabian",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2016-03-15",
-        "caption": "银色裙装贴合躯干，腰部轻收，向两侧髋部过渡；肩部略宽于胯部，下腿未入镜。",
+        "source": "https://commons.wikimedia.org/wiki/File:Taeyeon_at_Incheon_Airport_on_31082024_(3).jpg",
+        "title": "Taeyeon at Incheon Airport on 31082024 (3).jpg",
+        "author": "Spes Sublimitas",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2024-08-31",
+        "caption": "日间近景收至腰际，黑色无袖上衣露出上臂。另一侧手抬向脸部。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "放松的右臂从肩下向肘部略有收窄，肌肉起伏较轻。日光下可见皮肤贴合上臂外缘；这里看不到完整的胯部。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 2,
+        "skin": 3
       },
       {
         "src": "images/taeyeon/3.jpg",
@@ -46,8 +56,28 @@
         "caption": "粉色短裙下方可见膝部和双脚，头、躯干与腿部的长度衔接较均衡。蓬起的裙身遮住胯部。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "无袖连衣裙上身顺着胸廓收向腰部。双膝以下完整，后方小腿从肌腹向踝部逐渐变窄。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2010-06-09",
+        "source": "https://v.daum.net/v/20100609094526097?s=print_news",
+        "label": "《韩经 Business》少女时代成员资料表",
+        "type": "机构资料",
+        "values": {
+          "height": 162
+        },
+        "note": "日期为该刊人物资料的刊出日。原表以厘米列身高，未说明测量日期或方法。"
+      }
+    ],
+    "researchSources": [
+      "https://v.daum.net/v/20100609094526097?s=print_news"
     ]
   },
   {
@@ -71,7 +101,12 @@
         "caption": "短上衣与白裤之间露出腰腹，两侧从腰部平顺展开到髋部。肩、胯宽度相近，取景未收全双腿。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "formNote": "抬臂和侧倾牵动腰腹，牛仔衬衣又在胸前起褶。这一角度看不全静立的侧身轮廓。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/im-yoon-ah/2.jpg",
@@ -84,21 +119,46 @@
         "caption": "全身照中，敞开的风衣露出上衣、裤腰和双脚，下身显得略长。风衣覆盖身体两侧，肩胯实宽难以辨认。",
         "vertical": 4,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "风衣中央可见贴身白上衣随胸廓过渡至肋下。两侧被风衣遮住，图中只有正面轮廓。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/im-yoon-ah/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:YoonA_at_Style_Icon_Asia_2016_01.jpg",
-        "title": "YoonA at Style Icon Asia 2016 01.jpg",
-        "author": "Pabian",
+        "source": "https://commons.wikimedia.org/wiki/File:180721_HConnect_Yoona_in_Singapore_04.jpg",
+        "title": "180721 HConnect Yoona in Singapore 04.jpg",
+        "author": "태로로",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2016-03-15",
-        "caption": "银色服装的贴身部分沿腰侧收窄，再向胯侧展开。上身朝向与髋部有夹角，裙摆流苏也遮去部分轮廓。",
+        "date": "2018-07-21",
+        "caption": "允儿在新加坡活动现场近侧面站立，胸前、水平裙腰与上臀在同一视角中可见。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "formNote": "侧影中胸前向腰带收回，裙面在上臀处又向身后展开。未把更下方散开的裙摆算入轮廓。近侧上臂放低，肩下至肘上起伏平缓，皮肤随之贴合。",
+        "bust": null,
+        "sCurve": 3,
+        "muscle": 3,
+        "skin": 3
       }
+    ],
+    "measurements": [
+      {
+        "date": "2024",
+        "source": "https://mobile.newsis.com/view/NISX20240702_0002795003",
+        "label": "允儿个人频道谈近期体检，Newsis 具名报道",
+        "type": "本人披露",
+        "values": {
+          "height": 169
+        },
+        "note": "本人称体检两次均为 169 点几厘米；原话未说出小数，仅记录整数部分。视频拍摄及两次体检的具体日期未披露。"
+      }
+    ],
+    "researchSources": [
+      "https://mobile.newsis.com/view/NISX20240702_0002795003"
     ]
   },
   {
@@ -113,16 +173,21 @@
     "photos": [
       {
         "src": "images/kim-hyoyeon/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:KCON_2014_Girls_Generation.jpg",
-        "title": "KCON 2014 Girls Generation.jpg",
-        "author": "Arielle Castillo",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "date": "2014-08-10",
-        "caption": "合照中金孝渊在左起第三位，双手轻扶长发。腰部到双脚的长度与上身衔接均衡，外张裙摆遮住胯线。",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyoyeon_and_Sunny_at_Music_Bank_on_August_21,_2015.jpg",
+        "title": "Hyoyeon and Sunny at Music Bank on August 21, 2015.jpg",
+        "author": "SparkleS805",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2015-08-21",
+        "caption": "音乐节目录制前的户外全身照。左侧戴浅蓝帽、穿白色无袖上衣和牛仔裤者为孝渊，头、躯干和腿脚均入镜。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "同伴轻挽着她弯曲的前臂，肩下上臂自然下垂，向肘部轻微收窄，户外光下皮肤沿臂形贴合。上衣在胸前宽松。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/kim-hyoyeon/2.jpg",
@@ -135,21 +200,46 @@
         "caption": "黑色上衣与短裤勾出肩、胯外缘，肩部略宽，腰侧到髋部有柔和的弧度。取景在膝部附近截止。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "贴身黑背心可见胸侧向腋下延伸的斜线。持麦克风一侧上臂自然向下，肩下略鼓，再收向肘部；红光覆盖皮肤。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       },
       {
         "src": "images/kim-hyoyeon/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kim_Hyo_Yeon_at_SBS_Gayo_Daejeon_2013.jpg",
-        "title": "Kim Hyo Yeon at SBS Gayo Daejeon 2013.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyoyeon_at_Diet_Look_Concert_in_September_2012_05.jpg",
+        "title": "Hyoyeon at Diet Look Concert in September 2012 05.jpg",
         "author": "Pabian",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2013-12-29",
-        "caption": "短上衣下方可见腰腹及裤腰，腰侧略向内，再过渡到髋侧；外搭的装饰衣片超出肩头。",
+        "date": "2012-09-01",
+        "caption": "坐姿近照中，深色上衣贴近胸廓，双手轻放在腿上。坐姿限制了对全身分段的判断。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "formNote": "条纹衣身随胸廓转折，裸露上臂向肘部逐渐收细。定向舞台灯在皮肤上形成亮斑。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2010-06-09",
+        "source": "https://v.daum.net/v/20100609094526097?s=print_news",
+        "label": "《韩经 Business》少女时代成员资料表",
+        "type": "机构资料",
+        "values": {
+          "height": 158
+        },
+        "note": "日期为该刊人物资料的刊出日。原表以厘米列身高，未说明测量日期或方法。"
+      }
+    ],
+    "researchSources": [
+      "https://v.daum.net/v/20100609094526097?s=print_news"
     ]
   },
   {
@@ -173,34 +263,90 @@
         "caption": "在电视台外的全身照中，修身牛仔裤从髋部一直延伸至靴口，下身相对略长。外套遮住两侧腰线和部分肩部。",
         "vertical": 4,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "皮夹克遮住躯干两侧和双臂，里面的黑色上衣只露出中段。可见全身长度，侧面和肌肤证据有限。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/sunmi/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:171001_%EC%84%A0%EB%AF%B8_02.jpg",
-        "title": "171001 선미 02.jpg",
-        "author": "HeyDay",
+        "source": "https://duckleavepics.tistory.com/77",
+        "title": "230525 고려대학교 석탑대동제 - 선미 SUNMI · 선미01.jpg",
+        "author": "덕후는 사진을 남긴다",
         "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-10-01",
-        "caption": "近正面照片中，肩端和贴身短裤两侧的跨度接近。白色衬衫的下摆遮住腰到上胯的过渡，下半段双腿在画外。",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ko",
+        "date": "2023-05-25",
+        "caption": "韩国高丽大学校庆现场，宣美穿红色短上衣和牛仔短裤。正面可见肩与胯的宽度接近，腰侧收进后向髋部展开。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": 3,
+        "formNote": "两手在胸前，一侧衣袖遮住下胸缘。裤腰以上可见腹部，但灯光从侧面直射，肌肉与皮肤细节留空。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/sunmi/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sunmi_at_the_Korea_University_Seoktap_Daedongje_Festival_on_May_25,_2023_4.jpg",
-        "title": "Sunmi at the Korea University Seoktap Daedongje Festival on May 25, 2023 4.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunmi_at_the_Korea_University_Seoktap_Daedongje_Festival_on_May_25,_2023_2.jpg",
+        "title": "Sunmi at the Korea University Seoktap Daedongje Festival on May 25, 2023 2.jpg",
         "author": "덕후는 사진을 남긴다",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2023-05-25",
-        "caption": "红色短上衣下方露出腰腹，腰侧向低腰牛仔裤的髋侧平顺展开。肩部有头发和衣袖遮挡。",
+        "caption": "同场近景中，罗纹短上衣贴合下胸廓，腹部只露出一小段，胯部未入镜。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "formNote": "胸前的弧度平顺转向胸侧，再收向下胸廓。衣袖覆盖上臂，画面为斜正面，无法连接腰臀后三段。",
+        "bust": 4,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2017-08-23",
+        "source": "https://www.osen.co.kr/article/G1110715751",
+        "label": "MBC every1《一周的偶像》，OSEN 节目报道",
+        "type": "现场实测",
+        "values": {
+          "sittingHeight": 90,
+          "legOther": 110
+        },
+        "note": "播出当日的报道记载，节目取下鞋垫后量得腿长 110 厘米，随后公布坐高 90 厘米。节目未说明腿长的上端标志点，没有同场站高，不能换算腿身比例。"
+      },
+      {
+        "date": "2017-12-02",
+        "source": "https://www.youtube.com/watch?v=6AKjayF6jPo",
+        "label": "JTBC《认识的哥哥》官方片段",
+        "type": "本人披露",
+        "values": {
+          "height": 166,
+          "legOther": 110
+        },
+        "note": "日期为播出日。节目中本人称身高 166 厘米、腿长 110 厘米，未说明腿长从哪里起量，也未在此次节目实测。"
+      },
+      {
+        "date": "2018-05-07",
+        "source": "https://enews.imbc.com/News/RetrieveNewsInfo/233130",
+        "label": "MBC《Section TV 演艺通信》节目图文",
+        "type": "现场实测",
+        "values": {
+          "legOther": 105
+        },
+        "note": "日期为播出日。节目记者拿软尺量得腿长 105 厘米，报道未明确起止点或同场站高。"
+      }
+    ],
+    "researchSources": [
+      "https://www.osen.co.kr/article/G1110715751",
+      "https://www.youtube.com/watch?v=6AKjayF6jPo",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/233130",
+      "https://enews.imbc.com/News/RetrieveNewsInfo/213604",
+      "https://www.mk.co.kr/news/entertain/8078875"
     ]
   },
   {
@@ -224,20 +370,30 @@
         "caption": "合照左侧的裴秀智穿浅蓝色连衣裙，躯干与膝、踝的相对位置均有呈现，下身略长。裙摆向外展开，遮住胯线。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "蓝色无袖裙的上身随胸廓收窄。双手轻搭在身前，上臂的起伏较轻，外侧皮肤大致贴合。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 2,
+        "skin": 3
       },
       {
         "src": "images/bae-suzy/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_at_2014_K-Pop_Awards_red_carpet_03.jpg",
-        "title": "Bae Suzy at 2014 K-Pop Awards red carpet 03.jpg",
-        "author": "Idol Story",
-        "license": "CC BY 2.0 kr",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
-        "date": "2014-02-12",
-        "caption": "深色贴身裙装勾出腰部的轻微内收，以及向上胯展开的线条。下缘只收进部分胯部，腿部在画外。",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Bo-gum_%EB%B0%95%EB%B3%B4%EA%B2%80_%E6%9C%B4%E5%AF%B6%E5%8A%8D_and_Bae_Suzy_at_the_54th_Baeksang_Arts_Awards_01.jpg",
+        "title": "Park Bo-gum 박보검 朴寶劍 and Bae Suzy at the 54th Baeksang Arts Awards 01.jpg",
+        "author": "blessingbell",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-05-03",
+        "caption": "白色礼服靠近侧面，画面左侧为裴秀智。腰后线与裙身贴合的上臀可辨，腿脚在取景外。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "formNote": "她直立持麦，胸前线可从前臂间辨认，腰后稍收再转向臀后。两臂弯曲，亮白的舞台光遮去局部皮肤细节。",
+        "bust": 3,
+        "sCurve": 3,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/bae-suzy/3.jpg",
@@ -250,8 +406,28 @@
         "caption": "印花短上衣与牛仔裤露出腰线的位置，肩部和髋侧宽度接近，腰到上胯的过渡较柔和。前景横杆挡住一部分裤装。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "吊带上衣勾出胸侧弧线，垂在身旁的上臂从肩下逐渐收窄。光线均匀，可以观察局部肌肤的贴合程度。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://sp.kdaisuki.jp/star/profile/?id=1124",
+        "label": "韩流大好き！秀智成年艺人资料页",
+        "type": "机构资料",
+        "values": {
+          "height": 168
+        },
+        "note": "公开资料栏列身高 168 厘米，未注明测量方法或日期。此页已收录她成年后的作品与获奖经历。"
+      }
+    ],
+    "researchSources": [
+      "https://sp.kdaisuki.jp/star/profile/?id=1124"
     ]
   },
   {
@@ -275,34 +451,76 @@
         "caption": "黑色短裙与连裤袜让躯干、膝部和双脚的位置容易辨认，下身略长；侧前方能看见腰部到髋侧的缓弧。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "黑色针织裙在腋下至腰部有一段平缓过渡。长袖和深色连裤袜覆盖四肢，近侧手臂遮住侧胸。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/iu/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:IU_at_her_concert_%27Just_One_Step..._So_Much_More%27,_31_May_2014_06.jpg",
-        "title": "IU at her concert 'Just One Step... So Much More', 31 May 2014 06.jpg",
-        "author": "MoonSoshi9",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2014-05-31",
-        "caption": "正面可对照肩端和牛仔裤的髋部外缘，两者宽度接近。花衬衫在腰际有褶量，画面下缘也截去了双腿。",
+        "source": "https://commons.wikimedia.org/wiki/File:IU_at_Melon_Music_Awards,_13_November_2014_06.jpg",
+        "title": "IU at Melon Music Awards, 13 November 2014 06.jpg",
+        "author": "달빛마차 (@MoonLight_iu)",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2014-11-13",
+        "caption": "颁奖现场的黑色花裙贴身，两肩与上胯宽度接近，腰际至髋部自然展开。双手轻持奖座。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": 3,
+        "formNote": "胸前到两侧平缓收窄。上臂自然垂在体侧，向肘部的过渡清楚；手臂外侧与局部皮肤在正面中性光下贴合。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/iu/3.jpg",
-        "source": "https://www.flickr.com/photos/59143760@N00/14965976031",
-        "title": "IU-01147",
-        "author": "mduangdara",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
-        "date": "2014-08-09",
-        "caption": "全身侧影中，从腰际到膝、踝的距离与上身长度大致协调。白色短裙的外摆遮住胯部轮廓。",
-        "vertical": 3,
+        "source": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_President_Park_Arirang_Concert_27_(10552605905).jpg",
+        "title": "KOCIS Korea President Park Arirang Concert 27 (10552605905).jpg",
+        "author": "Jeon Han / Korea.net, Korean Culture and Information Service",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2013-10-27",
+        "caption": "画面前方穿黑色针织裙者接近侧身站立。胸腰、腰后与臀后线可沿贴身面料辨认。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "近侧胳膊落在躯干中段，胸前外缘仍清楚。胸下轻收，腰后弧线再向臀后展开，双腿完整长度在取景外。",
+        "bust": 3,
+        "sCurve": 3,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2012-05-29",
+        "source": "https://news.sbs.co.kr/news/endPage.do?news_id=N1001208509",
+        "label": "SBS《强心脏》及次日 SBS 新闻视频",
+        "type": "现场实测",
+        "values": {
+          "height": 161.7
+        },
+        "note": "日期为节目播出日。SBS 画面及文字报道给出仪器测得的身高 161.7 厘米。"
+      },
+      {
+        "date": "2012-11-11",
+        "source": "https://www.osen.co.kr/article/G1109498410",
+        "label": "MBC《胜负之神》，OSEN 节目报道",
+        "type": "现场实测",
+        "values": {
+          "waist": 58.42
+        },
+        "note": "节目中用卷尺隔着衣服测量，读数为 23 英寸，按每英寸 2.54 厘米换算。未同时测量臀围。"
+      }
+    ],
+    "researchSources": [
+      "https://news.sbs.co.kr/news/endPage.do?news_id=N1001208509",
+      "https://www.osen.co.kr/article/G1109498410",
+      "https://news.nate.com/view/20121111n14835"
     ]
   },
   {
@@ -326,20 +544,30 @@
         "caption": "画面中央的华莎穿短款上衣和短裤，腰侧内收后向髋侧展开，肩部与胯部的跨度相近。屈膝幅度较大。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "formNote": "整组舞者正在变换步姿，人物所占画幅较小。黑白影像能辨腰线，难以读出放松肌肉或皮肤细节。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/hwasa/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:190920_%EC%B2%AD%EC%A3%BC_%EC%A4%91%EA%B5%AD%EC%9D%B8_%EC%9C%A0%ED%95%99%EC%83%9D_%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C_%EB%A7%88%EB%A7%88%EB%AC%B4_%ED%99%94%EC%82%AC.jpg",
-        "title": "190920 청주 중국인 유학생 페스티벌 마마무 화사.jpg",
-        "author": "ssovelys2",
+        "source": "https://commons.wikimedia.org/wiki/File:190427_Mamamoo_Hwasa.jpg",
+        "title": "190427 Mamamoo Hwasa.jpg",
+        "author": "open!sesame",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2019-09-20",
-        "caption": "白色短上衣与红色裤腰之间露出腹部，两侧从腰向髋平滑展开。长发和手臂遮住了一侧肩端。",
+        "date": "2019-04-27",
+        "caption": "花色吊带上衣贴合胸廓，高腰长裤较宽松。人物稍微转向镜头，取景未到双脚。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 4
+        "waistHip": null,
+        "formNote": "胸前至胸侧的走势连贯，放低的上臂有适度起伏。可见局部皮肤随臂形过渡；髋部被宽裤遮住。",
+        "bust": 4,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/hwasa/3.jpg",
@@ -352,8 +580,28 @@
         "caption": "全身侧影里，躯干与双腿衔接均衡，膝部、脚踝和脚掌均入镜。侧身角度压缩了两侧肩、胯的距离。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "画面前方穿黑衣者自然侧立，胸前、肋下和腰后到臀部的轮廓连续。后方浅色衣装与她的臀后线分界清楚。",
+        "bust": 4,
+        "sCurve": 4,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2022-10-08",
+        "source": "https://www.tenasia.co.kr/article/2022100956064",
+        "label": "JTBC《认识的哥哥》，TenAsia 节目报道",
+        "type": "本人披露",
+        "values": {
+          "height": 160
+        },
+        "note": "日期为播出日。华莎在节目中口述自己的身高为 160 厘米，没有当场测量。"
+      }
+    ],
+    "researchSources": [
+      "https://www.tenasia.co.kr/article/2022100956064"
     ]
   },
   {
@@ -368,29 +616,39 @@
     "photos": [
       {
         "src": "images/seulgi/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:16.08.06_%EA%B3%BC%ED%95%99%EC%B0%BD%EC%9D%98%EC%B6%95%EC%A0%84_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_%EC%8A%AC%EA%B8%B0.jpg",
-        "title": "16.08.06 과학창의축전 레드벨벳 슬기.jpg",
-        "author": "by 안쓰",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "date": "2016-08-06",
-        "caption": "短上衣式连衣裙下可以看到双腿和鞋，腿部相对上身略长。服装在腰胯处直垂，真实外缘难以分辨。",
-        "vertical": 4,
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Velvet_at_KCON_2015_DSC03335_(20412974292).jpg",
+        "title": "Red Velvet at KCON 2015 DSC03335 (20412974292).jpg",
+        "author": "mduangdara from Midlothian, VA, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2015-08-02",
+        "caption": "演出间隙，绿裙、橙色上衣的涩琪双脚落地，头顶到鞋底完整入镜。肩臂自然垂在身旁。",
+        "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "小腿的肌腹缓缓收向踝部。橙色上衣面料宽松，图像颗粒影响皮肤细节，百褶裙使胯部外缘无法辨认。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       },
       {
         "src": "images/seulgi/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kang_Seul-gi_at_Asia_Song_Festival_2018_in_October_03,_2018_(3).jpg",
-        "title": "Kang Seul-gi at Asia Song Festival 2018 in October 03, 2018 (3).jpg",
-        "author": "SeulRene 'IS' LOVE❤",
+        "source": "https://commons.wikimedia.org/wiki/File:170520_RCY_%ED%87%B4%EA%B7%BC%EA%B8%B8_%26_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%B6%9C%EA%B5%AD_(3).jpg",
+        "title": "170520 RCY 퇴근길 & 인천공항 출국 (3).jpg",
+        "author": "Hydrogen",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2018-10-03",
-        "caption": "短上衣露出腰腹，腰侧从窄处向髋部缓缓展开。双臂抬高遮住部分肩端，画面止于胯部附近。",
+        "date": "2017-05-20",
+        "caption": "画面左侧能看到腰带以下的髋部逐渐向外展开，另一侧被手袋覆盖。宽领短袖贴合度有限。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "右臂自然垂落，明暗交界处可见前臂轻微起伏和皮肤的贴合。宽松上衣和手袋遮挡胸侧与部分胯部。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 2,
+        "skin": 3
       },
       {
         "src": "images/seulgi/3.jpg",
@@ -403,8 +661,39 @@
         "caption": "合照中姜涩琪在右侧。牛仔短裤勾出髋部，两侧跨度与肩端大致相近；敞开的外套和双手遮住了腰线。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "右侧穿浅色短裤者双手交叠，外套遮住胸和腰。活动灯光照亮双腿，局部阴影及表面细节较少。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2017",
+        "source": "https://www.dispatch.co.kr/1053527",
+        "label": "Dispatch 引述涩琪本人的身高说明",
+        "type": "本人披露",
+        "values": {
+          "height": 161
+        },
+        "note": "2017 年 12 月 29 日报道引述本人称实际身高约 161 厘米，未说明测量日期和方法。"
+      },
+      {
+        "date": "2023-05-26",
+        "source": "https://www.25ans.jp/celebrity/celebrity-life/g43923828/redvelvet-profile-230526/",
+        "label": "日本《25ans》Red Velvet 成员档案",
+        "type": "机构资料",
+        "values": {
+          "height": 161
+        },
+        "note": "日期为档案刊出日。涩琪人物卡列身高 161 厘米，未注明测量方法或日期。"
+      }
+    ],
+    "researchSources": [
+      "https://www.dispatch.co.kr/1053527",
+      "https://www.25ans.jp/celebrity/celebrity-life/g43923828/redvelvet-profile-230526/"
     ]
   },
   {
@@ -428,7 +717,12 @@
         "caption": "黑色贴身短裙显出腰侧缓缓展开的轮廓，躯干至膝、踝的长度衔接均衡。下沿切去部分脚掌。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "黑色吊带上衣的胸侧顺接胸廓。肩臂和大腿的高光细节丢失，正面取景也看不到臀后线。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/kwon-yuri/2.jpg",
@@ -441,21 +735,46 @@
         "caption": "露肩白裙勾出双肩和髋侧，肩部与胯部宽度接近，腰部到髋部的曲线连续。裙摆下段未入镜。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "formNote": "白色贴身礼服可辨胸前至两侧的过渡。左臂自然垂落时上臂到肘部线条连续，光照下皮肤贴合。",
+        "bust": 4,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4
       },
       {
         "src": "images/kwon-yuri/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kwon_Yuri_at_the_Expo_2012_Yeosu.jpg",
-        "title": "Kwon Yuri at the Expo 2012 Yeosu.jpg",
-        "author": "livingocean",
-        "license": "CC BY 2.0 kr",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
-        "date": "2012-07-12",
-        "caption": "黑色短裤露出胯部的横向轮廓，双肩与胯部跨度相近。上衣在腰部外翻，遮住腰侧的自然过渡。",
+        "source": "https://commons.wikimedia.org/wiki/File:240310_Yuri_@AFA.jpg",
+        "title": "240310 Yuri @AFA.jpg",
+        "author": "Spes Sublimitas",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2024-05-05",
+        "caption": "黑色礼服上身贴合，腰部略收后向画面右边的上胯展开，取景止于大腿上方。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": null
+        "shoulderHip": null,
+        "waistHip": 3,
+        "formNote": "抹胸边缘以下可见胸前向躯干过渡。轻搭双手时两侧上臂均放松，近侧上臂皮肤随轮廓平顺起伏。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       }
+    ],
+    "measurements": [
+      {
+        "date": "2010-06-09",
+        "source": "https://v.daum.net/v/20100609094526097?s=print_news",
+        "label": "《韩经 Business》少女时代成员资料表",
+        "type": "机构资料",
+        "values": {
+          "height": 167
+        },
+        "note": "日期为该刊人物资料的刊出日。原表以厘米列身高，未说明测量日期或方法。"
+      }
+    ],
+    "researchSources": [
+      "https://v.daum.net/v/20100609094526097?s=print_news"
     ]
   },
   {
@@ -479,20 +798,30 @@
         "caption": "白色短上衣配贴身牛仔裤，躯干和双腿的分界清楚，腿部略长。腰侧内收后平顺过渡到髋侧。",
         "vertical": 4,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "formNote": "敞开外搭露出白色上下缘贴身的上衣，可见胸廓前方的转折。手臂和身体两侧仍受衣物遮挡。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/chungha/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:09%EC%9B%94_26%EC%9D%BC_%EB%AE%A4%EC%BD%98_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_MUCON_Showcase_(100).jpg",
-        "title": "09월 26일 뮤콘 쇼케이스 MUCON Showcase (100).jpg",
-        "author": "사진&여행 (生活의發見)",
+        "source": "https://commons.wikimedia.org/wiki/File:170716_%EA%B9%80%EC%B2%AD%ED%95%982.png",
+        "title": "170716 김청하2.png",
+        "author": "Goodbye with Smile",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-09-26",
-        "caption": "这一角度能看到从上身到双脚的长度衔接，以及一侧腰缘向髋部的过渡。前后错开的身体朝向影响了肩胯宽度的比较。",
-        "vertical": 3,
+        "date": "2017-07-16",
+        "caption": "白色针织短上衣贴近躯干，腋下、肩臂和一段腰腹在自然光中可见。画面止于腰际。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "formNote": "胸侧向下胸廓轻收。放低一侧的上臂外缘较平直，日光下皮肤随臂形过渡。编织流苏和短取景限制其余项目。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 2,
+        "skin": 3
       },
       {
         "src": "images/chungha/3.jpg",
@@ -505,8 +834,29 @@
         "caption": "近景中，短上衣与裤腰露出腰腹，一侧从腰部内收处到髋骨外侧的弧线完整。披衫挡住肩部外缘。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 4
+        "waistHip": 4,
+        "formNote": "贴身上衣可见胸前弧线向肋下收拢。披衫绕在背后，盖住腰后到臀后的交界，蓝光覆盖露肤处。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2016-02-16",
+        "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01121766612551176",
+        "label": "《Produce 101》参赛人资料，eDaily 专栏",
+        "type": "机构资料",
+        "values": {
+          "height": 161
+        },
+        "note": "日期为专栏刊出日。该页资料列身高 161 厘米，未提供测量经过。"
+      }
+    ],
+    "researchSources": [
+      "https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01121766612551176",
+      "https://www.wikitree.co.kr/articles/320334"
     ]
   },
   {
@@ -530,7 +880,12 @@
         "caption": "完整的正面照中可对照躯干、双膝和双脚的位置，下身相对略长。手臂在身前交叠，上衣覆盖腰线。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "宽松花衬衫的下摆塞入短裤，胸前布料仍向外鼓起，绿、紫两色灯光落在腿部。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/jisoo/2.jpg",
@@ -543,21 +898,48 @@
         "caption": "正面照中，肩端与胯部的横向跨度接近。腰侧与上胯之间的宽度变化较小，轮廓较为平直。",
         "vertical": null,
         "shoulderHip": 4,
-        "waistHip": 2
+        "waistHip": 2,
+        "formNote": "花衬衫遮住胸廓，腰部以上接近正面。较直的一侧大腿可见从中段向膝上收窄的起伏，紫光影响皮肤细节。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       },
       {
         "src": "images/jisoo/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Jisoo_at_YG_x_UNICEF_Walking_Festival_on_May_14th,_2017_01.jpg",
-        "title": "Jisoo at YG x UNICEF Walking Festival on May 14th, 2017 01.jpg",
-        "author": "ᴅᴇʟɪᴄᴀᴛᴏ",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Ji-soo_at_the_Dior_Pop-Up_Store_Opening_Event_on_August_19,_2019_(17).png",
+        "title": "Kim Ji-soo at the Dior Pop-Up Store Opening Event on August 19, 2019 (17).png",
+        "author": "Off The Page",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-05-14",
-        "caption": "画面中央的金智秀侧向迈步，躯干、前腿膝部和双脚完整可见，腿部相对略长。扭转角度使肩与胯处在不同平面。",
-        "vertical": 3,
+        "date": "2019-08-19",
+        "caption": "绿色抹胸连衣裙和腰带入镜，金智秀在活动现场正面站立，双臂自然放低。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "可见胸廓与抹胸上缘的过渡，近侧上臂向肘部平缓收窄。局部皮肤随臂形贴合，裙身与宽腰带遮住胯部。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.capitalfm.com/features/blackpink-jisoo/how-tall-height/",
+        "label": "英国广播电台 Capital FM 的金智秀人物资料",
+        "type": "机构资料",
+        "values": {
+          "height": 162
+        },
+        "note": "Capital 将身高写作 1.62 米，按公制换算为 162 厘米；页面未标明测量日期或方法。Mnet Japan 的人物档案也列为 162 厘米。"
+      }
+    ],
+    "researchSources": [
+      "https://blissoo.co.kr/en/",
+      "https://smart.mnetjp.com/profile/caITX07GyMb7f52mzByjTX/",
+      "https://www.capitalfm.com/features/blackpink-jisoo/how-tall-height/"
     ]
   },
   {
@@ -581,7 +963,12 @@
         "caption": "黑裙的斜边露出膝部与脚踝，躯干和腿部衔接较均衡。裙摆放量，髋侧轮廓难以辨认。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "黑色无袖裙勾出一侧胸廓；垂在身旁的手臂从肩下逐渐收向肘部，外侧肌肤贴合。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/kim-tae-ri/2.jpg",
@@ -594,21 +981,46 @@
         "caption": "白色上衣与长裤的接缝勾出腰际，两侧向上胯缓缓展开。两肩略宽于胯部，照片止于大腿上段。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "宽松长袖白衬衫在胸前垂坠，也遮住肩臂，腰头形成的收束无法说明胸腹侧面。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/kim-tae-ri/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_at_Incheon_International_Airport_(2016-09-25).jpg",
-        "title": "Kim Tae-ri at Incheon International Airport (2016-09-25).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_at_the_Buil_Film_Awards_2_(2016-10-07).jpg",
+        "title": "Kim Tae-ri at the Buil Film Awards 2 (2016-10-07).jpg",
         "author": "My Sweet Pear Tree",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2016-09-25",
-        "caption": "靠柱站立时，一条腿从髋部至脚掌基本伸直，可对照躯干和下身长度；夹克遮住腰部，两腿交叉也影响了胯宽的判断。",
-        "vertical": 3,
+        "date": "2016-10-07",
+        "caption": "颁奖现场的半身照里，黑色无袖礼服露出肩臂，花束挡住胸腰交界。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "上臂放在身侧，肩下有适度起伏并收向肘部。花束遮住胸前，紫色反光落在手臂内侧，皮肤外观留空。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2025-06-09",
+        "source": "https://sports.donga.com/ent/article/all/20250609/131772298/1",
+        "label": "《体育东亚》转述金泰梨官方人物资料",
+        "type": "机构资料",
+        "values": {
+          "height": 166
+        },
+        "note": "日期为报道刊出日。记者明确标作官方资料所列身高；本人在节目中谈及身高变化，但没有报告这次的现场读数。"
+      }
+    ],
+    "researchSources": [
+      "https://sports.donga.com/ent/article/all/20250609/131772298/1"
     ]
   },
   {
@@ -632,7 +1044,12 @@
         "caption": "富川电影节的全身照中，上身长度与腰际到地面的距离衔接较均衡。长裙下摆盖住双脚，腰部的放射形褶皱挡住髋侧。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "银色连衣裙胸前褶线顺向肋部汇合。自然下垂的一侧上臂略有起伏，皮肤随局部轮廓转折。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/son-ye-jin/2.jpg",
@@ -645,7 +1062,12 @@
         "caption": "绿色连衣裙的正面照显示，肩端略宽于胯部，腰侧收窄后柔和展开。画面在大腿附近截止。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "绿色连衣裙的腰线设在胸下，裙身离开躯干。手拎黑包的一侧受力，活动闪光令肌肤明暗跳变。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/son-ye-jin/3.jpg",
@@ -658,8 +1080,29 @@
         "caption": "从斜前方看，绿色裙身沿腰侧向内，再逐渐过渡到胯部。侧转身体和叉腰手臂影响了肩胯宽度的比较。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "衣料沿胸前轻微隆起，背面未入镜。垂落的右上臂从肩下过渡到肘部，外侧皮肤随之贴合。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       }
+    ],
+    "measurements": [
+      {
+        "date": "2025-09-01",
+        "source": "https://kadokawa-kplus.com/news/fc/1771/",
+        "label": "KADOKAWA Kプラス 孙艺珍日本官方活动资料",
+        "type": "机构资料",
+        "values": {
+          "height": 165
+        },
+        "note": "日期为主办方文章刊出日。人物简介列有身高 165 厘米，未说明测量方法和日期。"
+      }
+    ],
+    "researchSources": [
+      "https://kadokawa-kplus.com/news/fc/1771/",
+      "https://sonyejin.jp/profile.html"
     ]
   },
   {
@@ -674,29 +1117,39 @@
     "photos": [
       {
         "src": "images/lisa/1.jpg",
-        "source": "https://www.flickr.com/photos/28051469@N02/52544471174",
-        "title": "BLACKPINK Pink Venom Tour 2022",
-        "author": "branestawm2002",
+        "source": "https://www.flickr.com/photos/branestawm/52544659560/",
+        "title": "BLACKPINK Pink Venom Tour 2022 · 52544659560",
+        "author": "David Skinner (branestawm2002)",
         "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "date": "2022-12-01",
-        "caption": "伦敦舞台的全身照中，短上衣和短裤清楚分出躯干与双腿，下身略长。双肩与胯部宽度相近，腰线向外展开。",
-        "vertical": 4,
+        "caption": "伦敦现场合影中，最左侧粉色上衣、黑色短裤者为 Lisa。双腿及鞋上缘入镜，肩、腰、胯可辨。",
+        "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 3,
+        "formNote": "短上衣的胸侧随胸廓平缓过渡。停下说话时，一侧大腿自然伸直，可见从大腿中段向膝部的过渡。远景及舞台打光限制皮肤观察。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       },
       {
         "src": "images/lisa/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Lisa_in_Vegas_%2855655608604%29.jpg",
-        "title": "Lisa in Vegas (55655608604).jpg",
-        "author": "David Lee",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_Pink%27s_Lisa_-_MMA_2016.jpg",
+        "title": "Black Pink's Lisa - MMA 2016.jpg",
+        "author": "F28STAR",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2026-11-14",
-        "caption": "红色舞台装露出身体两侧，腰部内收后过渡到髋部，肩部和胯部的横向跨度接近。鞋底为舞台前沿所挡。",
+        "date": "2016-11-19",
+        "caption": "Lisa 穿红色上衣、黑色百褶裙站在舞台上，衣袖与装饰层叠在身体两侧。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 4
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "红色上衣中央随胸廓形成轻微弧度。位置接近正面，百褶裙遮住臀后，偏蓝舞台光及图像颗粒影响皮肤细节。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/lisa/3.jpg",
@@ -709,8 +1162,29 @@
         "caption": "釜山红毯的全身侧影中，腰际、迈出的一条腿和双脚均可辨认，腿部相对略长。侧面视角不宜对照肩胯宽度。",
         "vertical": 4,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "行走时上身接近侧面。礼服胸前有立体饰片，臀后被多层花饰遮住，无法连接胸、腰及臀后三段。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2018-09-21",
+        "source": "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1004954432",
+        "label": "MBC《真正的男人 300》入校体检，SBS Star 报道",
+        "type": "现场实测",
+        "values": {
+          "height": 166.5
+        },
+        "note": "日期为节目的首播日。入校体检在镜头前进行，报告列出身高 166.5 厘米。服装和测量时段未详述。"
+      }
+    ],
+    "researchSources": [
+      "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1004954432",
+      "https://v.daum.net/v/20180922141543169?s=print_news"
     ]
   },
   {
@@ -734,34 +1208,77 @@
         "caption": "印花短裙的全身照中，腰际、双膝和一侧脚掌可见，下身相对略长。向外展开的裙摆遮住胯部。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "无袖裙上身靠近胸廓；一侧小腿在肌腹处略向外，又收向踝部。聚光灯下裸露部位的表面细节有限。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
       },
       {
         "src": "images/solar/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:160505_%EC%98%81%EC%95%94_%EB%AA%A8%ED%84%B0%26%EB%A0%88%EC%A0%80_%EC%8A%A4%ED%8F%AC%EC%B8%A0_%ED%95%9C%EB%A7%88%EB%8B%B9_-_%EC%86%94%EB%9D%BC11pic.By.Holic.jpg",
-        "title": "160505 영암 모터&레저 스포츠 한마당 - 솔라11pic.By.Holic.jpg",
-        "author": "Holic",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamamoo_%EC%86%94%EB%9D%BC(Solar)_240413_02.jpg",
+        "title": "Mamamoo 솔라(Solar) 240413 02.jpg",
+        "author": "open!sesame",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2016-05-05",
-        "caption": "条纹短裤显示肩端与上胯的宽度相近。腰到髋的宽度变化不大，两侧轮廓较直。",
+        "date": "2024-04-13",
+        "caption": "直立正面照中，贴身黑上衣与长裤勾出腰际和双侧髋部，肩部与胯部宽度接近。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 2
+        "waistHip": 3,
+        "formNote": "贴身面料随胸廓起伏。双手轻搭时前臂线条自然收向腕部，户外散射光下的皮肤贴合可见。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/solar/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:180519_%EC%86%94%EB%9D%BC_01.jpg",
-        "title": "180519 솔라 01.jpg",
-        "author": "user-psd",
+        "source": "https://commons.wikimedia.org/wiki/File:171128_%EC%9D%B4%ED%88%AC%EC%8A%A4%EC%BD%98%EC%84%9C%ED%8A%B8_%EB%A7%88%EB%A7%88%EB%AC%B4_%EC%86%94%EB%9D%BC_%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0_02.jpg",
+        "title": "171128 이투스콘서트 마마무 솔라 미리보기 02.jpg",
+        "author": "Sunshine, and you",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2018-05-19",
-        "caption": "红裤腰与短上衣之间露出腰侧，可见从腰到髋的宽度逐渐增加。宽松衣袖盖住肩端。",
+        "date": "2017-11-28",
+        "caption": "短牛仔外套露出白色贴身上衣，裤腰和臀后边缘在画面中可见。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "formNote": "白色上衣勾出胸前至肋下的弧度。上身后仰且胯部前移，不能据此判断自然站立时的侧面曲线。袖口一直盖到腕部。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2015-12-12",
+        "source": "https://m.mbn.co.kr/news-amp/2693888",
+        "label": "MBN「小小采访」颂乐本人问答",
+        "type": "本人披露",
+        "values": {
+          "height": 161
+        },
+        "note": "日期为刊出日。本人说身高四舍五入为 161 厘米，未公布原始小数或测量方法。"
+      },
+      {
+        "date": "2021-07-12",
+        "source": "https://www.youtube.com/watch?v=e0tTrKt4D6A",
+        "label": "颂乐个人频道 Solarsido 体成分检测",
+        "type": "现场实测",
+        "values": {
+          "bodyFatPct": 16,
+          "muscleKg": 20
+        },
+        "note": "日期为视频发布日。本人在准备杂志拍摄期间做 InBody 生物电阻抗测量；同期报道记录体脂率约 16%、肌肉量约 20 公斤。只作当时的背景资料。"
+      }
+    ],
+    "researchSources": [
+      "https://m.mbn.co.kr/news-amp/2693888",
+      "https://www.youtube.com/watch?v=e0tTrKt4D6A",
+      "https://www.starnewskorea.com/music/2021/07/13/2021071308281781457"
     ]
   },
   {
@@ -785,7 +1302,12 @@
         "caption": "红毯全身照里，短裙下方能看清膝、踝与脚掌，下身与上身衔接大致均衡。豹纹外套覆盖了肩部和髋侧。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "印花外套挡住躯干两侧，裙摆和交错的步姿遮住臀腿衔接。红毯灯光在小腿投下较硬的阴影。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/boa/2.jpg",
@@ -798,21 +1320,46 @@
         "caption": "活动现场的绿色外套较贴肩，双肩与黑色短裤的胯部宽度相近。外套盖过裤腰，腰侧的线条被遮住。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "formNote": "绿色夹克袖口下两侧前臂在放松时向下收窄，腕上肌肉起伏较轻，皮肤沿外缘贴合；夹克敞口遮住胸侧。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 2,
+        "skin": 3
       },
       {
         "src": "images/boa/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:121017_PYL-%EB%B3%B4%EC%95%84_01.jpg",
-        "title": "121017 PYL-보아 01.jpg",
-        "author": "아이돌스토리",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2012-10-17",
-        "caption": "敞开的蓝色外套内，画面右侧能看到黑色背心下的腰侧略向内收，向印花长裤的髋侧缓缓展开。另一侧轮廓有遮挡。",
+        "source": "https://commons.wikimedia.org/wiki/File:120818-sm%EC%BD%98%EC%84%9C%ED%8A%B8%EB%B3%B4%EC%95%84.jpg",
+        "title": "120818-sm콘서트보아.jpg",
+        "author": "idol-story.com",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2012-08-18",
+        "caption": "黑色上衣贴近躯干，浅色低腰下装露出上胯。画面右侧的腰际轻收，再向裤侧平缓展开。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "formNote": "胸前面料随胸廓转折，腰封收束可辨。长袖遮住两臂，手腕在腰前交叠。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
       }
+    ],
+    "measurements": [
+      {
+        "date": "2022-11-24",
+        "source": "https://www.sportschosun.com/entertainment/2022-11-25/202211260100194020024902",
+        "label": "1theK 节目本人核对档案，《体育朝鲜》报道",
+        "type": "本人披露",
+        "values": {
+          "height": 157.8
+        },
+        "note": "日期为片段发布日。本人纠正网传 160 厘米的资料，自述实际身高是 157.8 厘米；节目没有当场测量。"
+      }
+    ],
+    "researchSources": [
+      "https://www.sportschosun.com/entertainment/2022-11-25/202211260100194020024902"
     ]
   }
 ]

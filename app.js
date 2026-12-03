@@ -1,10 +1,11 @@
-import { batches, dimensions, photoTitle, rankPeople, sampleScope } from "./scoring.mjs?v=2";
+import { batches, dimensions, issueSummary, measurementText, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "./scoring.mjs?v=3";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
 const search = $("search");
 const market = $("market");
 const field = $("field");
+const status = $("rank-status");
 const pageSize = 12;
 let people = [];
 let layout = "grid";
@@ -18,8 +19,10 @@ function escapeHtml(value) {
 const h = escapeHtml;
 const rankText = person => person.rank === null ? "—" : String(person.rank).padStart(2, "0");
 const scoreText = person => person.score === null ? "待补资料" : person.score.toFixed(1);
+const completedCount = person => Object.values(person.breakdown).filter(d => d.points !== null).length;
+const entryStatus = person => person.rank === null ? "已评 " + completedCount(person) + "/7" : scoreText(person);
 const rankLabel = person => person.rank === null ? "未排名" : "No. " + rankText(person);
-const photoUrl = photo => h(photo.src) + "?v=2";
+const photoUrl = photo => h(photo.src) + "?v=3";
 const coverage = photo => dimensions.filter(d => Number.isInteger(photo[d.key])).length;
 const previewPhoto = photos => photos.reduce((best, photo) => coverage(photo) > coverage(best) ? photo : best);
 const starHref = person => "#star/" + encodeURIComponent(person.id);
@@ -33,7 +36,7 @@ function chooseCovers() {
   const markets = new Set();
   const chosen = [];
   for (const person of people) {
-    if (person.rank !== null && !markets.has(person.market)) {
+    if (!markets.has(person.market)) {
       chosen.push(person);
       markets.add(person.market);
       if (chosen.length === 3) break;
@@ -44,7 +47,7 @@ function chooseCovers() {
     return `
     <a class="cover-tile" href="${starHref(person)}" aria-label="查看${h(person.name)}的三张选照">
       <div class="cover-photo"><img fetchpriority="high" src="${photoUrl(photo)}" alt="${h(photo.caption)}"></div>
-      <div class="cover-caption"><small>No. ${rankText(person)}</small><b>${h(person.name)}</b></div>
+      <div class="cover-caption"><small>${rankLabel(person)}</small><b>${h(person.name)}</b></div>
     </a>`;
   }).join("");
 }
@@ -52,7 +55,7 @@ function chooseCovers() {
 function card(person) {
   return `<a class="star-card" href="${starHref(person)}" aria-label="${rankLabel(person)}，${h(person.name)}，${scoreText(person)}">
     <div class="card-photo"><img src="${photoUrl(previewPhoto(person.photos))}" alt="" loading="lazy" decoding="async"><span class="rank-label">${rankLabel(person)}</span></div>
-    <div class="card-title"><b class="star-name">${h(person.name)}</b><span class="${person.score === null ? "unranked" : "score"}">${scoreText(person)}</span></div>
+    <div class="card-title"><b class="star-name">${h(person.name)}</b><span class="${person.score === null ? "unranked" : "score"}">${entryStatus(person)}</span></div>
     <div class="card-meta">${h(person.market)} · ${h(person.field)}</div></a>`;
 }
 
@@ -60,13 +63,14 @@ function row(person) {
   return `<a class="star-row" href="${starHref(person)}">
     <span class="row-rank">${rankText(person)}</span><img class="row-thumb" src="${photoUrl(previewPhoto(person.photos))}" alt="" loading="lazy">
     <span class="row-name"><b class="star-name">${h(person.name)}</b><span class="latin">${h(person.latin)}</span></span>
-    <span class="row-meta">${h(person.market)} · ${h(person.field)}</span><span class="${person.score === null ? "unranked" : "score"}">${scoreText(person)}</span></a>`;
+    <span class="row-meta">${h(person.market)} · ${h(person.field)}</span><span class="${person.score === null ? "unranked" : "score"}">${entryStatus(person)}</span></a>`;
 }
 
 function renderResults(focusIndex = -1) {
   const term = searchKey(search.value);
   const filtered = people.filter(p =>
     (!market.value || market.value === p.market) && (!field.value || field.value === p.field) &&
+    (!status.value || (status.value === "ranked") === (p.rank !== null)) &&
     (!term || [p.name, p.latin, p.id].some(name => searchKey(name).includes(term))));
   const list = layout === "list";
   const visible = list ? filtered : filtered.slice(0, shown);
@@ -76,7 +80,7 @@ function renderResults(focusIndex = -1) {
   results.className = visible.length ? (list ? "rank-list" : "gallery") : "";
   results.innerHTML = visible.length ? visible.map(list ? row : card).join("") :
     '<div class="empty"><p>没有符合条件的人物。</p><button class="action" id="reset" type="button">清除筛选</button></div>';
-  if (!visible.length) $("reset").onclick = () => { search.value = market.value = field.value = ""; filterChanged(); search.focus(); };
+  if (!visible.length) $("reset").onclick = () => { search.value = market.value = field.value = status.value = ""; filterChanged(); search.focus(); };
   const pager = $("pager");
   pager.replaceChildren();
   if (visible.length < filtered.length) {
@@ -106,10 +110,26 @@ function photoEvidence(photo, index, person) {
   return `<figure>
     <a class="detail-img" href="${photoUrl(photo)}" target="_blank" rel="noopener" aria-label="查看${h(person.name)}照片 ${index + 1} 的完整图像"><img src="${photoUrl(photo)}" alt="${h(photo.caption)}"></a>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
-      <p class="observation">${h(photo.caption)}</p>
+      <p class="observation">${h(photo.caption)}</p><p class="observation">${h(photo.formNote)}</p>
       <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key] === null ? "无法判断" : photo[d.key] + "/4"}`).join(" · ")}</p>
       <div class="credits">摄影 / ${author}<br>${credit} · ${license}${photo.kind ? "<br>" + h(photo.kind) : ""}${photo.edit ? "<br>" + h(photo.edit) : ""}</div>
     </figcaption></figure>`;
+}
+
+function publicData(person) {
+  const rows = person.measurements.map(record => {
+    const ratios = Object.entries(person.breakdown).filter(([,d]) => d.measured?.record === record)
+      .map(([key,d]) => (d.measured.method === "bustWaistHip" ? "S 型按三围评估，" : dimensions.find(axis => axis.key === key).short + "采用 ") + d.measured.formula + "，记 " + d.measured.grade + "/4");
+    const v = record.values;
+    if (v.bust && v.underbust) ratios.push("胸围与下胸围差约 " + Number((v.bust - v.underbust).toFixed(2)) + " cm，作胸部量感参考");
+    if (record.use?.includes("bustWaistHip") && person.breakdown.sCurve.measured?.record !== record) ratios.push("本条三围可作参照，S 型项已有直接轮廓证据");
+    const use = ratios.length ? ratios.join("。") : "资料背景，单条记录未用于换算分数";
+    return `<li><div><strong>${h(measurementText(record))}</strong></div><div class="data-meta">${h(record.date || "日期未载")} · ${h(record.type)} · ${external(record.source, record.label)}</div><p>${h(record.note)}</p><p>${h(use)}。</p></li>`;
+  }).join("");
+  const scan = person.contourScan;
+  const scanRow = scan ? `<p>三维体扫 · ${h(scan.date)} · ${external(scan.source,scan.label)} · ${h(scan.note)}</p>` : "";
+  const links = person.researchSources.map((url,i) => external(url, "查阅资料 " + (i + 1), new URL(url).hostname)).join(" · ");
+  return `<section class="public-data"><h3>公开身体数据</h3>${scanRow}${rows ? '<ul>' + rows + '</ul>' : '<p>本期查阅范围内，尚无可核实的公开尺寸。</p>'}<details><summary>查阅来源（${person.researchSources.length}）</summary><p>${links}</p></details></section>`;
 }
 
 function openProfile(person) {
@@ -117,12 +137,15 @@ function openProfile(person) {
     <h2 id="profile-name">${h(person.name)}</h2><p class="latin">${h(person.latin)} · ${h(person.market)} · ${h(person.field)}${person.birthDate ? " · " + h(person.birthDate.slice(0,4)) + " 年生" : ""} · ${external(person.careerSource, "职业履历")}${person.bioSource === person.careerSource ? "" : " · " + external(person.bioSource, "人物资料")}</p>
     ${person.careerNote ? `<p class="latin">${h(person.careerNote)}</p>` : ""}
     </div><div class="profile-total"><b>${person.score === null ? "—" : scoreText(person)}</b><span>${person.score === null ? "资料不足，暂不排名" : "综合分 / 100"}</span></div></div>
+    ${person.rank === null ? '<p class="pending-evidence">待补证据 · ' + dimensions.filter(d => person.breakdown[d.key].points === null).map(d => h(d.label)).join("、") + '</p>' : ''}
     <div class="breakdown">${dimensions.map(d => {
-      const { count, points } = person.breakdown[d.key];
-      return `<div><span>${d.label}</span><b>${points === null ? "无法判断" : points.toFixed(1) + " / " + d.weight}</b><small>${count} 张提供依据</small></div>`;
+      const detail = person.breakdown[d.key];
+      const { points, measured } = detail;
+      return `<div><span>${d.label}</span><b>${points === null ? "无法判断" : points.toFixed(1) + " / " + d.weight}</b><small>${h(scoreBasis(detail))}${measured ? " · " + external(measured.record.source,"数值出处") : ""}${points === null ? "" : "，按 " + d.weight + " ÷ 4 加权"}</small></div>`;
     }).join("")}</div>
-    <div class="photo-grid">${person.photos.map((p,i) => photoEvidence(p,i,person)).join("")}</div>
-    <p class="profile-note">每项按能判断该比例的照片单独取平均。“无法判断”不参与平均。分项和总分保留一位小数。</p>`;
+    ${publicData(person)}
+    <h3 class="photo-heading">三张实拍与逐图评分</h3><div class="photo-grid">${person.photos.map((p,i) => photoEvidence(p,i,person)).join("")}</div>
+    <p class="profile-note">公开尺寸与实拍均标出已知日期。本期评分反映这些资料所覆盖的时期。照片分项中的“无法判断”留空，七项齐全时计算总分。</p>`;
   if (!profile.open) profile.showModal();
   profile.scrollTop = 0;
   $("close").focus({ preventScroll: true });
@@ -152,17 +175,21 @@ function closeProfile() {
 
 async function start() {
   const sets = await Promise.all(batches.map(async name => {
-    const response = await fetch(`data/${name}.json?v=2`);
+    const response = await fetch(`data/${name}.json?v=3`);
     if (!response.ok) throw new Error("无法载入榜单数据");
     return response.json();
   }));
   people = rankPeople(sets.flat());
   $("sample-scope").textContent = sampleScope(people);
+  $("issue-summary").textContent = issueSummary(people);
+  $("criteria").innerHTML = dimensions.map(d => `<div class="criterion"><b>${d.weight}<span>%</span></b><div><h3>${h(d.label)}</h3><p>${h(d.description)}</p></div></div>`).join("");
+  $("ratio-rules").innerHTML = Object.values(ratioRules).map(r => `<li>${h(r.label)} · 满分区间 ${r.low}–${r.high}，每档间距 ${r.step}</li>`).join("");
   for (const [select, key] of [[market,"market"], [field,"field"]]) {
     const values = [...new Set(people.map(p => p[key]))].sort((a,b) => a.localeCompare(b,"zh-CN"));
     for (const value of values) select.add(new Option(value, value));
     select.addEventListener("change", filterChanged);
   }
+  status.addEventListener("change", filterChanged);
   chooseCovers();
   renderResults();
   search.addEventListener("input", filterChanged);

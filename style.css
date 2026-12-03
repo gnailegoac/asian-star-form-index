@@ -155,3 +155,17 @@ body:has(dialog[open]) { overflow: hidden }
 }
 @media(max-width: 380px) { .shell { width: 94% } .view-switch button { padding-inline: 8px } .select-wrap select { padding-left: 8px } #count { font-size: .8rem } }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } *,*::before,*::after { transition: none !important } }
+.issue-summary { color:var(--muted); font-size:.92rem; line-height:1.65; margin:0 0 1.1rem }
+.public-data { border-top:1px solid var(--line); margin-block:1.4rem; padding-top:1rem }
+.public-data h3,.photo-heading { font-size:1.05rem; margin-bottom:.6rem }
+.public-data ul,.method details ul { padding-left:1.35rem }
+.public-data li { margin-block:.75rem; overflow-wrap:anywhere }
+.public-data p,.public-data details,.method details ul { font-size:.92rem; line-height:1.65 }
+.public-data details { margin-top:.7rem }
+.public-data summary { cursor:pointer }
+.public-data a,.breakdown a { text-decoration:underline; text-underline-offset:2px }
+.data-meta { color:var(--muted); font-size:.86rem }
+.breakdown { grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr)) }
+.breakdown small { line-height:1.5 }
+.photo-grid .observation + .observation { margin-top:.3rem }
+.pending-evidence { color:var(--accent); font-size:.9rem; margin-top:1rem }

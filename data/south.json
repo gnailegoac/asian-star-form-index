@@ -22,7 +22,12 @@
         "caption": "白色短裤给出了大腿起点，前腿从胯下到踝部略长于上身。两肩较胯部稍宽，宽松背心盖住腰侧。",
         "vertical": 4,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "背心下摆垂离身体，正面无法追踪胸部向躯干的过渡。垂手一侧的上臂从肩头到肘部缓慢收细，皮肤顺着外缘贴合。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone_at_3rd_Annual_Academy_Museum_Gala.jpg",
@@ -35,22 +40,50 @@
         "caption": "双肩与胯部的横向宽度接近，腰部两侧适度内收，再向胯部渐渐展开。画面在大腿处截断。",
         "vertical": null,
         "shoulderHip": 4,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4,
+        "formNote": "双臂放下时，肩下至肘上有轻缓的起伏，皮肤贴合上臂前后缘。礼服上身有固定胸线，正面镜头也未呈现侧面三段。"
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:Prabhas_and_Deepika_Padukone_at_launch_event_in_Mumbai.jpg",
+        "src": "images/deepika-padukone/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone_at_Los_Cavos_in_Khar_1.jpg",
+        "title": "Deepika Padukone at Los Cavos in Khar 1.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/news/parties-and-events/photos-shah-rukh-khan-deepika-padukone-karan-johar-others-snapped-los-cavos-khar/photos-shah-rukh-khan-deepika-padukone-karan-johar-and-others-snapped-at-los-cavos-in-khar-1/",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2024",
-        "title": "Prabhas and Deepika Padukone at launch event in Mumbai.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "src": "images/deepika-padukone/3.jpg",
-        "caption": "画面左侧的她从肩到脚均入镜，下身显得稍长。黑色服装从躯干垂至胯部，加上手臂交叠，腰胯的横向轮廓难以辨清。",
+        "date": "2023-10-21",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "caption": "卡尔街区车旁的侧身全身照。腰线以上比腰下至脚踝短，红裙贴着侧后腰与胯部，侧面透视不适合比较肩胯横宽。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "车旁侧身时，近侧胸廓的弧线可辨。双脚前后错开，手扶车门，无法确认已自然站定；长袖与裙身盖住大部分四肢。"
       }
+    ],
+    "measurements": [
+      {
+        "date": "2007",
+        "source": "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2007-deepika-padukone-a-star-from-the-start-2658664-2025-01-02",
+        "label": "《今日印度》人物采访档案",
+        "type": "机构资料",
+        "values": {
+          "height": 172.72
+        },
+        "note": "2007 年原采访写她当时 21 岁，记者在文中记身高 5 英尺 8 英寸。文章于 2025 年重刊，未注明现场量身。"
+      }
+    ],
+    "researchSources": [
+      "https://www.indiatoday.in/india-today-insight/story/from-the-india-today-archives-2007-deepika-padukone-a-star-from-the-start-2658664-2025-01-02",
+      "https://indianexpress.com/article/entertainment/bollywood/how-deepika-padukones-debut-film-aishwarya-caught-shah-rukh-khans-eye-10760926/",
+      "https://indianexpress.com/article/lifestyle/fashion/deepika-padukone-madame-tussauds-wax-statue-price-5273510/",
+      "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/deepika-padukone-opens-up-about-rejecting-films-during-her-two-year-modelling-career-and-before-om-shanti-om-it-feels-like-a-blur/amp_articleshow/125343848.cms"
     ]
   },
   {
@@ -76,7 +109,12 @@
         "caption": "黑色长裙贴合髋部，开衩显出前腿，下身略长。肩端稍宽于两胯，腰到胯有可见的外扩。",
         "vertical": 3,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "黑裙正面可见上胸到两侧躯干的平缓过渡。垂手一侧从肩头到肘上略有起伏，皮肤大体沿着上臂边缘；身体朝向镜头。"
       },
       {
         "src": "images/priyanka-chopra/2.jpg",
@@ -90,7 +128,12 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4,
+        "formNote": "短上衣有刺绣和固定下缘，胸廓外形难以分开。放下的一侧手臂从肩下到肘部有柔和弧度，皮肤顺着上臂贴合。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Priyanka_Chopra_at_the_Big_Star_Entertainment_Awards_2012_7.jpg",
@@ -104,8 +147,36 @@
         "caption": "正面全身照里，下身略长于上身，肩端比胯部稍宽。红色礼服贴着腰和上胯，腰侧向外的弧度连续。",
         "vertical": 4,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": 4,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "两臂放下，挂颈裙正面的胸部轮廓与两侧胸廓衔接平顺。上臂中段稍丰满、近肘收细；正面看不到臀部向后的转折。"
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.femina.in/beauty-pageants/miss-india-winners-2012-1964/2000-1991/priyanka-chopra/articleshow/7883218.cms",
+        "label": "Femina 历届优胜者资料卡",
+        "type": "机构资料",
+        "values": {
+          "height": 172.72,
+          "bust": 88.9,
+          "waist": 60.96,
+          "hip": 86.36
+        },
+        "use": [
+          "waistHip",
+          "bustWaistHip"
+        ],
+        "note": "Femina 于 2011 年更新的资料卡在同栏标明年龄 18 岁、身高 5 英尺 8 英寸和三围 35／24／34 英寸。卡片列有两项 2000 年赛事头衔，未说明围度属于哪一场或具体测量日期。"
+      }
+    ],
+    "researchSources": [
+      "https://www.femina.in/beauty-pageants/miss-india-winners-2012-1964/2000-1991/priyanka-chopra/articleshow/7883218.cms",
+      "https://www.rolex.com/rolex-family/arts/priyanka-chopra-jonas"
     ]
   },
   {
@@ -131,7 +202,12 @@
         "caption": "从头到脚的正面照中，腰腹位置和落脚点均可辨，下身看起来稍长。纱丽披布垂在胯部两侧，无法可靠比较横向宽度。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "贴身短上衣露出一侧上胸到肋部的轮廓，另一侧被纱丽斜襟盖住。双手在身前交叠，两袖与纱巾遮住手臂。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Aishwarya_Rai_Cannes_2014_2.jpg",
@@ -144,22 +220,55 @@
         "caption": "可见的肩宽与胯上缘宽度相近，腰侧比胯上部稍窄。下半身没有入镜，金色衣料的褶皱也限制了腰胯判断。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "裸露的上臂在近肩处略圆，到肘上逐渐收窄，皮肤大体跟随外缘。金色抹胸有清楚的支撑结构，不能据此判断胸廓轮廓。"
       },
       {
         "src": "images/aishwarya-rai/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Photos-Abhishek-Bachchan-Aishwarya-Rai-Bachchan-and-Aaradhya-Bachchan-spotted-at-Juhu-PVR-4.jpg",
-        "author": "Bollywood Hungama",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2019",
-        "title": "Photos-Abhishek-Bachchan-Aishwarya-Rai-Bachchan-and-Aaradhya-Bachchan-spotted-at-Juhu-PVR-4.jpg",
-        "caption": "画面中穿粉色上衣的她，前腿从胯下、膝到踝部均可见，上下身长度较均衡。上衣与提包遮住腰胯，同行者也挡住身体一侧。",
-        "vertical": 3,
+        "source": "https://commons.wikimedia.org/wiki/File:Aishwarya_Rai_Cannes_2013.jpg",
+        "title": "Aishwarya Rai Cannes 2013.jpg",
+        "author": "Georges Biard",
+        "authorUrl": "https://commons.wikimedia.org/wiki/User:Georges_Biard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "2013",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": null,
-        "authorUrl": "https://www.bollywoodhungama.com/"
+        "waistHip": 3,
+        "caption": "红毯照片中，浅色刺绣礼服在肋下向腰内收，再向可见的上胯展开。头发遮住一侧肩头，画面止于大腿上段。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "红毯侧前方可以看到胸廓前部与上腹之间的弧度。刺绣延伸到腰臀，后臀不在画面里，袖子盖住了上臂。"
       }
+    ],
+    "measurements": [
+      {
+        "date": "1994",
+        "source": "https://www.femina.in/beauty-pageants/miss-world/aishwarya-rai-bachchan/articleshow/155087586.cms",
+        "label": "Femina 世界小姐赛事人物档案",
+        "type": "机构资料",
+        "values": {
+          "height": 170,
+          "bust": 86.36,
+          "waist": 66.04,
+          "hip": 86.36
+        },
+        "use": [
+          "waistHip",
+          "bustWaistHip"
+        ],
+        "note": "档案明确标注为 1994 年参赛期间的数据，夺冠时 21 岁。身高采用原表所列公制 170 厘米，胸／腰／臀 34／26／34 英寸经换算，未列具体测量日。"
+      }
+    ],
+    "researchSources": [
+      "https://www.femina.in/beauty-pageants/miss-world/aishwarya-rai-bachchan/articleshow/155087586.cms",
+      "https://www.festival-cannes.com/en/p/aishwarya-rai/"
     ]
   },
   {
@@ -185,7 +294,12 @@
         "caption": "从头、髋部到脚均在画面内，下身略长于上身。两侧肩端与裤装上胯的宽度接近，腰侧收窄后平缓展开。",
         "vertical": 4,
         "shoulderHip": 4,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "黑色背心沿胸廓两侧过渡到裤腰，上胸轮廓与躯干相接自然。双臂叉腰时肩和肘都在用力，镜头朝向正面。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Madhuri_Dixit_celebrities_grace_Lux_Golden_Rose_Awards_2016_in_Mumbai_(08).jpg",
@@ -199,22 +313,49 @@
         "caption": "肩端与胯部的跨度相近，腰线比胯部稍向内收。照片只拍到大腿，无法比较上下身长度。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "黑色上衣随一侧上胸向腰部收拢。自然垂下的一臂，从袖口下到肘部有缓缓的收束，皮肤与外缘大致贴合。"
       },
       {
         "src": "images/madhuri-dixit/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Madhuri_Dixit_Nene_attending_the_Nita_Mukesh_Ambani_Cultural_Centre_Gala_on_Day_2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Dixit_at_JDJ6.jpg",
+        "title": "Dixit at JDJ6.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/more/photos/view/stills/parties-and-events/id/1824892",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2023",
-        "caption": "正面照能辨认肩部、上身结束的位置和双脚，下身显得稍长。宽腿裤和半透明外罩改变两侧轮廓，肩胯、腰胯不计分。",
-        "title": "Madhuri Dixit Nene attending the Nita Mukesh Ambani Cultural Centre Gala on Day 2.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "vertical": 3,
+        "date": "2013",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "caption": "《Jhalak Dikhhla Jaa》录制现场，她侧身站立。可见胸前的弧线和后腰局部，马甲下摆垂过胯部，画面未到膝下。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": 3,
+        "formNote": "侧身时可见胸前隆起向腹部回落；马甲下摆和衬衫遮盖了腰后到臀部的接点。放下的前臂皮肤与外缘贴合，肘上由衣袖遮住。"
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.iq.com/actor-info/%E7%8E%9B%E5%BE%B7%E8%83%A1%E7%91%9E-%E8%BF%AA%E5%85%8B%E8%A5%BF%E7%89%B9-madhuri-dixit-224404805?lang=zh_cn",
+        "label": "爱奇艺国际版 · 玛杜丽·迪克西特演员档案",
+        "type": "机构资料",
+        "values": {
+          "height": 163
+        },
+        "note": "档案记载身高 163 厘米，未公布实际测量日期及方法。单项身高作为背景资料。"
+      }
+    ],
+    "researchSources": [
+      "https://www.iq.com/actor-info/%E7%8E%9B%E5%BE%B7%E8%83%A1%E7%91%9E-%E8%BF%AA%E5%85%8B%E8%A5%BF%E7%89%B9-madhuri-dixit-224404805?lang=zh_cn",
+      "https://www.indulgexpress.com/fashion/designers/2024/May/17/exclusive-i-would-love-to-do-costumes-for-ironman-says-designer-neeta-lulla",
+      "https://www.cinemaexpress.com/hindi/interviews/2026/Jun/08/madhuri-dixit-on-her-love-for-the-crime-genre-there-is-both-mystery-and-conflict"
     ]
   },
   {
@@ -240,7 +381,12 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": 3,
         "shoulderHip": 4,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "黄色裙装的上胸与两侧躯干大致相称。持手包一侧的上臂贴近身体，肩下稍圆、向肘部收束；正面看不到臀后轮廓。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Kareena_Kapoor_Khan_spotted_at_the_gym_in_Bandra_3.jpg",
@@ -254,22 +400,52 @@
         "caption": "紧身裤显出胯下、大腿、膝和脚踝，下身比上身稍长。肩端略宽于胯部，外套下摆盖住腰侧，无法判断腰胯过渡。",
         "vertical": 4,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "夹克前襟和胸前的宽余面料挡住胸廓，长袖、长裤覆盖上臂和大腿。正面行走时只能从这张比较上下身长度。"
       },
       {
         "src": "images/kareena-kapoor/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kapoor_TReloaded-08.jpg",
-        "author": "Bollywood Hungama",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2008",
-        "title": "Kapoor TReloaded-08.jpg",
-        "caption": "舞台中央穿银色上衣的她，肩端与牛仔裤上缘两侧的跨度大致接近。双手挡住腰部，伴舞挡住小腿，无法判断另外两项。",
+        "source": "https://commons.wikimedia.org/wiki/File:NIRAV_MODI_TOIFA_Awards_Kareena_Kapoor_Fluire_Earrings.jpg",
+        "title": "NIRAV MODI TOIFA Awards Kareena Kapoor Fluire Earrings.jpg",
+        "author": "Flavor89",
+        "authorUrl": "https://commons.wikimedia.org/wiki/User:Flavor89",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "2016",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": null,
-        "authorUrl": "https://www.bollywoodhungama.com/"
+        "shoulderHip": null,
+        "waistHip": 3,
+        "caption": "迪拜电影颁奖活动的半身照中，单肩礼服贴着肋侧向腰间收拢，腰下在画面底部略向外展开。下半身不在画面内。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "单肩裙斜过上胸，可看到裸肩一侧的胸廓向内收拢。裸露一臂叉在腰上，另一侧被披肩盖住；镜头只到胯部。"
       }
+    ],
+    "measurements": [
+      {
+        "date": "2009",
+        "source": "https://www.newindianexpress.com/entertainment/2009/Sep/04/hale-hearty-and-ready-to-sizzle-83383.html",
+        "label": "《新印度快报》刊登本人访谈",
+        "type": "本人披露",
+        "values": {},
+        "ranges": {
+          "waist": [
+            63.5,
+            66.04
+          ]
+        },
+        "note": "2009 年 9 月刊出的问答中，本人报出腰围 25 至 26 英寸。保留自述区间，未披露臀围和测量方法。"
+      }
+    ],
+    "researchSources": [
+      "https://www.newindianexpress.com/entertainment/2009/Sep/04/hale-hearty-and-ready-to-sizzle-83383.html",
+      "https://indianexpress.com/article/entertainment/bollywood/prithviraj-kareena-kapoor-discuss-daayra-malayalam-cinema-at-expresso-10879290/"
     ]
   },
   {
@@ -295,7 +471,12 @@
         "caption": "轻薄贴身的上衣延伸至上胯，腰侧适度内收，再向上胯平顺展开。肩部略宽，小腿和脚未入镜。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "两肩下的胸部与胸廓两侧平缓相接。自然放下的双臂由肩下到肘上渐细，皮肤大体贴合上臂；镜头在侧前方。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sonam_Kapoor_Ahuja_grace_GQ_100_Best_Dressed_Awards_2019.jpg",
@@ -309,22 +490,49 @@
         "caption": "裤裆、膝、脚踝和头部都在画面内，下身略长。外套从肩部包至上胯，衣肩与收腰剪裁均不作身体宽度依据。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "西装将胸腰连成较直的前襟，衣袖和裤腿盖住四肢。正面全身可以比较长短，夹克的外缘不能用来判断人体侧线。"
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:Sonam_Kapoor_promotes_%27Neerja%27_at_%27The_Kala_Ghoda_Arts_Festival%27.jpg",
+        "src": "images/sonam-kapoor/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sonam_Kapoor_Ahuja_snapped_attending_an_event_in_Delhi_(05).jpg",
+        "title": "Sonam Kapoor Ahuja snapped attending an event in Delhi (05).jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://media1.bollywoodhungama.in/wp-content/uploads/2018/09/Sonam-Kapoor-Ahuja-and-Anand-Ahuja-snapped-attending-an-event-in-Delhi-5.jpg",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2016",
-        "title": "Sonam Kapoor promotes 'Neerja' at 'The Kala Ghoda Arts Festival'.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "src": "images/sonam-kapoor/3.jpg",
-        "caption": "露出的腰部比上胯稍窄，一侧由腰向上胯的外缘逐渐展开。白色裙侧在另一边撑起，双肩与完整胯宽不能对照，双脚也未入镜。",
+        "date": "2018-09-09",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "caption": "德里活动的正侧面照片中，短上衣下露出一段侧腰。裙腰后的结饰与散开的面料遮住臀后轮廓，画面未拍到双腿。",
+        "bust": 4,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "接近正侧面时，胸廓向前的弧线在短上衣下缘回到腰部，衔接自然。腰后系结和外扩的裙摆挡住臀部；前臂屈在身前。"
       }
+    ],
+    "measurements": [
+      {
+        "date": "2019-09-19",
+        "source": "https://indianexpress.com/article/entertainment/bollywood/sonam-kapoor-the-zoya-factor-6007828/",
+        "label": "《印度快报》Alaka Sahani 专访",
+        "type": "本人披露",
+        "values": {
+          "height": 177.8
+        },
+        "note": "采访刊出于所列日期。本人谈《The Zoya Factor》时自述身高 5 英尺 10 英寸，未披露围度或测量日期。"
+      }
+    ],
+    "researchSources": [
+      "https://indianexpress.com/article/entertainment/bollywood/sonam-kapoor-the-zoya-factor-6007828/",
+      "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/they-all-want-a-headline-from-me-sonam-kapoor/articleshow/15374966.cms",
+      "https://www.yashrajfilms.com/divisions/yrf-talent-management/sonam-kapoor-ahuja"
     ]
   },
   {
@@ -350,36 +558,56 @@
         "caption": "舞台全身照中，上胯位置和一只完整的脚可辨，上下身长度较接近，下身略长。双肩与胯部宽度大致接近，露出的一侧腰腹到胯部柔和外展。",
         "vertical": 3,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "纱丽的斜襟跨过胸口，抬起的双臂挡在身前。舞台的蓝光与背光改变了肢体明暗，侧后方臀部也不在这个角度内。"
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:Vidya_Balan_performs_Lavani_to_promote_%27Ferrari_Ki_Sawaari%27_(1).jpg",
-        "author": "Bollywood Hungama",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2012-05-27",
-        "title": "Vidya Balan performs Lavani to promote 'Ferrari Ki Sawaari' (1).jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/vidya-balan/2.jpg",
-        "caption": "画面右侧能看到腰部在带饰上方有一段轻微内收，再向上胯展开。两肩与胯部的跨度大致接近，构图止于大腿。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3
-      },
-      {
-        "source": "https://commons.wikimedia.org/wiki/File:Vidya_Balan_performs_Lavani_to_promote_%27Ferrari_Ki_Sawaari%27_(5).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Vidya_Balan_Savvy.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/celebritymicro/images/id/8098/category/parties/type/view/imageid/1718457/",
         "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2012",
-        "title": "Vidya Balan performs Lavani to promote 'Ferrari Ki Sawaari' (5).jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "src": "images/vidya-balan/3.jpg",
-        "caption": "背侧腰部可见，腰侧向上胯的外扩幅度较和缓。躯干转向一边、单侧肩部有披布，脚也未完整入镜。",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "date": "2013-01-14",
+        "title": "Vidya Balan Savvy.jpg",
+        "caption": "《Savvy》杂志发布会上，她的右手自然垂下。纱丽斜襟和头发覆盖前胸，另一臂托住布料，不能从正面比较腰胯。",
+        "formNote": "在自然下垂的手臂上，袖口以下的皮肤大体顺着前臂外缘；较长的袖子盖住了近肘的肌腹，珠饰挡住腕部。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": 3
+      },
+      {
+        "src": "images/vidya-balan/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Vidya_Balan_snapped_promoting_her_film_Mission_Mangal.jpg",
+        "title": "Vidya Balan snapped promoting her film Mission Mangal.jpg",
+        "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/news/parties-and-events/photos-vidya-balan-snapped-promoting-film-mission-mangal/photos-vidya-balan-snapped-promoting-her-film-mission-mangal-3/",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "2019-08-14",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": 3,
+        "caption": "《Mission Mangal》宣传活动中，她侧身迈步，后腰向内收、到上胯逐渐展开。纱丽在身体前方垂下，裙脚盖住腿的起点。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "侧步时可见胸前和后腰各自的弧度。身前垂下的纱丽遮住部分腰腹，迈步也改变了腰臀的相对位置，不能判断自然站立侧线。"
       }
+    ],
+    "measurements": [],
+    "researchSources": [
+      "https://www.indiatoday.in/magazine/supplement/story/20140217-vidya-balan-i-genuinely-dont-care-what-anybody-else-says-anymore-800082-1999-11-29",
+      "https://indianexpress.com/article/entertainment/tamil/vidya-balan-jinx-dropped-from-films-debut-rajinikanth-jailer-2-exclusive-10921033/"
     ]
   },
   {
@@ -405,21 +633,31 @@
         "caption": "贴身牛仔裤显出胯下、膝和踝部，下身略长于上身。马甲两侧垂到大腿，仅能看到腰腹中央，实际腰宽和胯宽不能确认。",
         "vertical": 4,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "背心外还有敞开的马甲，胸廓两侧被分割。放在身侧的一臂肩下略圆，向肘部渐细，皮肤和这段轮廓大致贴合。"
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:Alia_Bhatt_walks_the_ramp_at_IIJW_2013.jpg",
+        "src": "images/alia-bhatt/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alia_Bhatt_snapped_promoting_her_film_Gully_Boy.jpg",
+        "title": "Alia Bhatt snapped promoting her film Gully Boy.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/news/parties-and-events/ranveer-singh-alia-bhatt-snapped-promoting-film-gully-boy/ranveer-singh-and-alia-bhatt-snapped-promoting-their-film-gully-boy-4/",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2013",
-        "title": "Alia Bhatt walks the ramp at IIJW 2013.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "src": "images/alia-bhatt/2.jpg",
-        "caption": "黑色短裙贴近腰胯，腰部比胯部窄，肩端与上胯的宽度相差不大。画面没有完整腿长，轻微转身也限制了宽度判断。",
-        "vertical": null,
+        "date": "2019-02-06",
+        "vertical": 3,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "caption": "《Gully Boy》宣传活动的庭院全身照中，腰位到踝略长于上身，肩胯宽度接近。连衣裙腰部收束，腰下向两侧平缓展开。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4,
+        "formNote": "无袖上衣的一侧贴近胸廓，向腰部过渡平缓。垂手一侧肩下至肘上有轻微起伏，散射光下上臂皮肤贴合外缘。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Alia_Bhatt_at_grace_the_GQ_Men_of_the_Year_Awards_2023.jpg",
@@ -433,8 +671,30 @@
         "caption": "腿根、膝和踝部可辨，下身略长；鞋底较厚，长度判断只参考到脚踝的位置。肩端稍宽于胯部，直筒短裙挡住腰侧。",
         "vertical": 3,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null,
+        "formNote": "上胸与侧胸在深色上衣中呈平缓过渡。相对放松的一腿，从大腿前侧到膝上有轻微起伏；红色会场灯使局部皮肤明暗失真。"
       }
+    ],
+    "measurements": [
+      {
+        "date": "2023-12-17",
+        "source": "https://www.bollywoodshaadis.com/amp-articles/alia-bhatt-reveals-her-actual-height-47530",
+        "label": "Alia Bhatt 本人 Instagram 问答（附原动态截图）",
+        "type": "本人披露",
+        "values": {
+          "height": 164
+        },
+        "note": "2023 年 12 月 17 日，艺人回答身高为 164 厘米。报道保存了原问答截图，未披露测量时间或同次围度。"
+      }
+    ],
+    "researchSources": [
+      "https://www.bollywoodshaadis.com/amp-articles/alia-bhatt-reveals-her-actual-height-47530",
+      "https://www.filmfare.com/interviews/filmfareexclusive-inside-alia-bhatts-wardrobe-23617.html",
+      "https://redseafilmfest.com/en/rsiff_film/in-conversation-with-alia-bhatt/"
     ]
   },
   {
@@ -450,17 +710,22 @@
     "photos": [
       {
         "src": "images/shilpa-shetty/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Shilpa_Shetty_snapped-at-the-airport-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Photos-Abhimanyu-Dassani-Shilpa-Shetty-and-Sabbir-Khan-visit-the-Big-Boss-13-set-to-promote-their-film-Nikamma-1-1.jpg",
+        "title": "Photos-Abhimanyu-Dassani-Shilpa-Shetty-and-Sabbir-Khan-visit-the-Big-Boss-13-set-to-promote-their-film-Nikamma-1-1.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/news/parties-and-events/photos-abhimanyu-dassani-shilpa-shetty-sabbir-khan-visit-big-boss-13-set-promote-film-nikamma/photos-abhimanyu-dassani-shilpa-shetty-and-sabbir-khan-visit-the-big-boss-13-set-to-promote-their-film-nikamma-1-2",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2023",
-        "caption": "紧身裤显示从胯下到脚踝的长度，下身比上身稍长。黑色运动外套盖过腰部和上胯，横向两项留空。",
-        "title": "Shilpa Shetty snapped-at-the-airport-1.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
+        "date": "2020-02-07",
         "vertical": 4,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": 4,
+        "caption": "《Nikamma》宣传活动现场，她身穿短上衣和直筒短裙。侧面可见腰部内收到胯部向外的转折；胯下到踝部的长度略长。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "近侧胸部向肋侧渐收。两腿前后迈步、双臂摆动，重心正在转移，不能判断自然站立时的胸腰臀侧线。"
       },
       {
         "src": "images/shilpa-shetty/2.jpg",
@@ -474,7 +739,12 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": 3,
         "shoulderHip": 4,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "横条纹短上衣贴到上胸下缘，胸廓与侧腰的宽度过渡平缓。衣袖和长裙遮住四肢，正面无法比较胸前与臀后的投影。"
       },
       {
         "src": "images/shilpa-shetty/3.jpg",
@@ -488,8 +758,36 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4,
+        "formNote": "短上衣勾出上胸与胸廓的衔接。直立时腹部中央至两旁起伏较轻，皮肤沿腹部轮廓平顺；四肢被袖子和裙子盖住。"
       }
+    ],
+    "measurements": [
+      {
+        "date": "2008-07-31",
+        "source": "https://www.telegraphindia.com/entertainment/my-stomach/cid/559646",
+        "label": "《电讯报》刊登本人访谈",
+        "type": "本人披露",
+        "values": {
+          "height": 173.99,
+          "bust": 86.36,
+          "waist": 60.96,
+          "hip": 93.98
+        },
+        "use": [
+          "waistHip",
+          "bustWaistHip"
+        ],
+        "note": "采访刊登于所列日期。本人同次披露身高 5 英尺 8.5 英寸、三围 34／24／37 英寸，按每英寸 2.54 厘米换算；未说明测量方法。"
+      }
+    ],
+    "researchSources": [
+      "https://www.telegraphindia.com/entertainment/my-stomach/cid/559646",
+      "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shilpa-shetty-discusses-age-discipline-and-parenting-in-the-digital-era/amp_articleshow/131403404.cms"
     ]
   },
   {
@@ -505,31 +803,41 @@
     "photos": [
       {
         "src": "images/sushmita-sen/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sushmita_Sen_at_the_pink_carpet_of_Bollywood_Hungama_OTT_India_Fest_2023_award_ceremony.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sushmita_Sen_snapped_promoting_Aarya_season_3.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/news/parties-and-events/photos-sushmita-sen-vikas-kumar-others-snapped-promoting-aarya-season-3/photos-sushmita-sen-vikas-kumar-and-others-snapped-promoting-aarya-season-3-3/",
         "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2023",
-        "caption": "可见一条完整的腿与髋部位置，下身略长。双肩比上胯稍宽，腰侧收进，裙身在胯部的褶皱限制了判断精度。",
-        "title": "Sushmita Sen at the pink carpet of Bollywood Hungama OTT India Fest 2023 award ceremony.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "date": "2023-11-02",
+        "title": "Sushmita Sen snapped promoting Aarya season 3.jpg",
+        "caption": "《Aarya》第三季宣传现场，她穿宽松短袖裙，双手放在身侧。衣料从胸口连续垂过腰臀，能观察的部分是肘与手腕之间。",
+        "formNote": "两侧前臂放松，近肘处稍宽，到手腕逐渐收窄，皮肤与这一段轮廓大致贴合。裙身没有勾出胸腰臀。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "src": "images/sushmita-sen/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sushmita_Sen_grace-the-Hindustan-Times-India-Most-Stylish-Awards-2023-1-1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sushmita_Sen_at_the_launch_of_Titan%E2%80%99s_new_Art_Deco_Collection.jpg",
+        "title": "Sushmita Sen at the launch of Titan’s new Art Deco Collection.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/news/parties-and-events/photos-sushmita-sen-graces-launch-titans-new-art-deco-collection/photos-sushmita-sen-graces-the-launch-of-titans-new-art-deco-collection-1/",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2023",
-        "caption": "正面裤装照可辨胯下和两脚的位置，下身略长于上身。西装肩部和腰部有明显剪裁，不能据此推断肩胯宽度与腰胯弧度。",
-        "title": "Sushmita Sen grace-the-Hindustan-Times-India-Most-Stylish-Awards-2023-1-1.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "vertical": 4,
+        "date": "2023-07-26",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": 3,
+        "caption": "Titan 腕表发布现场，贴身黑裙的侧后方从肋部向腰收窄，再向上胯缓缓展开。镜头止于大腿，身体转向一侧。",
+        "bust": 3,
+        "sCurve": 3,
+        "muscle": null,
+        "skin": null,
+        "formNote": "接近侧面，上胸向前、腰后收窄、臀后展开，三段弧度大致衔接。髋部没有明显向侧外顶出；叉腰一侧上臂在承力。"
       },
       {
         "src": "images/sushmita-sen/3.jpg",
@@ -543,8 +851,36 @@
         "vertical": 3,
         "shoulderHip": 2,
         "waistHip": 3,
-        "authorUrl": "https://www.bollywoodhungama.com/"
+        "authorUrl": "https://www.bollywoodhungama.com/",
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "抹胸裙有固定上沿和交叠的斜褶，不能独立辨认胸廓。两手叉腰、双腿交叠支撑，正面也没有连续的胸腰臀侧线。"
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.femina.in/beauty-pageants/miss-india/sushmita-sen/articleshow/156453086.cms",
+        "label": "Femina 印度小姐人物档案",
+        "type": "机构资料",
+        "values": {
+          "height": 172.72,
+          "bust": 86.36,
+          "waist": 66.04,
+          "hip": 91.44
+        },
+        "use": [
+          "waistHip",
+          "bustWaistHip"
+        ],
+        "note": "同一档案资料栏列出身高 5 英尺 8 英寸及三围 34／26／36 英寸。2026 年更新，列有 18 岁夺冠经历和当下年龄，未将围度标为某一年的实测。"
+      }
+    ],
+    "researchSources": [
+      "https://www.femina.in/beauty-pageants/miss-india/sushmita-sen/articleshow/156453086.cms",
+      "https://gulfnews.com/uae-success-stories/dubai-is-home-now-former-miss-universe-sushmita-sen-on-life-success-and-her-bold-business-leap-1.500144400"
     ]
   },
   {
@@ -570,21 +906,31 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": 3,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "上胸与两侧胸廓之间有渐变的弧度。双手在身前相合，单腿又从裙衩中迈出，缺少足够放松且光照均匀的肢体。"
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:Tamannaah_Bhatia_at_the_pink_carpet_of_Bollywood_Hungama_OTT_India_Fest_2023_award_ceremony.jpg",
+        "src": "images/tamannaah-bhatia/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Tamannaah_Bhatia_at_trailer_launch_of_%27Himmatwala%27.jpg",
+        "title": "Tamannaah Bhatia at trailer launch of 'Himmatwala'.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/more/photos/view/stills/parties/id/1704336",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2023",
-        "title": "Tamannaah Bhatia at the pink carpet of Bollywood Hungama OTT India Fest 2023 award ceremony.jpg",
-        "authorUrl": "https://www.bollywoodhungama.com/",
-        "src": "images/tamannaah-bhatia/2.jpg",
-        "caption": "贴近胯部的衣料使肩与胯的宽度容易对照，两者很接近，腰侧逐渐收窄。下身略长，束身结构和遮脚的裙边限制了精度。",
-        "vertical": 3,
-        "shoulderHip": 4,
-        "waistHip": 3
+        "date": "2013",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "caption": "《Himmatwala》预告片发布会上，她穿着无袖短裙。正面双肩与胯宽大致接近，腰两侧稍收后平缓展开，镜头未到膝部。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "无袖短裙沿着上胸向肋侧渐收。身侧的上臂在肩下略有起伏、近肘部渐细，皮肤贴合较均匀；正面未显示臀后。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Tamannaah_Bhatia_at_59th_Idea_Filmfare_Awards_2013_Pre-Awards_party.jpg",
@@ -598,8 +944,18 @@
         "caption": "能辨出腰部和小腿、踝部，上下身衔接较均衡。裙身从腰下向外散开，实际胯宽及腰胯曲线缺少可靠依据。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "上胸外缘随躯干下行，接到肋侧时没有明显突折。垂在身侧的手臂从肩到肘有柔和弧度，皮肤随上臂线条贴合。"
       }
+    ],
+    "measurements": [],
+    "researchSources": [
+      "https://indianexpress.com/article/entertainment/bollywood/tamannaah-bhatia-hits-back-at-ozempic-rumours-says-her-curves-are-here-to-stay-my-tummy-was-coming-out-10356563/",
+      "https://gulfnews.com/entertainment/tamannaah-bhatia-on-buying-gold-in-dubai-diwali-memories-and-why-nobody-can-dictate-her-life-1.500743370"
     ]
   },
   {
@@ -625,7 +981,12 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "肩头和领口由翻折的金色硬料撑开，胸部与服装轮廓难以分开。人物叉腰并迈步，只有裤裙间露出的小腿可见。"
       },
       {
         "src": "images/anushka-sharma/2.jpg",
@@ -639,22 +1000,49 @@
         "authorUrl": "https://www.bollywoodhungama.com/",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4,
+        "formNote": "黑色无袖上衣沿胸廓向下收拢。自然放下的一臂从肩下略微隆起，再平缓过渡到肘部；皮肤与上臂边缘贴合。"
       },
       {
         "src": "images/anushka-sharma/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Anushka_Sharma,_6th-Nykaa_Femina_Beauty_Awards_2020_(1).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Anushka_sharma_2011.jpg",
+        "title": "Anushka sharma 2011.jpg",
         "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/celebritymicro/images/id/517/category/parties/type/view/imageid/1428033/",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "date": "2020",
-        "title": "Anushka Sharma, 6th-Nykaa Femina Beauty Awards 2020 (1).jpg",
-        "caption": "正面镜头中能看到腰部比上胯窄，两侧在腰下向外展开。肩端被夸张的衣袖盖住，画面未拍全双腿。",
-        "vertical": null,
+        "date": "2011",
+        "vertical": 3,
         "shoulderHip": null,
-        "waistHip": 3,
-        "authorUrl": "https://www.bollywoodhungama.com/"
+        "waistHip": null,
+        "caption": "她穿短裤面向镜头，胯下到脚踝较上身略长。敞开马甲遮住肩下到腰侧的边界，双腿交叠使胯部横宽难以分辨。",
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "长马甲垂离胸前，正面无法描出胸腰臀侧线。双臂自然下垂，肩下到肘上的幅度较轻，皮肤大体随上臂外缘。"
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.femina.in/celebs/anushka-sharma",
+        "label": "Femina 艺人档案",
+        "type": "机构资料",
+        "values": {
+          "height": 175.26
+        },
+        "note": "资料卡列身高 5 英尺 9 英寸，按每英寸 2.54 厘米换算。未列测量日期、方法或同期围度。"
+      }
+    ],
+    "researchSources": [
+      "https://www.femina.in/celebs/anushka-sharma",
+      "https://www.hindustantimes.com/bollywood/i-am-uk-size-8-anushka-sharma/story-War1wz0so83EHrEO1fm1wJ_amp.html",
+      "https://www.yashrajfilms.com/yrf-alumni/anushka-sharma"
     ]
   },
   {
@@ -679,7 +1067,12 @@
         "caption": "腿根、膝和脚踝均在画面中，躯干与双腿的长度看起来较为均衡。身体略侧转，难以正面比较肩和胯。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null,
+        "formNote": "上衣侧前方勾出胸部与肋侧的平缓过渡。向下放的一臂从肩到肘有适度起伏；有色舞台光落在肩臂上，腰后被上衣下摆盖住。"
       },
       {
         "src": "images/sunidhi-chauhan/2.jpg",
@@ -693,21 +1086,37 @@
         "caption": "正面能看清两侧肩端，露在外套下方的上腿外缘和肩部跨度大致相近。上衣遮住腰侧，照片止于膝部。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "外层薄衫及宽下摆遮住胸廓和腰侧，双手将话筒举在胸前。灯光偏蓝，近肘与上臂都被衣袖盖住。"
       },
       {
         "src": "images/sunidhi-chauhan/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sunidhi_Chauhan_performing_in_Delhi.jpg",
-        "title": "Sunidhi Chauhan performing in Delhi.jpg",
-        "author": "GaiusAugustine",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "date": "2024-03-02",
-        "caption": "蓝色演出服贴合腰胯，画面右侧从腰部到髋侧逐渐展开。上身前倾、头发遮肩，双脚也在画外。",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunidhi_Chauhan_at_her_wedding_reception_at_Taj_Lands_End_(33).jpg",
+        "title": "Sunidhi Chauhan at her wedding reception at Taj Lands End (33).jpg",
+        "author": "Bollywood Hungama",
+        "authorUrl": "https://www.bollywoodhungama.com/more/photos/view/stills/parties-and-events/id/1433249",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "date": "2012-04-28",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": 3,
+        "caption": "婚礼招待会上，她站在画面左侧。紫色短上衣与纱丽之间露出一段腰腹，靠画面左侧的腰线从肋下收进，再向胯侧展开。同行人挡住另一侧。",
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "短上衣贴近上胸与肋侧。靠外一臂垂下，在袖口与肘部间有柔和起伏，皮肤沿这段上臂过渡。前臂和腕部另有手饰遮挡。"
       }
+    ],
+    "measurements": [],
+    "researchSources": [
+      "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/sunidhi-chauhans-physical-transformation-and-career-insights-exclusive-interview/articleshow/117286997.cms",
+      "https://theprint.in/entertainment/sunidhi-chauhan-on-why-her-time-is-now-sold-out-shows-crowded-recording-sessions/3021449/"
     ]
   },
   {
@@ -733,22 +1142,31 @@
         "caption": "正面露出的肩端略宽于胯部，右侧腰线在最窄处下方向胯部轻缓展开。观众挡住了膝下。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null,
+        "formNote": "正面轮廓从挂颈上衣的胸部向侧腰回收，放下的一臂从肩下到肘上呈缓弧。橙色舞台光偏强，不能据此判断皮肤贴合。"
       },
       {
-        "source": "https://commons.wikimedia.org/wiki/File:Niki_@_Wiltern_10_22_2022_(52526179264).jpg",
-        "author": "Justin Higuchi",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "date": "2022-10-22",
-        "title": "Niki @ Wiltern 10 22 2022 (52526179264).jpg",
-        "authorUrl": "https://www.flickr.com/photos/39400957@N03/52526179264/",
-        "edit": "从演出横幅照片裁切，保留歌手和周围舞台。",
         "src": "images/niki/2.jpg",
-        "caption": "黑色短裤上方能看到腰侧向内收，在上胯处展开。上举的手臂改变肩线，舞台边缘遮住了双脚。",
+        "source": "https://commons.wikimedia.org/wiki/File:NIKI_performing_in_2023.jpg",
+        "author": "88rising",
+        "authorUrl": "https://commons.wikimedia.org/wiki/User:88rising",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2023-05-21",
+        "title": "NIKI performing in 2023.jpg",
+        "caption": "纽约 Head in the Clouds 音乐节上，吉他遮住腰腹，胸侧也被琴带和衣袖分割。短裤下方可见双腿，靴筒遮到膝下。",
+        "formNote": "微屈一侧的大腿前外侧向膝部平缓收束，皮肤跟随这一段轮廓。吉他遮住了从胸部到腰胯的衔接。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:NIKI_@_Greek_Theatre_10_11_2024_(54229655470).jpg",
@@ -763,8 +1181,17 @@
         "caption": "直立的一侧从头顶到脚面均入镜，沿身体侧缘看，下身略长。吉他挡住腰腹和一侧髋部，横向轮廓难以对照。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "吉他遮住肋部和腰部，双臂展开用力。身体朝向镜头，较远距离和紫色舞台灯限制了皮肤与局部肌肉的观察。"
       }
+    ],
+    "measurements": [],
+    "researchSources": [
+      "https://www.ticketmaster.com/niki-tickets/artist/2503867"
     ]
   },
   {
@@ -790,7 +1217,12 @@
         "caption": "足球赛演出中，腰线和一侧从大腿到脚面的轮廓可辨，腰以下的长度略占优势。短裙向外撑开，遮住了实际胯宽。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "扩出的衣袖和裙摆遮住胸部与臀部的侧线。人物较远，大腿受到粉色灯光影响，无法判断放松时的局部起伏和皮肤贴合。"
       },
       {
         "src": "images/cherprang-areekul/2.jpg",
@@ -803,21 +1235,49 @@
         "caption": "方格长裤的上缘贴在腰部，外缘随上胯渐宽，与两肩的横向跨度大致接近。照片没有收进脚踝。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": 3
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "黑色宽 T 恤从胸部垂到裙腰，两手交握话筒。上臂肌腹被袖口盖住，正面也无法分辨胸前与臀后的投影。"
       },
       {
         "src": "images/cherprang-areekul/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Cherprang_Areekul_promote_homestay_movie,_tokyo.jpg",
-        "title": "Cherprang Areekul promote homestay movie, tokyo.jpg",
-        "author": "Tomazzu",
+        "source": "https://commons.wikimedia.org/wiki/File:Cherprang_BNK48_@BNK48_Gingham_Check_Roadshow_09-09-2023.jpg",
+        "author": "Chanokchon",
+        "authorUrl": "https://commons.wikimedia.org/wiki/User:Chanokchon",
         "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "date": "2019-09-18",
-        "caption": "电影宣传照中，画面右侧的腰部略向内收，过腰后，上胯附近的轮廓缓缓向外。另一侧被衣袖和前景遮挡，双脚未入镜。",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2023-09-09",
+        "title": "Cherprang BNK48 @BNK48 Gingham Check Roadshow 09-09-2023.jpg",
+        "caption": "BNK48 路演上，她一手举麦，另一臂自然下垂。上衣贴着胸廓，蓬袖和外展的裙摆遮住肩胯的真实外缘。",
+        "formNote": "格纹上衣随上胸到肋部渐收。靠身体放下的一臂在短袖以下略有起伏，近肘收窄，皮肤大体顺着这段外缘。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://music.trueid.net/th-th/detail/E56gO1EvLmVy",
+        "label": "TrueID Music 收录的 BNK48 成员资料",
+        "type": "机构资料",
+        "values": {
+          "height": 159
+        },
+        "note": "泰文艺人专访资料页附 BNK48 Team BIII 英文成员卡，以厘米登记身高 159。资料卡未列实际测量日。"
+      }
+    ],
+    "researchSources": [
+      "https://music.trueid.net/th-th/detail/E56gO1EvLmVy",
+      "https://thaicontentdb.com/persons/cmes4e9cu009twutsncjwyt5j",
+      "https://thestandard.co/cherprang-independent-artist-actress/"
     ]
   },
   {
@@ -842,7 +1302,12 @@
         "title": "LeaSalongaDallas3.jpg",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 2
+        "waistHip": 2,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "交叠的领口贴着上胸，向两侧胸廓的过渡可辨。双臂展开，长袖与裙身将四肢和臀部包住，正面的舞台画面看不到侧线。"
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:LeaSalongaDallas2.jpg",
@@ -855,7 +1320,12 @@
         "caption": "较正面的镜头里，两肩与上胯宽度相近。双手和腰前的裙褶挡住腰线，舞台返听音箱遮住脚部。",
         "vertical": null,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "合手站立时，上胸两侧沿斜领回到躯干，整体轮廓较平缓。衣袖和裙摆覆盖四肢，蓝紫色顶光使皮肤局部难以判断。"
       },
       {
         "src": "images/lea-salonga/3.jpg",
@@ -868,8 +1338,18 @@
         "title": "Lea Salonga.jpg",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "外套的肩垫和长前襟盖过胸腰，两条裤腿也较宽。近正面远景可比较上下身长度，无法从套装外缘推断肌肉或皮肤。"
       }
+    ],
+    "measurements": [],
+    "researchSources": [
+      "https://www.pep.ph/lifestyle/lifestyle/181112/lea-salonga-madame-tussauds-singapore-a5254-20240606",
+      "https://www.leasalonga.com/about"
     ]
   },
   {
@@ -885,16 +1365,22 @@
     "photos": [
       {
         "src": "images/anggun/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Anggun_-_Trianon_Paris_-_juin_2012_(7386530658).jpg",
-        "author": "oouinouin from Nanterre, France",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "date": "2012",
-        "caption": "从肩、腿根到脚踝都在画面内，下身略长。肩端与胯部大致同宽；金色流苏从腰延至上腿，遮住腰胯的过渡。",
-        "title": "Anggun - Trianon Paris - juin 2012 (7386530658).jpg",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": null
+        "source": "https://commons.wikimedia.org/wiki/File:Anggun.JPG",
+        "author": "Stosso",
+        "authorUrl": "https://commons.wikimedia.org/wiki/User:Stosso",
+        "license": "公有领域（著作权人释出）",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+        "date": "2003",
+        "title": "Anggun.JPG",
+        "caption": "日惹 Spirit of Peace 演唱会结束后，她坐着将双臂垂在身前。坐姿、手臂和头发遮住腰臀与部分胸廓。",
+        "formNote": "近侧上臂放松，肩下略圆，向肘上逐渐收细，皮肤与外缘大致贴合。两臂靠近身体，胸部与肋侧的交接处被挡住。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3
       },
       {
         "source": "https://www.flickr.com/photos/30731824@N02/7386529118",
@@ -908,7 +1394,12 @@
         "caption": "双脚落点和两条腿均可辨，下身相对略长，两肩与胯部跨度相近。腰前的手和流苏遮住上胯。",
         "vertical": 3,
         "shoulderHip": 3,
-        "waistHip": null
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null,
+        "formNote": "双手轻合时，上臂靠近身体，肩下有柔和起伏并向肘部渐细。链穗挡住胸廓，正面聚光使腿部皮肤明暗不均。"
       },
       {
         "source": "https://www.flickr.com/photos/30731824@N02/7386541064",
@@ -922,8 +1413,29 @@
         "caption": "黑色短裤贴合上胯，侧面可见腰部适度向内收，再平顺展开。羽饰遮住肩端，画面未收进膝下。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 4
+        "waistHip": 4,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "后腰收向上胯的弧线可见，胸前却被黑色羽饰与挥动的手遮住，无法把胸、腰、臀连成完整侧线。腿部处于迈步状态，舞台光较强。"
       }
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.filmmakers.eu/fr/actors/anggun-sasmi",
+        "label": "Filmmakers Europe 艺人选角资料",
+        "type": "机构资料",
+        "values": {
+          "height": 159
+        },
+        "note": "法语选角档案以厘米列出身高 159，未列测量日期或其他围度。"
+      }
+    ],
+    "researchSources": [
+      "https://www.filmmakers.eu/fr/actors/anggun-sasmi",
+      "https://www.detik.com/pop/music/d-8415183/jam-terbang-tinggi-anggun-paling-grogi-konser-di-indonesia"
     ]
   }
 ]
