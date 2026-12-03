@@ -1,0 +1,802 @@
+[
+  {
+    "id": "taeyeon",
+    "name": "金泰妍",
+    "latin": "Taeyeon",
+    "market": "韩国",
+    "field": "歌手",
+    "bioSource": "https://en.wikipedia.org/wiki/Taeyeon",
+    "birthDate": "1989-03-09",
+    "photos": [
+      {
+        "src": "images/taeyeon/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:250307_Taeyeon_@_-The_Tense-_in_Seoul_Day_1_(54371295487).jpg",
+        "title": "250307 Taeyeon @ -The Tense- in Seoul Day 1 (54371295487).jpg",
+        "author": "Spes Sublimitas from Korea, Republic Of",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2025-03-07",
+        "caption": "首尔《The Tense》演出中，一臂斜向上伸，目光落向另一侧手臂，两臂在胸前形成对角线。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 4
+      },
+      {
+        "src": "images/taeyeon/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-yeon_performing_in_December_2015.jpg",
+        "title": "Kim Tae-yeon performing in December 2015.jpg",
+        "author": "taetoro",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2015-12-30",
+        "caption": "KBS 歌谣大祝祭上，她侧身面对麦架，一手握住支杆，头部略微后仰，胸廓自然打开。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/taeyeon/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-yeon_in_2010_CGV8.jpg",
+        "title": "Kim Tae-yeon in 2010 CGV8.jpg",
+        "author": "tprtlwoddl",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2010-09-07",
+        "caption": "电影试映会现场，她一手持麦，另一手抬到肩侧，双腿并排站立，上身向一侧微倾。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 2
+      }
+    ]
+  },
+  {
+    "id": "im-yoon-ah",
+    "name": "林允儿",
+    "latin": "Im Yoon-ah",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Im_Yoon-ah",
+    "birthDate": "1990-05-30",
+    "photos": [
+      {
+        "src": "images/im-yoon-ah/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:181111_%EC%9C%A4%EC%95%84_So_Wonderful_Day_in_Taipei_01.jpg",
+        "title": "181111 윤아 So Wonderful Day in Taipei 01.jpg",
+        "author": "SparkleS805",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-11-11",
+        "caption": "台北舞台上，她一手抬到额前，另一手叉腰，前膝弯曲，上半身后倾，转身的瞬间衣袖和头发向外扬起。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/im-yoon-ah/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Yoona_at_Incheon_Airport_on_25032025_(4).jpg",
+        "title": "Yoona at Incheon Airport on 25032025 (4).jpg",
+        "author": "Spes Sublimitas",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2025-03-25",
+        "caption": "仁川机场的全身照里，她把双手放进风衣口袋，双脚靠拢，双肩平展，宽松衣料勾出直立轮廓。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 2
+      },
+      {
+        "src": "images/im-yoon-ah/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lim_Yoon-a_at_a_fan_meeting_in_Taiwan_in_January_2017_01.jpg",
+        "title": "Lim Yoon-a at a fan meeting in Taiwan in January 2017 01.jpg",
+        "author": "SparkleS805",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-01-13",
+        "caption": "台湾粉丝见面会上，她穿蓝绿长裙侧坐，双手收在膝前，上身从侧面转向观众。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "kim-hyoyeon",
+    "name": "金孝渊",
+    "latin": "Kim Hyo-yeon",
+    "market": "韩国",
+    "field": "舞者",
+    "bioSource": "https://en.wikipedia.org/wiki/Kim_Hyo-yeon",
+    "birthDate": "1989-09-22",
+    "photos": [
+      {
+        "src": "images/kim-hyoyeon/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Hyo-yeon_performing_at_MBC_2017_DMZ_Peace_Concert.jpg",
+        "title": "Kim Hyo-yeon performing at MBC 2017 DMZ Peace Concert.jpg",
+        "author": "Like a Fool",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-08-12",
+        "caption": "DMZ 和平演唱会上，她一手叉腰、一臂向旁伸出，双膝和髋部随节拍错开，裙摆向侧方展开。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/kim-hyoyeon/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hyoyeon_at_Diet_Look_Concert_in_September_2012_03.jpg",
+        "title": "Hyoyeon at Diet Look Concert in September 2012 03.jpg",
+        "author": "Pabian",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2012-09-01",
+        "caption": "2012 年演出中，两臂向头顶上方抬起，肘间留有空间，侧转的躯干连接上举的手臂。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/kim-hyoyeon/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:230213_HYOYEON_poleposition_022_(53595429751).jpg",
+        "title": "230213 HYOYEON poleposition 022 (53595429751).jpg",
+        "author": "Spes Sublimitas from Korea, Republic Of",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2023",
+        "caption": "黑色长外套的全身照记录了她从车辆旁走过的瞬间，手勾包带，双脚前后交错。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 2
+      }
+    ]
+  },
+  {
+    "id": "sunmi",
+    "name": "宣美",
+    "latin": "Sunmi",
+    "market": "韩国",
+    "field": "歌手",
+    "bioSource": "https://en.wikipedia.org/wiki/Sunmi",
+    "birthDate": "1992-05-02",
+    "photos": [
+      {
+        "src": "images/sunmi/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:171001_%EC%84%A0%EB%AF%B8_07.jpg",
+        "title": "171001 선미 07.jpg",
+        "author": "HeyDay",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-10-01",
+        "caption": "韩国音乐节的地面编舞中，宣美把一腿向侧方伸直，另一腿弯在身前，双臂在头顶交错。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/sunmi/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:180328_Sunmi_perfoming_at_Keimyung_University_(15).jpg",
+        "title": "180328 Sunmi perfoming at Keimyung University (15).jpg",
+        "author": "seono1319",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2018-03-28",
+        "caption": "启明大学演出中，她屈膝俯身，双脚一前一后，两手收在身前，头转向侧面的观众。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/sunmi/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:180328_Sunmi_perfoming_at_Keimyung_University_(24).jpg",
+        "title": "180328 Sunmi perfoming at Keimyung University (24).jpg",
+        "author": "seono1319",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2018-03-28",
+        "caption": "同场演出的坐姿里，她一膝高抬，双臂搭在膝上，肩膀随转头的动作放松下来。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "bae-suzy",
+    "name": "裴秀智",
+    "latin": "Bae Suzy",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Bae_Suzy",
+    "birthDate": "1994-10-10",
+    "photos": [
+      {
+        "src": "images/bae-suzy/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzy_at_her_first_fanmeeting,_16_October_2016_15.jpg",
+        "title": "Suzy at her first fanmeeting, 16 October 2016 15.jpg",
+        "author": "Yoon Min-hoo",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2016-10-16",
+        "caption": "首场粉丝见面会上，裴秀智坐在舞台椅上持麦克风，下肢交叠，上身前倾靠近听众。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/bae-suzy/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_at_Premier_for_Suzy%3F_Suzy%3F,_22._Nov._2015_28.jpg",
+        "title": "Bae Suzy at Premier for Suzy? Suzy?, 22. Nov. 2015 28.jpg",
+        "author": "wooyeon724",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2015-11-22",
+        "caption": "首尔见面活动中，她举起双臂在头顶围出心形，两肘向外侧打开，动作完整入镜。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/bae-suzy/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:180503_%EC%88%98%EC%A7%80_03.jpg",
+        "title": "180503 수지 03.jpg",
+        "author": "blessingbell",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-05-03",
+        "caption": "百想艺术大赏舞台上，她站在麦克风前，一手抱花与奖项，另一手靠近身前，肩膀朝向台下。",
+        "stance": 2,
+        "lines": 3,
+        "motion": 2
+      }
+    ]
+  },
+  {
+    "id": "iu",
+    "name": "李知恩",
+    "latin": "IU",
+    "market": "韩国",
+    "field": "歌手",
+    "bioSource": "https://edam-ent.com/eng/sub03/sub03_0301_view",
+    "birthDate": "1993-05-16",
+    "photos": [
+      {
+        "src": "images/iu/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:IU_at_The_Golden_Hour_concert_in_Seoul,_18_September_2022_09.jpg",
+        "title": "IU at The Golden Hour concert in Seoul, 18 September 2022 09.jpg",
+        "author": "Selfiepod",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2022-09-18",
+        "caption": "《The Golden Hour》首尔场，她一手持麦，一臂向头顶伸直，双膝微弯，形成高低分明的动作。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/iu/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:IU_at_The_Golden_Hour_concert_in_Seoul,_17_September_2022_07.jpg",
+        "title": "IU at The Golden Hour concert in Seoul, 17 September 2022 07.jpg",
+        "author": "MCJOUN",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2022-09-17",
+        "caption": "同轮演出前一晚，她穿白裙向台侧转身，两臂在腰侧打开，裙摆随动作扬起。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/iu/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:IU_at_The_Golden_Hour_concert_in_Seoul,_18_September_2022_18.jpg",
+        "title": "IU at The Golden Hour concert in Seoul, 18 September 2022 18.jpg",
+        "author": "MCJOUN",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2022-09-18",
+        "caption": "在钟面形舞台装置上，她把两臂展开搭在弧形扶栏上，头与肩膀略向一侧转动，手臂与栏杆连成横线。",
+        "stance": 3,
+        "lines": 4,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "hwasa",
+    "name": "华莎",
+    "latin": "Hwasa",
+    "market": "韩国",
+    "field": "歌手",
+    "bioSource": "https://en.wikipedia.org/wiki/Hwasa",
+    "birthDate": "1995-07-23",
+    "photos": [
+      {
+        "src": "images/hwasa/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:HWASA_in_Seattle_-_54383781455.jpg",
+        "title": "HWASA in Seattle - 54383781455.jpg",
+        "author": "David Lee",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2025-03-11",
+        "caption": "西雅图演出中，画面中央的华莎双脚拉开、屈膝压低重心，与两侧舞者形成同步队形。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/hwasa/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:HWASA_in_Seattle_-_54382519362.jpg",
+        "title": "HWASA in Seattle - 54382519362.jpg",
+        "author": "David Lee",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2025-03-11",
+        "caption": "同一舞台的地面编舞里，中央的华莎跪坐、髋部前送，胸廓与头部向后展开。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/hwasa/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamamoo_Hwasa_190516.jpg",
+        "title": "Mamamoo Hwasa 190516.jpg",
+        "author": "open!sesame",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2019-05-16",
+        "caption": "忠清南道体育节开幕演出中，穿黑裙的她侧身握麦，双脚前后错落，肩膀转向观众。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "seulgi",
+    "name": "姜涩琪",
+    "latin": "Seulgi",
+    "market": "韩国",
+    "field": "舞者",
+    "bioSource": "https://en.wikipedia.org/wiki/Seulgi_(singer)",
+    "birthDate": "1994-02-10",
+    "photos": [
+      {
+        "src": "images/seulgi/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kang_Seul-gi_at_Trans_Korean_Wave_in_Jakarta_on_April_27,_2019_02.jpg",
+        "title": "Kang Seul-gi at Trans Korean Wave in Jakarta on April 27, 2019 02.jpg",
+        "author": "SeulRene 'IS' LOVE❤️",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2019-04-27",
+        "caption": "雅加达舞台上，姜涩琪在头顶比出心形，两肘向外张开，腰身向一侧倾斜。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/seulgi/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kang_Seul_Gi_at_Gangnam_Festival_2018_01.jpg",
+        "title": "Kang Seul Gi at Gangnam Festival 2018 01.jpg",
+        "author": "SeulRene 'IS' LOVE",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-10-06",
+        "caption": "江南庆典的舞台上，一手绕到头顶，肘向侧方打开，腰与肩膀朝不同方向倾斜。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/seulgi/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kang_Seul-gi_at_Best_of_Best_Concert_in_Taipei_on_April_21,_2018_(3).jpg",
+        "title": "Kang Seul-gi at Best of Best Concert in Taipei on April 21, 2018 (3).jpg",
+        "author": "SeulRene 'IS' LOVE❤️",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-04-21",
+        "caption": "台北演出中，她一手持麦，一手曲肘指向肩侧，肩线随手势转动。",
+        "stance": 3,
+        "lines": 2,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "kwon-yuri",
+    "name": "权俞利",
+    "latin": "Kwon Yu-ri",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Kwon_Yu-ri",
+    "birthDate": "1989-12-05",
+    "photos": [
+      {
+        "src": "images/kwon-yuri/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Yuri_Kwon_at_DMC_Festival_2015_MBC_Radio_DJ_Concert_02.jpg",
+        "title": "Yuri Kwon at DMC Festival 2015 MBC Radio DJ Concert 02.jpg",
+        "author": "Pabian",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2015-09-06",
+        "caption": "MBC 电台演唱会上，她持麦侧移，一边抬肘、一边转髋，弯曲的膝盖接住动作。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/kwon-yuri/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kwon_Yuri_at_KBS_Gayo_Daechukje_2015.jpg",
+        "title": "Kwon Yuri at KBS Gayo Daechukje 2015.jpg",
+        "author": "Pabian",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2015-12-30",
+        "caption": "KBS 歌谣大祝祭中，她一手握麦，一手屈肘抬起食指，上身和膝部都朝向侧前方。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/kwon-yuri/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kwon_Yuri_at_the_Expo_2012_Yeosu.jpg",
+        "title": "Kwon Yuri at the Expo 2012 Yeosu.jpg",
+        "author": "livingocean",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2012-07-12",
+        "caption": "丽水世博会演出中，她一手叉在腰侧、一手持麦，略屈两膝，重心偏向一腿。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "park-shin-hye",
+    "name": "朴信惠",
+    "latin": "Park Shin-hye",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Park_Shin-hye",
+    "birthDate": "1990-02-18",
+    "photos": [
+      {
+        "src": "images/park-shin-hye/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Shin-Hye.jpg",
+        "title": "Park Shin-Hye.jpg",
+        "author": "KIYOUNG KIM",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2009-09-09",
+        "caption": "在活动背板前，她穿红色西装外套站定，一臂自然垂落，另一臂屈起，手掌朝上。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 2
+      },
+      {
+        "src": "images/park-shin-hye/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:120119_%EC%84%9C%EC%9A%B8%EA%B0%80%EC%9A%94%EB%8C%80%EC%83%81-%EB%B0%95%EC%8B%A0%ED%98%9C.jpg",
+        "title": "120119 서울가요대상-박신혜.jpg",
+        "author": "idol-story.com",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2012-01-19",
+        "caption": "首尔歌谣大赏的白色长裙造型中，她面向镜头静立，一侧披袖敞开，肩颈与手臂轮廓可见。",
+        "stance": 2,
+        "lines": 2,
+        "motion": 2
+      },
+      {
+        "src": "images/park-shin-hye/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:181018_%EC%B0%BD%EA%B6%90_VIP%EC%8B%9C%EC%82%AC%ED%9A%8C_%EC%85%80%EB%9F%AC%EB%B8%8C%EB%A6%AC%ED%8B%B0_13.jpg",
+        "title": "181018 창궐 VIP시사회 셀러브리티 13.jpg",
+        "author": "콩콩",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-10-18",
+        "caption": "电影《猖獗》首映现场，她穿格纹上衣转向镜头，两手在身体两侧打开，肘部保持弯曲。",
+        "stance": 3,
+        "lines": 2,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "jun-ji-hyun",
+    "name": "全智贤",
+    "latin": "Jun Ji-hyun",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Jun_Ji-hyun",
+    "birthDate": "1981-10-30",
+    "photos": [
+      {
+        "src": "images/jun-ji-hyun/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:BingBing_Cannes_2011.jpg",
+        "title": "BingBing Cannes 2011.jpg",
+        "author": "Georges Biard",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "date": "2011",
+        "caption": "戛纳红毯上，全智贤位于画面右侧，穿浅粉色长裙。一手挥向观众，另一手在腰前拿着手包。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/jun-ji-hyun/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Jun_Ji-hyun_2012_BIFF_02.jpg",
+        "title": "Jun Ji-hyun 2012 BIFF 02.jpg",
+        "author": "해성(SeaStar)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2012-10-07",
+        "caption": "釜山电影节现场，她侧身面向人群，一掌抬至胸前回应观众，另一手在腰侧摊开。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/jun-ji-hyun/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:JunJihyun2009.jpg",
+        "title": "JunJihyun2009.jpg",
+        "author": "Hyoh of flickr.com",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2009-05-21",
+        "caption": "电影《血战：最后的吸血鬼》宣传活动中，她一手持麦、一手抬至肩前，条纹服装清楚勾出肩腰走向。",
+        "stance": 3,
+        "lines": 2,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "kim-tae-ri",
+    "name": "金泰梨",
+    "latin": "Kim Tae-ri",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Kim_Tae-ri",
+    "birthDate": "1990-04-24",
+    "photos": [
+      {
+        "src": "images/kim-tae-ri/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_on_the_red_carpet,_Buil_Film_Awards_2016.jpg",
+        "title": "Kim Tae-ri on the red carpet, Buil Film Awards 2016.jpg",
+        "author": "My Sweet Pear Tree",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2016-10-07",
+        "caption": "釜日电影奖红毯全身照中，她抬手回应镜头，双脚前后错开，斜裁裙摆露出脚步。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/kim-tae-ri/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_at_Incheon_International_Airport_(2016-09-25).jpg",
+        "title": "Kim Tae-ri at Incheon International Airport (2016-09-25).jpg",
+        "author": "My Sweet Pear Tree",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2016-09-25",
+        "caption": "仁川机场的全身照里，她靠在柱边，一腿承重，另一腿弯曲搭在前方，脚尖轻触地面。",
+        "stance": 3,
+        "lines": 4,
+        "motion": 3
+      },
+      {
+        "src": "images/kim-tae-ri/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_at_the_Buil_Film_Awards_3_(2016-10-07).jpg",
+        "title": "Kim Tae-ri at the Buil Film Awards 3 (2016-10-07).jpg",
+        "author": "My Sweet Pear Tree",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2016-10-07",
+        "caption": "釜日电影奖现场，她捧着花束站在台阶前，双脚略微错开，头向观众一侧转动。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "son-ye-jin",
+    "name": "孙艺珍",
+    "latin": "Son Ye-jin",
+    "market": "韩国",
+    "field": "演员",
+    "bioSource": "https://en.wikipedia.org/wiki/Son_Ye-jin",
+    "birthDate": "1982-01-11",
+    "photos": [
+      {
+        "src": "images/son-ye-jin/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:181018_%EC%86%90%EC%98%88%EC%A7%84_01.jpg",
+        "title": "181018 손예진 01.jpg",
+        "author": "콩콩",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-10-18",
+        "caption": "电影《猖獗》首映现场，她穿长外套侧身面对摄影区，一手放进口袋，衣襟随转身敞开。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 2
+      },
+      {
+        "src": "images/son-ye-jin/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Son_Ye-jin_Wildroses_fan_event01.jpg",
+        "title": "Son Ye-jin Wildroses fan event01.jpg",
+        "author": "doolki",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2013-03-30",
+        "caption": "户外品牌见面活动中，她转头看向人群，双臂放松垂落，正面站姿和肩膀的朝向清楚可见。",
+        "stance": 2,
+        "lines": 2,
+        "motion": 2
+      },
+      {
+        "src": "images/son-ye-jin/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Son_Ye-Jin_on_October_30,_2008_(3).jpg",
+        "title": "Son Ye-Jin on October 30, 2008 (3).jpg",
+        "author": "KIYOUNG KIM",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2008-10-30",
+        "caption": "2008 年活动现场，她穿绿色刺绣裙，一手叉腰、一臂垂下，双肩随手臂高低轻微倾斜。",
+        "stance": 2,
+        "lines": 3,
+        "motion": 2
+      }
+    ]
+  },
+  {
+    "id": "lisa",
+    "name": "Lisa（莉莎）",
+    "latin": "Lalisa Manobal",
+    "market": "韩国",
+    "field": "舞者",
+    "bioSource": "https://www.ygfamily.com/en/artists/lisa/profile",
+    "birthDate": "1997-03-27",
+    "photos": [
+      {
+        "src": "images/lisa/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lisa_in_Vegas_%2855655608604%29.jpg",
+        "title": "Lisa in Vegas (55655608604).jpg",
+        "author": "David Lee",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2026-11-14",
+        "caption": "拉斯维加斯演出中，Lisa 双腿分开站稳，一手向前伸指，躯干与手臂一同转向观众。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/lisa/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%2817.05.17%29_%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC_%EB%A6%AC%EC%82%AC_2.jpg",
+        "title": "(17.05.17) 블랙핑크 리사 2.jpg",
+        "author": "D4Cgrapher",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-05-17",
+        "caption": "在 BLACKPINK 舞台上，她屈膝侧身，手抬到额侧，肩膀与髋部向相反方向打开。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/lisa/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lalisa_Manobal_at_the_Busan_International_Film_Festival_2025_02.jpg",
+        "title": "Lalisa Manobal at the Busan International Film Festival 2025 02.jpg",
+        "author": "Outhere505",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2025",
+        "caption": "釜山国际电影节红毯上，她穿金色长裙侧身向前迈步，裙摆和前脚显示行进的方向。",
+        "stance": 3,
+        "lines": 4,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "solar",
+    "name": "颂乐",
+    "latin": "Solar",
+    "market": "韩国",
+    "field": "歌手",
+    "bioSource": "https://en.wikipedia.org/wiki/Solar_(singer)",
+    "birthDate": "1991-02-21",
+    "photos": [
+      {
+        "src": "images/solar/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamamoo_%EC%86%94%EB%9D%BC(Solar)_181201_MMA_02.png",
+        "title": "Mamamoo 솔라(Solar) 181201 MMA 02.png",
+        "author": "open!sesame",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-12-01",
+        "caption": "Melon 音乐奖表演中，她握住竖杆，一手高举、一臂横伸，屈膝下沉，躯干与支点分开。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/solar/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamamoo_%EC%86%94%EB%9D%BC(Solar)_200130_Seoul_Music_Awards.jpg",
+        "title": "Mamamoo 솔라(Solar) 200130 Seoul Music Awards.jpg",
+        "author": "open!sesame",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2020-01-30",
+        "caption": "首尔歌谣大赏中，她穿白色长外套分腿屈膝，双肘抬起，躯干随步伐侧倾。",
+        "stance": 4,
+        "lines": 4,
+        "motion": 4
+      },
+      {
+        "src": "images/solar/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamamoo_%EC%86%94%EB%9D%BC(Solar)_as_Esmeralda.jpg",
+        "title": "Mamamoo 솔라(Solar) as Esmeralda.jpg",
+        "author": "신웅의 이것저것",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2024",
+        "caption": "音乐剧《巴黎圣母院》的舞台上，身穿黄绿色戏服的颂乐与搭档举手致意，另一臂同样高举。",
+        "stance": 3,
+        "lines": 4,
+        "motion": 3
+      }
+    ]
+  },
+  {
+    "id": "boa",
+    "name": "宝儿",
+    "latin": "BoA",
+    "market": "韩国",
+    "field": "歌手",
+    "bioSource": "https://en.wikipedia.org/wiki/BoA",
+    "birthDate": "1986-11-05",
+    "photos": [
+      {
+        "src": "images/boa/1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:BoA_in_2010_(1).jpg",
+        "title": "BoA in 2010 (1).jpg",
+        "author": "KIYOUNG KIM",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2010-12-09",
+        "caption": "金唱片奖红毯上，宝儿穿豹纹外套边走边挥手，两脚交错，外套下摆随步伐分开。",
+        "stance": 3,
+        "lines": 4,
+        "motion": 3
+      },
+      {
+        "src": "images/boa/2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:2009_BoA5_%28cropped%29.jpg",
+        "title": "2009 BoA5 (cropped).jpg",
+        "author": "Charlie Nguyen from Berkeley, CA, United States of America",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2009-06-28",
+        "caption": "旧金山户外演出中，她一手握麦，另一手叉腰，肘向外撑开，上身随歌声略转。",
+        "stance": 3,
+        "lines": 3,
+        "motion": 3
+      },
+      {
+        "src": "images/boa/3.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:BoA_in_March_2013_(from_acrofan).jpg",
+        "title": "BoA in March 2013 (from acrofan).jpg",
+        "author": "ACROFAN",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "date": "2013-03-21",
+        "caption": "首尔活动的背板前，她穿绿色外套站定，两臂垂在身侧，肩膀放松，头微微侧倾。",
+        "stance": 2,
+        "lines": 3,
+        "motion": 2
+      }
+    ]
+  }
+]

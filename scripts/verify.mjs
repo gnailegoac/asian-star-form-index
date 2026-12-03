@@ -86,7 +86,7 @@ for (const p of ranking) {
   output.push("");
 }
 const rankFile = resolve(root, "RANKING.md");
-const expected = output.join("\n") + "\n";
+const expected = output.join("\n");
 if (process.argv.includes("--write")) await writeFile(rankFile, expected);
 else assert.equal((await readFile(rankFile, "utf8")).replaceAll("\r\n","\n"), expected, "运行 node scripts/verify.mjs --write 以同步文字榜单");
 console.log(`已核验 ${people.length} 位人物、${paths.size} 张本地 JPEG、${sources.size} 个图片来源和 ${paths.size * dimensions.length} 项评分。`);
