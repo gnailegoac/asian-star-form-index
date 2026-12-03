@@ -11,21 +11,21 @@
     "photos": [
       {
         "src": "images/taeyeon/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-yeon_at_MBC_2015_DMZ_Peace_Concert.jpg",
-        "title": "Kim Tae-yeon at MBC 2015 DMZ Peace Concert.jpg",
-        "author": "SparkleS805",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2015-08-14",
-        "caption": "黑色短上衣露出腰际，腰侧到短裤上缘逐渐向外，双肩与胯部的横向跨度相近。画面止于大腿。",
+        "source": "https://www.flickr.com/photos/82619538@N00/33916056134",
+        "title": "DSC_0755",
+        "author": "pagantsai",
+        "license": "CC BY-NC-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "date": "2017-05-19",
+        "caption": "2017 年台北演唱会，黑色短上衣配条纹长裤，露出的腰线向上胯平缓展开，肩端与髋侧宽度接近。鞋和脚踝在取景外。",
         "vertical": null,
         "shoulderHip": 3,
         "waistHip": 3,
-        "formNote": "贴身背心从胸侧过渡到肋缘。近侧上臂自然下垂，局部起伏平顺，皮肤贴合臂形。",
+        "formNote": "上衣沿胸侧过渡到肋缘，发梢遮住部分上缘。袖口盖住上臂下段，聚光灯照亮肩部，肌肉与皮肤细节均不计分。",
         "bust": 3,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/taeyeon/2.jpg",
@@ -47,20 +47,21 @@
       },
       {
         "src": "images/taeyeon/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-yeon_in_2010_CGV8.jpg",
-        "title": "Kim Tae-yeon in 2010 CGV8.jpg",
-        "author": "tprtlwoddl",
-        "license": "CC BY 2.0 kr",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
-        "date": "2010-09-07",
-        "caption": "粉色短裙下方可见膝部和双脚，头、躯干与腿部的长度衔接较均衡。蓬起的裙身遮住胯部。",
+        "source": "https://www.flickr.com/photos/82619538@N00/27758138348",
+        "title": "DSC_0975",
+        "author": "pagantsai",
+        "license": "CC BY-NC-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "date": "2018-04-22",
+        "caption": "台北 Best of Best 演唱会，白色短裙与鞋尖都在画面内。近正面的肩线与上胯相近，躯干与腿部衔接均衡。",
+        "formNote": "上衣平贴胸前，向肋侧收拢。裙腰的缀饰挡住腰侧，紫色舞台灯光也限制了对手臂和双腿的判断。",
+        "edit": "从活动全景裁出泰妍独唱时的全身，保留头部和双脚。",
         "vertical": 3,
-        "shoulderHip": null,
+        "shoulderHip": 3,
         "waistHip": null,
-        "formNote": "无袖连衣裙上身顺着胸廓收向腰部。双膝以下完整，后方小腿从肌腹向踝部逐渐变窄。",
         "bust": 3,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": null
       }
     ],
@@ -156,7 +157,8 @@
         "bust": null,
         "sCurve": 3,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "edit": "从活动原图裁出林允儿，缩小身旁展架所占画幅，保留手部和裙身。"
       }
     ],
     "measurements": [
@@ -201,21 +203,22 @@
     "photos": [
       {
         "src": "images/kim-hyoyeon/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Hyoyeon_and_Sunny_at_Music_Bank_on_August_21,_2015.jpg",
-        "title": "Hyoyeon and Sunny at Music Bank on August 21, 2015.jpg",
-        "author": "SparkleS805",
+        "source": "https://amymen.tistory.com/1020",
+        "title": "160326 더 모먼트 효연 퇴근길（图 2）",
+        "author": "Pabian",
         "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2015-08-21",
-        "caption": "音乐节目录制前的户外全身照。左侧戴浅蓝帽、穿白色无袖上衣和牛仔裤者为孝渊，头、躯干和腿脚均入镜。",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "date": "2016-03-26",
+        "caption": "活动结束后，黑色外套、牛仔裤的裆位、膝与鞋面可辨，躯干至腿部的长度交接均衡。围栏横过腿部，外套下摆遮住裤腰。",
+        "formNote": "连帽外套挡住胸线与手臂。抬臂使左右肩高度不同，两腿在脚踝处交叠。",
+        "edit": "裁去画面左侧的同行人员，保留挥手与站立全身。",
         "vertical": 3,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "同伴轻挽着她弯曲的前臂，肩下上臂自然下垂，向肘部轻微收窄，户外光下皮肤沿臂形贴合。上衣在胸前宽松。",
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/kim-hyoyeon/2.jpg",
@@ -341,19 +344,21 @@
         "skin": null
       },
       {
+        "source": "https://commons.wikimedia.org/wiki/File:Sunmi_STRANGER_Showcase_2023_standing.png",
+        "title": "Sunmi STRANGER Showcase 2023 standing.png",
+        "author": "티비텐 TV10",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "date": "2023-10-17",
         "src": "images/sunmi/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Sunmi_at_the_Korea_University_Seoktap_Daedongje_Festival_on_May_25,_2023_2.jpg",
-        "title": "Sunmi at the Korea University Seoktap Daedongje Festival on May 25, 2023 2.jpg",
-        "author": "덕후는 사진을 남긴다",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2023-05-25",
-        "caption": "同场近景中，罗纹短上衣贴合下胸廓，腹部只露出一小段，胯部未入镜。",
-        "vertical": null,
+        "caption": "《STRANGER》单曲展示会，宣美身穿浅色不对称裙装和短靴，单人全身留影。",
+        "formNote": "能定位躯干、腰部、膝盖和鞋底，腿相对上身略长。不对称裙片与长发遮住一侧上胯，贴身裙身可见腰廓和胸前衣料的过渡。",
+        "kind": "公开展示会录像中的实拍画面。",
+        "edit": "按共享资源的完整画幅等比保存为 JPEG。",
+        "vertical": 3,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "胸前的弧度平顺转向胸侧，再收向下胸廓。衣袖覆盖上臂，画面为斜正面，无法连接腰臀后三段。",
-        "bust": 4,
+        "bust": 3,
         "sCurve": null,
         "muscle": null,
         "skin": null
@@ -427,21 +432,23 @@
     "photos": [
       {
         "src": "images/bae-suzy/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Bae_Suzy_and_Lim_Ju-hwan_at_%22Uncontrollably_Fond%22_press_conference,_4_July_2016_01.jpg",
-        "title": "Bae Suzy and Lim Ju-hwan at \"Uncontrollably Fond\" press conference, 4 July 2016 01.jpg",
-        "author": "Yoon Min-hoo",
+        "source": "https://commons.wikimedia.org/wiki/File:Suzy_at_%22The_Sound_of_a_Flower%22_premiere,_24_November_2015_02.jpg",
+        "title": "Suzy at \"The Sound of a Flower\" premiere, 24 November 2015 02.jpg",
+        "author": "147company",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2016-07-04",
-        "caption": "合照左侧的裴秀智穿浅蓝色连衣裙，躯干与膝、踝的相对位置均有呈现，下身略长。裙摆向外展开，遮住胯线。",
+        "date": "2015-11-18",
+        "caption": "《桃李花歌》媒体试映会，浅紫色上衣与蕾丝裙显出腰部与上胯，两侧肩端与上胯跨度接近。画面包括头部、膝部和鞋。",
+        "formNote": "衣料贴合胸廓，胸侧至肋缘的过渡可辨。长袖遮住手臂，裙身挡住大部分腿部肌肉。",
+        "dateSource": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A201511180610",
+        "kind": "拍摄日期依据韩国经济电视台对浅紫色蕾丝裙试映会的当日报道核对。Commons 文件名所标的 11 月 24 日与当日报道不符。",
         "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "formNote": "蓝色无袖裙的上身随胸廓收窄。双手轻搭在身前，上臂的起伏较轻，外侧皮肤大致贴合。",
+        "shoulderHip": 3,
+        "waistHip": 3,
         "bust": 3,
         "sCurve": null,
-        "muscle": 2,
-        "skin": 3
+        "muscle": null,
+        "skin": null
       },
       {
         "src": "images/bae-suzy/2.jpg",
@@ -451,7 +458,7 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-05-03",
-        "caption": "白色礼服靠近侧面，画面左侧为裴秀智。腰后线与裙身贴合的上臀可辨，腿脚在取景外。",
+        "caption": "百想艺术大赏主持现场，白色礼服接近侧面，腰后线与裙身贴合的上臀可辨，腿脚在取景外。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
@@ -459,7 +466,8 @@
         "bust": 3,
         "sCurve": 3,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "edit": "从双人主持照片中裁出裴秀智，保留礼服的胸、腰及上臀侧影。"
       },
       {
         "src": "images/bae-suzy/3.jpg",
@@ -522,20 +530,20 @@
     "photos": [
       {
         "src": "images/iu/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_President_Park_Arirang_Concert_28_(10552606515).jpg",
-        "title": "KOCIS Korea President Park Arirang Concert 28 (10552606515).jpg",
-        "author": "Jeon Han / Korea.net, Korean Culture and Information Service",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2013-10-27",
-        "caption": "黑色短裙与连裤袜让躯干、膝部和双脚的位置容易辨认，下身略长；侧前方能看见腰部到髋侧的缓弧。",
+        "source": "https://commons.wikimedia.org/wiki/File:IU_at_her_concert_%27Just_One_Step..._So_Much_More%27,_31_May_2014_01.jpg",
+        "title": "IU at her concert 'Just One Step... So Much More', 31 May 2014 01.jpg",
+        "author": "MoonSoshi9",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2014-05-31",
+        "caption": "《Just One Step… So Much More》演唱会，牛仔短裤的裤腰和裆位、并拢的膝、脚踝与鞋尖都入镜。",
+        "formNote": "小腿中段向脚踝逐渐收窄，外侧线条连续。花衬衣下摆盖住腰线，双手置于脸旁，舞台暖光限制皮肤观察。",
         "vertical": 3,
         "shoulderHip": null,
-        "waistHip": 3,
-        "formNote": "黑色针织裙在腋下至腰部有一段平缓过渡。长袖和深色连裤袜覆盖四肢，近侧手臂遮住侧胸。",
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": null,
+        "muscle": 3,
         "skin": null
       },
       {
@@ -554,7 +562,8 @@
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "edit": "裁去颁奖人所在的画面右侧，保留李知恩及其奖座。"
       },
       {
         "src": "images/iu/3.jpg",
@@ -564,7 +573,7 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2013-10-27",
-        "caption": "画面前方穿黑色针织裙者接近侧身站立。胸腰、腰后与臀后线可沿贴身面料辨认。",
+        "caption": "黑色针织裙的胸前缘、腰后与上臀外线可辨。画面下沿在大腿中段。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
@@ -572,7 +581,8 @@
         "bust": 3,
         "sCurve": 3,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "edit": "从公演横幅照片裁出李知恩的侧面。伴舞的手仍在画面右缘。"
       }
     ],
     "measurements": [
@@ -629,18 +639,18 @@
     "photos": [
       {
         "src": "images/hwasa/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:HWASA_in_Seattle_-_54383781455.jpg",
-        "title": "HWASA in Seattle - 54383781455.jpg",
-        "author": "David Lee",
+        "source": "https://www.flickr.com/photos/46192164@N06/54382519457",
+        "title": "HWASA in Seattle",
+        "author": "David Lee (davidjlee)",
         "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "date": "2025-03-11",
-        "caption": "画面中央的华莎穿短款上衣和短裤，腰侧内收后向髋侧展开，肩部与胯部的跨度相近。屈膝幅度较大。",
+        "caption": "西雅图个人演唱会，白衬衣贴着腰侧，腰至条纹短裤上胯的轮廓明显展开，两侧肩端与胯部宽度接近。",
+        "formNote": "黑色内搭和白衬衣敞口显出胸廓的两侧过渡。双肘弯曲，一手叉腰，画面止于大腿。",
         "vertical": null,
         "shoulderHip": 3,
         "waistHip": 4,
-        "formNote": "整组舞者正在变换步姿，人物所占画幅较小。黑白影像能辨腰线，难以读出放松肌肉或皮肤细节。",
-        "bust": null,
+        "bust": 3,
         "sCurve": null,
         "muscle": null,
         "skin": null
@@ -679,7 +689,8 @@
         "bust": 4,
         "sCurve": 4,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "edit": "收窄演出照片左右两侧，保留前景黑衣华莎的完整侧影和双脚。"
       }
     ],
     "measurements": [
@@ -766,15 +777,16 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-01-14",
-        "caption": "合照中姜涩琪在右侧。牛仔短裤勾出髋部，两侧跨度与肩端大致相近；敞开的外套和双手遮住了腰线。",
+        "caption": "首尔歌谣大赏现场，牛仔短裤勾出髋部，两侧跨度与肩端接近。敞开的外套和双手遮住腰线。",
         "vertical": null,
         "shoulderHip": 3,
         "waistHip": null,
-        "formNote": "右侧穿浅色短裤者双手交叠，外套遮住胸和腰。活动灯光照亮双腿，局部阴影及表面细节较少。",
+        "formNote": "双手交叠在身前，外套遮住胸和腰。活动灯光照亮双腿，局部阴影和皮肤细节有限。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "edit": "从原双人照片裁出右侧的姜涩琪，保留肩、牛仔短裤及双腿。"
       }
     ],
     "measurements": [
@@ -871,7 +883,7 @@
         "author": "Spes Sublimitas",
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2024-05-05",
+        "date": "2024-03-10",
         "caption": "黑色礼服上身贴合，腰部略收后向画面右边的上胯展开，取景止于大腿上方。",
         "vertical": null,
         "shoulderHip": null,
@@ -880,7 +892,8 @@
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "dateSource": "https://www.afa-academy.com/awards/17th/"
       }
     ],
     "measurements": [
@@ -1033,17 +1046,18 @@
     "photos": [
       {
         "src": "images/jisoo/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Jisoo_at_YG_x_UNICEF_Walking_Festival_on_May_14th,_2017_12.jpg",
-        "title": "Jisoo at YG x UNICEF Walking Festival on May 14th, 2017 12.jpg",
-        "author": "ᴅᴇʟɪᴄᴀᴛᴏ",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-05-14",
-        "caption": "完整的正面照中可对照躯干、双膝和双脚的位置，下身相对略长。手臂在身前交叠，上衣覆盖腰线。",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Ji-soo_at_Incheon_Airport,_heading_to_Amsterdam_on_May_16th,_2019_18.png",
+        "title": "Kim Ji-soo at Incheon Airport, heading to Amsterdam on May 16th, 2019 18.png",
+        "author": "Off The Page",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2019-05-16",
+        "caption": "仁川机场出发，白色上衣、黑色长裤与平底鞋完整入镜。可沿裤腰、裆位和鞋面辨认躯干与腿部的长度关系。",
+        "formNote": "披发与上衣遮住肩和胸，红色手袋挡住一侧腰胯。宽裤和长袖也遮住了可用来观察肌肉及皮肤的部位。",
+        "edit": "从机场公共区域的原图裁出金智秀与双脚，去除左侧路人。",
         "vertical": 3,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "宽松花衬衫的下摆塞入短裤，胸前布料仍向外鼓起，绿、紫两色灯光落在腿部。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
@@ -1166,20 +1180,20 @@
       },
       {
         "src": "images/kim-tae-ri/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_at_the_Buil_Film_Awards_2_(2016-10-07).jpg",
-        "title": "Kim Tae-ri at the Buil Film Awards 2 (2016-10-07).jpg",
-        "author": "My Sweet Pear Tree",
+        "source": "https://commons.wikimedia.org/wiki/File:161125_%EC%A0%9C37%ED%9A%8C_%EC%B2%AD%EB%A3%A1%EC%98%81%ED%99%94%EC%83%81_%EC%8B%A0%EC%9D%B8%EC%97%AC%EC%9A%B0%EC%83%81_%EC%88%98%EC%83%81_%EA%B9%80%ED%83%9C%EB%A6%AC_%EC%A7%81%EC%B0%8D_(3).jpg",
+        "title": "161125 제37회 청룡영화상 신인여우상 수상 김태리 직찍 (3).jpg",
+        "author": "MY SWEET PEAR TREE",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2016-10-07",
-        "caption": "颁奖现场的半身照里，黑色无袖礼服露出肩臂，花束挡住胸腰交界。",
+        "date": "2016-11-25",
+        "caption": "青龙电影奖领奖现场，象牙色长袖礼服的上身贴合至腰，两手所持奖座挡住腰部中段，长裙遮住髋腿。",
+        "formNote": "胸侧在贴身蕾丝下向肋缘平缓收窄。双臂屈肘领奖，衣袖及舞台光线遮去裸露部位的细节。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "上臂放在身侧，肩下有适度起伏并收向肘部。花束遮住胸前，紫色反光落在手臂内侧，皮肤外观留空。",
-        "bust": null,
+        "bust": 3,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": null
       }
     ],
@@ -1330,7 +1344,7 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "date": "2022-12-01",
-        "caption": "伦敦现场合影中，最左侧粉色上衣、黑色短裤者为 Lisa。双腿及鞋上缘入镜，肩、腰、胯可辨。",
+        "caption": "伦敦演出现场，粉色短上衣与黑色短裤之间的腰线、肩端和上胯可见。双腿到靴口入镜，鞋底在取景外。",
         "vertical": null,
         "shoulderHip": 3,
         "waistHip": 3,
@@ -1338,7 +1352,8 @@
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": null
+        "skin": null,
+        "edit": "从 BLACKPINK 伦敦演出合照裁出最左方的 Lisa，保留头部至靴口。"
       },
       {
         "src": "images/lisa/2.jpg",
@@ -1560,7 +1575,8 @@
         "bust": null,
         "sCurve": null,
         "muscle": 2,
-        "skin": 3
+        "skin": 3,
+        "edit": "收窄活动照片左右两侧，减少背景海报所占面积。"
       },
       {
         "src": "images/boa/3.jpg",

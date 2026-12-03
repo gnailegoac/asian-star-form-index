@@ -7,8 +7,8 @@
   <meta name="description" content="50 位亚洲女演员和歌手的七项身材综合排名。查看 150 张实拍、公开尺寸和报道，逐项了解分数及其依据。">
   <title>明星身材排行榜 · 姿态志</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script type="module" src="app.js?v=6"></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script type="module" src="app.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#ranking">跳至榜单</a>
@@ -60,6 +60,10 @@
   <dialog id="profile" aria-labelledby="profile-name">
     <div class="dialog-bar"><span>姿态志 <i>/</i> 人物档案</span><button id="close" type="button" aria-label="关闭人物档案">关闭 <span aria-hidden="true">×</span></button></div>
     <div id="profile-content"></div>
+  </dialog>
+  <dialog id="photo-viewer" aria-label="放大照片">
+    <button type="button" class="photo-viewer-close" autofocus aria-label="关闭大图">关闭大图 <span aria-hidden="true">×</span></button>
+    <img id="full-photo" alt="">
   </dialog>
 </body>
 </html>

@@ -1,7 +1,9 @@
-import { ageOn, selectionDate, batches, dimensions, measurementText, photoTitle, rankPeople } from "./scoring.mjs?v=6";
+import { ageOn, selectionDate, batches, dimensions, measurementText, photoTitle, rankPeople } from "./scoring.mjs?v=7";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
+const photoViewer = $("photo-viewer");
+const fullPhoto = $("full-photo");
 const search = $("search");
 const market = $("market");
 const field = $("field");
@@ -12,6 +14,8 @@ let layout = "list";
 let shown = pageSize;
 let previousLocation = null;
 let profileTrigger = null;
+let photoTrigger = null;
+let profileScrollTop = 0;
 
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
@@ -20,7 +24,7 @@ const h = escapeHtml;
 const rankText = person => String(person.rank).padStart(2, "0");
 const scoreText = person => person.score.toFixed(1);
 const rankLabel = person => "No. " + rankText(person);
-const photoUrl = photo => h(photo.src) + "?v=6";
+const photoUrl = photo => h(photo.src) + "?v=7";
 const imageFit = photo => /\bND\b/.test(photo.license) ? ' data-full-frame' : '';
 const coverage = photo => dimensions.filter(d => Number.isInteger(photo[d.key])).length;
 const previewPhoto = photos => photos.reduce((best, photo) => coverage(photo) > coverage(best) ? photo : best);
@@ -115,7 +119,7 @@ function photoEvidence(photo, index, person) {
   const license = external(photo.licenseUrl, photo.license);
   const author = photo.authorUrl ? external(photo.authorUrl, photo.author) : h(photo.author);
   return `<figure>
-    <a class="detail-img" href="${photoUrl(photo)}" target="_blank" rel="noopener" aria-label="查看${h(person.name)}照片 ${index + 1} 的完整图像"><img${imageFit(photo)} src="${photoUrl(photo)}" alt="${h(photo.caption)}"></a>
+    <button type="button" class="detail-img" aria-haspopup="dialog" aria-controls="photo-viewer" aria-label="放大${h(person.name)}的照片 ${index + 1}"><img${imageFit(photo)} src="${photoUrl(photo)}" alt="${h(photo.caption)}"></button>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
       <p class="observation">${h(photo.caption)}</p>
       <details class="photo-detail"><summary>逐图评分</summary><p class="observation">${h(photo.formNote)}</p>
@@ -176,6 +180,7 @@ function openProfile(person) {
 }
 
 function syncHash() {
+  closePhoto(false);
   const person = people.find(p => starHref(p) === location.hash);
   if (person) { openProfile(person); return; }
   if (profile.open) profile.close();
@@ -184,6 +189,27 @@ function syncHash() {
     history.replaceState(null, "", "#ranking");
     $("ranking").scrollIntoView();
   }
+}
+
+function openPhoto(button) {
+  const image = button.querySelector("img");
+  photoTrigger = button;
+  profileScrollTop = profile.scrollTop;
+  fullPhoto.alt = image.alt;
+  fullPhoto.src = image.currentSrc || image.src;
+  photoViewer.showModal();
+}
+
+function closePhoto(restoreFocus = true) {
+  if (!photoViewer.open) return;
+  photoViewer.close();
+  if (restoreFocus && profile.open && photoTrigger?.isConnected) {
+    photoTrigger.focus({ preventScroll: true });
+    profile.scrollTop = profileScrollTop;
+  }
+  photoTrigger = null;
+  fullPhoto.removeAttribute("src");
+  fullPhoto.alt = "";
 }
 
 function closeProfile() {
@@ -198,7 +224,7 @@ function closeProfile() {
 
 async function start() {
   const sets = await Promise.all(batches.map(async name => {
-    const response = await fetch(`data/${name}.json?v=6`);
+    const response = await fetch(`data/${name}.json?v=7`);
     if (!response.ok) throw new Error("无法载入榜单数据");
     return response.json();
   }));
@@ -223,13 +249,21 @@ async function start() {
     if (link) { previousLocation = location.href; profileTrigger = link; }
   });
   $("close").onclick = closeProfile;
+  photoViewer.addEventListener("click", () => closePhoto());
+  photoViewer.addEventListener("cancel", event => {
+    event.preventDefault();
+    closePhoto();
+  });
   profile.addEventListener("cancel", event => { event.preventDefault(); closeProfile(); });
   profile.addEventListener("click", event => {
+    const photo = event.target.closest(".detail-img");
+    if (photo) { openPhoto(photo); return; }
     if (event.target !== profile) return;
     const r = profile.getBoundingClientRect();
     if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) closeProfile();
   });
-  profile.addEventListener("close", () => { previousLocation = null; profileTrigger?.focus({ preventScroll: true }); });
+  profile.addEventListener("close", () => { closePhoto(false); previousLocation = null; profileTrigger?.focus({ preventScroll: true }); });
+  window.addEventListener("pagehide", () => closePhoto(false));
   window.addEventListener("hashchange", syncHash);
   syncHash();
 }
