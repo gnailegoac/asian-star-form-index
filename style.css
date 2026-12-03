@@ -78,6 +78,7 @@ h2 { font-size: clamp(1.9rem,3.2vw,3rem); line-height: 1.2; font-weight: 750; le
 .card-title { display: flex; align-items: baseline; gap: 9px; justify-content: space-between; margin-top: 9px }
 .star-name { font-size: clamp(1.08rem,1.6vw,1.5rem); font-weight: 750; overflow-wrap: anywhere; line-height: 1.35 }
 .score { font: 500 1.38rem/1 Georgia,serif; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap }
+.score:after { content: " 分"; font: .76rem/1.2 "Microsoft YaHei",sans-serif }
 .card-meta,.row-meta { color: var(--muted); font-size: .85rem; margin-top: 3px }
 .rank-list { display: grid; border-top: 1px solid var(--ink) }
 .star-row { display: grid; grid-template-columns: 48px 55px minmax(110px,1fr) minmax(100px,.48fr) 65px; gap: 15px; align-items: center; padding: 10px 7px; border-bottom: 1px solid var(--line) }

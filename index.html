@@ -35,11 +35,11 @@
       </div>
       <div class="toolbar">
         <label class="search-box"><span class="search-icon" aria-hidden="true"></span><input type="search" id="search" aria-label="搜索中文名或外文名" placeholder="搜索中文名或外文名"></label>
-        <label class="select-wrap"><select id="market" aria-label="筛选主要演艺市场"><option value="">全部市场</option></select></label>
+        <label class="select-wrap"><select id="market" aria-label="筛选关联地区"><option value="">全部地区</option></select></label>
         <label class="select-wrap"><select id="field" aria-label="筛选领域"><option value="">全部领域</option></select></label>
         <span id="count" role="status" aria-live="polite">正在载入榜单…</span>
       </div>
-      <noscript><p>启用 JavaScript 即可浏览照片与筛选榜单。也可以直接查看<a href="RANKING.md">完整文字榜单</a>。</p></noscript>
+      <noscript><p>启用 JavaScript 即可浏览照片与筛选榜单。也可以直接查看<a href="https://github.com/gnailegoac/asian-star-form-index/blob/main/RANKING.md">完整文字榜单</a>。</p></noscript>
       <div id="results"></div>
       <div class="pager" id="pager"></div>
     </section>
@@ -58,14 +58,15 @@
             <p>世界体育舞蹈联合会在表演评审中讨论姿态、身体线条与动作。本刊借用这些可观察的概念，自行制定权重与分档。对“健康审美”的处理是尊重多种体型，围绕舒展、平衡和协调评分。世界卫生组织讨论身体健康时关注实际身体活动；照片只能支持对这一瞬间的视觉判断。<a href="https://www.worlddancesport.org/About/Competition/Evaluating-The-Performance">WDSF 评审说明</a> · <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity">WHO 身体活动资料</a></p>
           </details>
           <details><summary>样本与照片如何选择？</summary>
-            <p>首期从亚洲演艺市场选取 50 位女明星，入选依据包括人物可辨认、拍摄时已成年、至少三张能公开展示姿态且具有再利用许可的活动照片。市场按主要活动地标注。选照优先考虑能看到躯干与肢体、能互相补充的镜头。照片覆盖不同年份，活动类型、衣着、构图和摄影资源都会影响得分，尤其是舞台动作与红毯静态造型之间的比较。</p>
-            <p>本榜为这组照片的编辑审美评分。体重、三围、肤色和个人健康情况均不计分；照片可追溯到公开来源，无法独立鉴定摄影者发布前的全部处理。每张附出处、作者及许可，点击图片可看完整画幅。</p>
+            <p>首期从亚洲演艺市场选取 50 位女明星，每人三张身份可辨认、拍摄时已成年且具有再利用许可的活动照片。每人设一个关联地区，参考其成长背景或演艺经历，例如马来西亚出生的杨紫琼归入马来西亚，泰国出生、在韩国组合出道的 Lisa 归入韩国。选照优先考虑能看到躯干与肢体、能互相补充的镜头。活动类型、衣着、构图和摄影资源都会影响得分，尤其是舞台动作与红毯静态造型之间的比较。</p>
+            <p id="sample-scope"></p>
+            <p>本期由 AI 对入选照片逐张撰写观察并打分。体重、三围、肤色和个人健康情况均不计分。照片可追溯到公开来源，无法独立鉴定摄影者发布前的全部处理。每张附出处、作者及许可，点击图片可放大，点击原始来源可查看源文件。</p>
           </details>
         </div>
       </div>
     </section>
   </main>
-  <footer class="footer shell"><div class="brand"><img src="favicon.svg" width="25" height="25" alt=""><b>姿态志</b></div><p>亚洲特辑 · 第一期</p><a href="RANKING.md">文字榜单</a><a href="https://github.com/gnailegoac/asian-star-form-index">项目与数据</a></footer>
+  <footer class="footer shell"><div class="brand"><img src="favicon.svg" width="25" height="25" alt=""><b>姿态志</b></div><p>亚洲特辑 · <time datetime="2026-12-03">2026.12.03</time></p><a href="https://github.com/gnailegoac/asian-star-form-index/blob/main/RANKING.md">文字榜单</a><a href="https://github.com/gnailegoac/asian-star-form-index">项目与数据</a></footer>
   <dialog id="profile" aria-labelledby="profile-name">
     <div class="dialog-bar"><span>姿态志 <i>/</i> 人物档案</span><button id="close" type="button" aria-label="关闭人物档案">关闭 <span aria-hidden="true">×</span></button></div>
     <div id="profile-content"></div>

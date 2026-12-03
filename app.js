@@ -1,4 +1,4 @@
-import { batches, dimensions, photoTitle, rankPeople } from "./scoring.mjs";
+import { batches, dimensions, photoTitle, rankPeople, sampleScope } from "./scoring.mjs";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
@@ -35,11 +35,14 @@ function chooseCovers() {
       if (chosen.length === 3) break;
     }
   }
-  $("covers").innerHTML = chosen.map(person => `
+  $("covers").innerHTML = chosen.map(person => {
+    const photo = person.photos[1];
+    return `
     <a class="cover-tile" href="${starHref(person)}" aria-label="查看${h(person.name)}的三张选照">
-      <div class="cover-photo"><img fetchpriority="high" src="${h(person.photos[0].src)}" alt="${h(person.photos[0].caption)}"></div>
+      <div class="cover-photo"><img fetchpriority="high" src="${h(photo.src)}" alt="${h(photo.caption)}"></div>
       <div class="cover-caption"><small>No. ${rankText(person)}</small><b>${h(person.name)}</b></div>
-    </a>`).join("");
+    </a>`;
+  }).join("");
 }
 
 function card(person) {
@@ -94,18 +97,19 @@ function setView(next) {
 function photoEvidence(photo, index, person) {
   const credit = external(photo.source, "原始来源", photoTitle(photo));
   const license = external(photo.licenseUrl, photo.license);
+  const author = photo.authorUrl ? external(photo.authorUrl, photo.author) : h(photo.author);
   return `<figure>
     <a class="detail-img" href="${h(photo.src)}" target="_blank" rel="noopener" aria-label="查看${h(person.name)}照片 ${index + 1} 的完整图像"><img src="${h(photo.src)}" alt="${h(photo.caption)}"></a>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
       <p class="observation">${h(photo.caption)}</p>
       <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key]}/4`).join(" · ")}</p>
-      <div class="credits">摄影 / ${h(photo.author)}<br>${credit} · ${license}</div>
+      <div class="credits">摄影 / ${author}<br>${credit} · ${license}${photo.kind ? "<br>" + h(photo.kind) : ""}${photo.edit ? "<br>" + h(photo.edit) : ""}</div>
     </figcaption></figure>`;
 }
 
 function openProfile(person) {
-  $("profile-content").innerHTML = `<div class="profile-head"><div class="profile-info"><p class="eyebrow">RANK ${rankText(person)}</p>
-    <h2 id="profile-name">${h(person.name)}</h2><p class="latin">${h(person.latin)} · ${h(person.market)} · ${h(person.field)} · ${external(person.bioSource, "人物资料")}</p>
+  $("profile-content").innerHTML = `<div class="profile-head"><div class="profile-info"><p class="eyebrow">RANK ${rankText(person)}${person.tied ? " · 并列" : ""}</p>
+    <h2 id="profile-name">${h(person.name)}</h2><p class="latin">${h(person.latin)} · ${h(person.market)} · ${h(person.field)}${person.birthDate ? " · " + h(person.birthDate.slice(0,4)) + " 年生" : ""} · ${external(person.bioSource, "人物资料")}</p>
     </div><div class="profile-total"><b>${scoreText(person)}</b><span>综合分 / 100</span></div></div>
     <div class="breakdown">${dimensions.map(d => `<div><span>${d.label}</span><b>${(person.totals[d.key] * d.weight / 12).toFixed(1)} / ${d.weight}</b></div>`).join("")}</div>
     <div class="photo-grid">${person.photos.map((p,i) => photoEvidence(p,i,person)).join("")}</div>
@@ -144,6 +148,7 @@ async function start() {
     return response.json();
   }));
   people = rankPeople(sets.flat());
+  $("sample-scope").textContent = sampleScope(people);
   for (const [select, key] of [[market,"market"], [field,"field"]]) {
     const values = [...new Set(people.map(p => p[key]))].sort((a,b) => a.localeCompare(b,"zh-CN"));
     for (const value of values) select.add(new Option(value, value));
@@ -173,5 +178,5 @@ async function start() {
 
 start().catch(() => {
   $("count").textContent = "载入失败";
-  $("results").innerHTML = '<p class="empty">暂时无法载入。请刷新页面，或查看<a href="RANKING.md">完整文字榜单</a>。</p>';
+  $("results").innerHTML = '<p class="empty">暂时无法载入。请刷新页面，或查看<a href="https://github.com/gnailegoac/asian-star-form-index/blob/main/RANKING.md">完整文字榜单</a>。</p>';
 });

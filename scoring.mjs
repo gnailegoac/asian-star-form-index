@@ -6,6 +6,18 @@ export const dimensions = [
 
 export const batches = ["east", "korea", "south"];
 
+export function sampleScope(people) {
+  const counts = new Map();
+  const years = [];
+  for (const person of people) {
+    counts.set(person.market, (counts.get(person.market) || 0) + 1);
+    for (const photo of person.photos) if (photo.date) years.push(Number(photo.date.slice(0,4)));
+  }
+  const markets = [...counts].sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"));
+  const dates = years.length ? `有日期记录的照片摄于 ${Math.min(...years)} 至 ${Math.max(...years)} 年。` : "";
+  return `按关联地区统计，${markets.map(([name,count]) => name + " " + count + " 位").join("、")}。${dates}`;
+}
+
 export function rankPeople(people) {
   const records = people.map(person => {
     const totals = {};
@@ -20,7 +32,8 @@ export function rankPeople(people) {
   let rank = 0;
   return records.map((record, index) => {
     if (index === 0 || record.numerator !== records[index - 1].numerator) rank = index + 1;
-    return { ...record, rank };
+    const tied = records[index - 1]?.numerator === record.numerator || records[index + 1]?.numerator === record.numerator;
+    return { ...record, rank, tied };
   });
 }
 

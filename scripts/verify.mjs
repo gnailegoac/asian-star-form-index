@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { batches, dimensions, photoTitle, rankPeople } from "../scoring.mjs";
+import { batches, dimensions, photoTitle, rankPeople, sampleScope } from "../scoring.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const site = "https://gnailegoac.github.io/asian-star-form-index/";
@@ -36,6 +36,7 @@ for (const p of people) {
     for (const key of ["caption", "author", "license"]) assert.ok(typeof photo[key] === "string" && photo[key].trim(), label + " " + key);
     checkLink(photo.source, label);
     checkLink(photo.licenseUrl, label);
+    if (photo.authorUrl) checkLink(photo.authorUrl, label);
     if (photo.date) {
       assert.match(photo.date, /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/, label + " 拍摄日期");
       if (p.birthDate) {
@@ -68,8 +69,9 @@ const href = url => "<" + url.replace(/[<>\s]/g, c => encodeURIComponent(c)) + "
 const output = [
   "# 明星身材排行榜 · 亚洲特辑第一期", "",
   "50 位人物，150 张公开活动实拍。点击人物页可以并排查看三张照片。分数评价入选照片中可见的姿态、线条和动作。", "",
+  sampleScope(people), "",
   `[图文榜单](${site}) · [完整规则](${site}#method)`, "",
-  "| 名次 | 人物 | 市场 | 领域 | 综合分 / 100 |",
+  "| 名次 | 人物 | 关联地区 | 领域 | 综合分 / 100 |",
   "| ---: | --- | --- | --- | ---: |",
   ...ranking.map(p => `| ${p.rank} | [${md(p.name)}](${site}#star/${p.id}) | ${md(p.market)} | ${md(p.field)} | ${p.score.toFixed(1)} |`), "",
   "## 照片与原始记录", "",
@@ -78,7 +80,8 @@ const output = [
 for (const p of ranking) {
   output.push(`### 第 ${p.rank} 名 · ${md(p.name)}（${md(p.latin)}）`, "", `[人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
   for (const [i,photo] of p.photos.entries()) {
-    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} 原始分 ${dimensions.map(d => photo[d.key]).join("/")}。摄影：${md(photo.author)}。[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
+    const author = photo.authorUrl ? `[${md(photo.author)}](${href(photo.authorUrl)})` : md(photo.author);
+    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} 原始分 ${dimensions.map(d => photo[d.key]).join("/")}。摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
   }
   output.push("");
 }
