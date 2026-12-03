@@ -1,3 +1,10 @@
+export const selectionDate = "2026-12-03";
+
+export function ageOn(birthDate, date = selectionDate) {
+  return Number(date.slice(0, 4)) - Number(birthDate.slice(0, 4))
+    - Number(date.slice(5) < birthDate.slice(5));
+}
+
 export const dimensions = [
   { key: "vertical", label: "上下身比例", short: "上下身", weight: 20, description: "以躯干与腿部均衡、下身略显修长为参照。优先检查身高与坐高或胯下内长，照片须能辨认腿部与躯干的分界。" },
   { key: "shoulderHip", label: "肩胯比例", short: "肩胯", weight: 15, description: "以肩宽与胯宽接近为参照。采用同口径的横向宽度，或在接近正面的实拍中观察。" },

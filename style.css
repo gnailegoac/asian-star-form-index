@@ -47,7 +47,7 @@ h1 { font-size: clamp(3.5rem,5.8vw,6.1rem); letter-spacing: -.065em; line-height
 .cover-tile:nth-child(3) .cover-photo { height: clamp(222px,24vw,360px) }
 .cover-photo img, .card-photo img, .row-thumb { width: 100%; height: 100%; object-fit: cover; object-position: center 30% }
 .cover-photo img, .card-photo img { display: block; transition: transform .25s }
-.cover-tile:hover img, .star-card:hover img { transform: scale(1.025) }
+.cover-tile:hover img:not([data-full-frame]), .star-card:hover img:not([data-full-frame]) { transform: scale(1.025) }
 .cover-tile:hover b, .star-card:hover .star-name, .star-row:hover .star-name { color: var(--accent) }
 .cover-caption { display: flex; align-items: baseline; gap: 8px; border-top: 1px solid var(--ink); padding-top: 6px; font-size: .9rem; overflow-wrap: anywhere }
 .cover-caption small { flex: none; font: italic .85rem Georgia,serif; color: var(--accent) }
@@ -83,6 +83,7 @@ h2 { font-size: clamp(1.9rem,3.2vw,3rem); line-height: 1.2; font-weight: 750; le
 .rank-list { display: grid; border-top: 1px solid var(--ink) }
 .star-row { display: grid; grid-template-columns: 48px 55px minmax(110px,1fr) minmax(100px,.48fr) 65px; gap: 15px; align-items: center; padding: 10px 7px; border-bottom: 1px solid var(--line) }
 .row-rank { font: italic 1.2rem Georgia,serif; text-align: center }
+img[data-full-frame] { object-fit: contain; object-position: center }
 .row-thumb { height: 60px; background: #dedbd4 }
 .row-name { display: grid; gap: 2px }
 .latin { font-size: .85rem; color: var(--muted); overflow-wrap: anywhere }
@@ -154,8 +155,11 @@ body:has(dialog[open]) { overflow: hidden }
 @media(max-width: 380px) { .shell { width: 94% } .view-switch button { padding-inline: 8px } .select-wrap select { padding-left: 8px } #count { font-size: .8rem } }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } *,*::before,*::after { transition: none !important } }
 .issue-summary { color:var(--muted); font-size:.92rem; line-height:1.65; margin:0 0 1.1rem }
-.public-data { border-top:1px solid var(--line); margin-block:1.4rem; padding-top:1rem }
-.public-data h3,.photo-heading { font-size:1.05rem; margin-bottom:.6rem }
+.praise-evidence ul { padding-left:1.35rem }
+.praise-evidence li { margin:.65rem 0; font-size:.88rem; color:var(--muted) }
+.praise-evidence li p { margin-top:.15rem; color:var(--ink); font-size:.94rem; line-height:1.65 }
+.praise-evidence,.public-data { border-top:1px solid var(--line); margin-block:1.4rem; padding-top:1rem }
+.praise-evidence h3,.public-data h3,.photo-heading { font-size:1.05rem; margin-bottom:.6rem }
 .public-data ul { padding-left:1.35rem }
 .public-data li { margin-block:.75rem; overflow-wrap:anywhere }
 .public-data p,.public-data details { font-size:.92rem; line-height:1.65 }

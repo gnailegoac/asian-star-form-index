@@ -78,6 +78,20 @@
     ],
     "researchSources": [
       "https://v.daum.net/v/20100609094526097?s=print_news"
+    ],
+    "praise": [
+      {
+        "date": "2025-08-14",
+        "source": "https://m.fashionn.com/board/read.php?number=57412&table=style",
+        "publisher": "FashionN",
+        "summary": "FashionN 在泰妍的针织短上衣造型报道中，称赞她收窄的腰线以及清晰紧实的腹肌。"
+      },
+      {
+        "date": "2026-05-22",
+        "source": "https://www.tenasia.co.kr/article/2026052245404",
+        "publisher": "TenAsia",
+        "summary": "TenAsia 点评泰妍新发的一组生活照，特别指出运动装自拍中躯干呈现的饱满曲线。"
+      }
     ]
   },
   {
@@ -159,6 +173,20 @@
     ],
     "researchSources": [
       "https://mobile.newsis.com/view/NISX20240702_0002795003"
+    ],
+    "praise": [
+      {
+        "date": "2025-01-30",
+        "source": "https://www.mk.co.kr/news/entertain/11228664",
+        "publisher": "每日经济",
+        "summary": "《每日经济》点评允儿发布的黑色礼服照片，称赞纤长的四肢与清楚的腰线形成协调的全身比例。"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "https://www.newsis.com/view/NISX20261113_0003866705",
+        "publisher": "NEWSIS",
+        "summary": "NEWSIS 点评允儿在城市露台拍摄的一组近照，称她的腰线和手臂线条格外引人注目。"
+      }
     ]
   },
   {
@@ -166,7 +194,7 @@
     "name": "金孝渊",
     "latin": "Kim Hyo-yeon",
     "market": "韩国",
-    "field": "舞者",
+    "field": "歌手",
     "bioSource": "https://en.wikipedia.org/wiki/Kim_Hyo-yeon",
     "birthDate": "1989-09-22",
     "careerSource": "https://www.koreajoongangdaily.com/entertainment/who-is-hyoyeon/12762075",
@@ -240,6 +268,20 @@
     ],
     "researchSources": [
       "https://v.daum.net/v/20100609094526097?s=print_news"
+    ],
+    "praise": [
+      {
+        "date": "2024-09-23",
+        "source": "https://www.tenasia.co.kr/article/2024092324824",
+        "publisher": "TenAsia",
+        "summary": "TenAsia 报道孝渊的巴厘岛度假照，称她平坦腹部上清晰可见的肌肉线条尤其醒目。"
+      },
+      {
+        "date": "2025-02-21",
+        "source": "https://www.newsis.com/view/NISX20250221_0003073720",
+        "publisher": "NEWSIS",
+        "summary": "NEWSIS 点评孝渊穿黑色短上衣的新照，称她紧实的腹肌与利落的腰线令人赞叹。"
+      }
     ]
   },
   {
@@ -347,6 +389,20 @@
       "https://enews.imbc.com/News/RetrieveNewsInfo/233130",
       "https://enews.imbc.com/News/RetrieveNewsInfo/213604",
       "https://www.mk.co.kr/news/entertain/8078875"
+    ],
+    "praise": [
+      {
+        "date": "2025-11-10",
+        "source": "https://www3.osen.co.kr/article/G1112694080",
+        "publisher": "OSEN",
+        "summary": "OSEN 点评宣美发布的连身紧身衣照片，赞其修长、笔直的腿部线条。"
+      },
+      {
+        "date": "2025-12-24",
+        "source": "https://www.joynews24.com/view/1921292",
+        "publisher": "JoyNews24",
+        "summary": "JoyNews24 记者点评宣美在海边发布的一组度假照，特别指出她修长的身形与饱满曲线。"
+      }
     ]
   },
   {
@@ -357,7 +413,7 @@
     "field": "演员",
     "bioSource": "https://en.wikipedia.org/wiki/Bae_Suzy",
     "birthDate": "1994-10-10",
-    "careerSource": "https://m.koreanfilm.or.kr/mobile4/jsp/People/PeopleView.jsp?peopleCd=20125828",
+    "careerSource": "https://www.koreanfilm.or.kr/eng/films/index/peopleView.jsp?peopleCd=20125828",
     "photos": [
       {
         "src": "images/bae-suzy/1.jpg",
@@ -428,6 +484,20 @@
     ],
     "researchSources": [
       "https://sp.kdaisuki.jp/star/profile/?id=1124"
+    ],
+    "praise": [
+      {
+        "date": "2026-04-28",
+        "source": "https://health.chosun.com/site/data/html_dir/2026/04/27/2026042702636.html",
+        "publisher": "健康朝鲜",
+        "summary": "《健康朝鲜》在秀智发布的芭蕾练习室照片中，点出她利落的身体轮廓和鲜明的肩部线条。"
+      },
+      {
+        "date": "2026-09-18",
+        "source": "https://www.fnnews.com/news/202609181314320328",
+        "publisher": "News1（《Financial News》刊载）",
+        "summary": "News1 摄影记者在首尔圣水洞的品牌活动报道里称赞秀智的全身比例，称其轮廓与秋日光线相衬。"
+      }
     ]
   },
   {
@@ -436,7 +506,7 @@
     "latin": "IU",
     "market": "韩国",
     "field": "歌手",
-    "bioSource": "https://edam-ent.com/eng/sub03/sub03_0301_view",
+    "bioSource": "https://www.edam-ent.com/html/sub03/sub03_0301_view.php",
     "birthDate": "1993-05-16",
     "careerSource": "https://edam-ent.com/eng/sub03/sub03_0301_view",
     "photos": [
@@ -521,6 +591,20 @@
       "https://news.sbs.co.kr/news/endPage.do?news_id=N1001208509",
       "https://www.osen.co.kr/article/G1109498410",
       "https://news.nate.com/view/20121111n14835"
+    ],
+    "praise": [
+      {
+        "date": "2024-07-27",
+        "source": "https://www.xportsnews.com/article/1886847",
+        "publisher": "Xports News",
+        "summary": "Xports News 报道 IU 在雅加达巡演的幕后对话。她展示上臂时，现场制作人员惊叹能看见肌肉隆起，记者也称她的上臂结实。"
+      },
+      {
+        "date": "2025-10-07",
+        "source": "https://biz.chosun.com/entertainment/tv/2025/10/07/IDZ4HCRMQ2JSGYFFREEOQDIFCI/",
+        "publisher": "Pickcon（朝鲜 Biz 刊载）",
+        "summary": "Pickcon 点评 IU 参加首尔国际电视节的红毯照片，称赞露肩礼服展现的肩部线条和修长的双腿。"
+      }
     ]
   },
   {
@@ -602,6 +686,20 @@
     ],
     "researchSources": [
       "https://www.tenasia.co.kr/article/2022100956064"
+    ],
+    "praise": [
+      {
+        "date": "2025-08-24",
+        "source": "https://www.sportsworldi.com/newsView/20250824506783",
+        "publisher": "Sports World",
+        "summary": "Sports World 点评华莎在果川 CassCool 音乐节公开的照片，称她腰线分明、腹肌清楚，腿部轮廓紧实。"
+      },
+      {
+        "date": "2026-07-07",
+        "source": "https://m.go.seoul.co.kr/news/2026/07/07/20260707500126?cp=go",
+        "publisher": "首尔新闻",
+        "summary": "《首尔新闻》在华莎的高雄日常照片中，称赞她清楚的肩线、腰线以及上身的饱满曲线。"
+      }
     ]
   },
   {
@@ -609,7 +707,7 @@
     "name": "姜涩琪",
     "latin": "Seulgi",
     "market": "韩国",
-    "field": "舞者",
+    "field": "歌手",
     "bioSource": "https://en.wikipedia.org/wiki/Seulgi_(singer)",
     "birthDate": "1994-02-10",
     "careerSource": "https://redvelvet-jp.net/en/profile/profile_member.php?id=1001672",
@@ -694,6 +792,20 @@
     "researchSources": [
       "https://www.dispatch.co.kr/1053527",
       "https://www.25ans.jp/celebrity/celebrity-life/g43923828/redvelvet-profile-230526/"
+    ],
+    "praise": [
+      {
+        "date": "2025-03-18",
+        "source": "https://www.fnnews.com/news/202503180759316851",
+        "publisher": "News1（《Financial News》刊载）",
+        "summary": "News1 点评涩琪结束个人专辑首周音乐节目后发布的照片，称她收窄的腰线与紧实的腹肌十分醒目。"
+      },
+      {
+        "date": "2025-09-06",
+        "source": "https://www.tenasia.co.kr/article/2025090667814",
+        "publisher": "TenAsia",
+        "summary": "TenAsia 在涩琪的普拉提练习室照片中称赞她腿部修长、全身线条均衡，并记录歌迷对腹肌的称赞。"
+      }
     ]
   },
   {
@@ -775,68 +887,83 @@
     ],
     "researchSources": [
       "https://v.daum.net/v/20100609094526097?s=print_news"
+    ],
+    "praise": [
+      {
+        "date": "2024-08-11",
+        "source": "https://www.mk.co.kr/news/entertain/11089807",
+        "publisher": "每日经济",
+        "summary": "《每日经济》评俞利在度假泳池拍摄的照片，特别称赞了她腹部紧实、轮廓清晰。"
+      },
+      {
+        "date": "2026-08-28",
+        "source": "https://www.allurekorea.com/2026/08/28/%EB%8D%B0%EB%B7%94-%EC%9D%B4%EB%9E%98-%EA%B0%80%EC%9E%A5-%EC%84%A0%EB%AA%85%ED%95%9C-%ED%9A%A8%EB%A6%AC%EC%88%98%EC%9D%98-%EB%B3%B5%EA%B7%BC-%EB%B9%84%EA%B2%B0/",
+        "publisher": "Allure Korea",
+        "summary": "《Allure》韩国版编辑在介绍 2026 年 CassCool 音乐节时，专门称赞俞利穿连体衣时显出的紧实身体线条。"
+      }
     ]
   },
   {
-    "id": "chungha",
+    "id": "park-jihyo",
+    "name": "朴志效",
+    "latin": "Park Ji-hyo (Jihyo)",
     "market": "韩国",
     "field": "歌手",
-    "name": "金请夏",
-    "latin": "Chung Ha",
-    "birthDate": "1996-02-09",
-    "bioSource": "https://www.melon.com/artist/detail.htm?artistId=968265",
-    "careerSource": "https://www.melon.com/artist/detail.htm?artistId=968265",
+    "bioSource": "https://twice.jype.com/profile",
+    "birthDate": "1997-02-01",
+    "careerSource": "https://twice.jype.com/profile",
     "photos": [
       {
-        "src": "images/chungha/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:09%EC%9B%94_26%EC%9D%BC_%EB%AE%A4%EC%BD%98_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_MUCON_Showcase_(104).jpg",
-        "title": "09월 26일 뮤콘 쇼케이스 MUCON Showcase (104).jpg",
-        "author": "사진&여행 (生活의發見)",
+        "source": "https://commons.wikimedia.org/wiki/File:KCON_LA_2016_Red_Carpet_Twice.jpg",
+        "title": "KCON LA 2016 Red Carpet Twice.jpg",
+        "author": "Han Cinema",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "src": "images/park-jihyo/1.jpg",
+        "date": "2016-07-31",
+        "caption": "洛杉矶 KCON 红毯合影的右侧局部，穿黑色长袖上衣和短裙者为志效。头顶至鞋底完整，膝部位置清楚。",
+        "formNote": "双腿直立，近侧小腿的肌腹轻微隆起，向脚踝收窄。上衣遮住腰线，一侧肩胯与同伴相邻，舞台光和颗粒限制皮肤细节。",
+        "edit": "从原合影裁出志效所在的右侧，未调整身体形状。",
+        "vertical": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
+      },
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%A7%80%ED%9A%A8_(2).jpg",
+        "title": "171030 트와이스 LIKEY 쇼케이스 지효 (2).jpg",
+        "author": "월아조운's",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-09-26",
-        "caption": "白色短上衣配贴身牛仔裤，躯干和双腿的分界清楚，腿部略长。腰侧内收后平顺过渡到髋侧。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 4,
-        "formNote": "敞开外搭露出白色上下缘贴身的上衣，可见胸廓前方的转折。手臂和身体两侧仍受衣物遮挡。",
-        "bust": 3,
+        "src": "images/park-jihyo/2.jpg",
+        "date": "2017-10-30",
+        "caption": "《Likey》发布活动，红色针织短上衣贴近上身，衣料从胸前收向胸侧、肋下。双手放在身前。",
+        "formNote": "胸侧与上身轮廓的过渡连贯。腰部的一侧被手遮住，百褶裙下摆向外展开，不能沿裙摆判断髋部宽度。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 4,
         "sCurve": null,
         "muscle": null,
         "skin": null
       },
       {
-        "src": "images/chungha/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:170716_%EA%B9%80%EC%B2%AD%ED%95%982.png",
-        "title": "170716 김청하2.png",
-        "author": "Goodbye with Smile",
+        "source": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Jihyo_(55044093797).jpg",
+        "title": "Twice in Seattle 2026 - TWICE. Jihyo (55044093797).jpg",
+        "author": "David Lee from Redmond, WA, USA",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-07-16",
-        "caption": "白色针织短上衣贴近躯干，腋下、肩臂和一段腰腹在自然光中可见。画面止于腰际。",
+        "src": "images/park-jihyo/3.jpg",
+        "date": "2026-01-13",
+        "caption": "西雅图巡演实拍。短上衣与低腰短裤之间露出两侧腰线，髋部上缘可辨。",
+        "formNote": "腰线在肋下向内收，再向髋侧展开。演出时一手持麦、另一臂侧举，肩高与站姿随动作改变。前胸长饰片和舞台灯限制其他观察。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": null,
-        "formNote": "胸侧向下胸廓轻收。放低一侧的上臂外缘较平直，日光下皮肤随臂形过渡。编织流苏和短取景限制其余项目。",
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 2,
-        "skin": 3
-      },
-      {
-        "src": "images/chungha/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:09%EC%9B%94_26%EC%9D%BC_%EB%AE%A4%EC%BD%98_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_MUCON_Showcase_(98).jpg",
-        "title": "09월 26일 뮤콘 쇼케이스 MUCON Showcase (98).jpg",
-        "author": "사진&여행 (生活의發見)",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "date": "2017-09-26",
-        "caption": "近景中，短上衣与裤腰露出腰腹，一侧从腰部内收处到髋骨外侧的弧线完整。披衫挡住肩部外缘。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": 4,
-        "formNote": "贴身上衣可见胸前弧线向肋下收拢。披衫绕在背后，盖住腰后到臀后的交界，蓝光覆盖露肤处。",
-        "bust": 3,
+        "waistHip": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null
@@ -844,19 +971,34 @@
     ],
     "measurements": [
       {
-        "date": "2016-02-16",
-        "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01121766612551176",
-        "label": "《Produce 101》参赛人资料，eDaily 专栏",
-        "type": "机构资料",
+        "date": "2024-04-19",
+        "source": "https://www.youtube.com/watch?v=6PYj6QOrfSk",
+        "label": "TWICE 官方节目《2WICE’s DATE》第二季志效、彩瑛篇",
+        "type": "本人披露",
         "values": {
-          "height": 161
+          "height": 162
         },
-        "note": "日期为专栏刊出日。该页资料列身高 161 厘米，未提供测量经过。"
+        "note": "日期为节目公开日。志效对彩瑛说最近体检量得 162 厘米，实际体检日期未公开。"
       }
     ],
     "researchSources": [
-      "https://www.edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01121766612551176",
-      "https://www.wikitree.co.kr/articles/320334"
+      "https://www.youtube.com/watch?v=6PYj6QOrfSk",
+      "https://www.koreaboo.com/stories/twice-jihyo-chaeyoung-height-changed-pilates/",
+      "https://twice.jype.com/profile"
+    ],
+    "praise": [
+      {
+        "date": "2025-01-19",
+        "source": "https://www.osen.co.kr/article/G1112490933",
+        "publisher": "OSEN",
+        "summary": "OSEN 在志效发布的夏威夷度假照片中，称赞她穿两件式泳衣时饱满的身体曲线。"
+      },
+      {
+        "date": "2025-07-29",
+        "source": "https://sports.donga.com/ent/article/all/20250729/132091533/1",
+        "publisher": "体育东亚",
+        "summary": "《体育东亚》点评志效黑色短上衣街头造型照，称她的腰线和结实腹肌引人注目。报道也记录了歌迷对腹肌的称赞。"
+      }
     ]
   },
   {
@@ -866,7 +1008,7 @@
     "name": "金智秀",
     "latin": "Jisoo",
     "birthDate": "1995-01-03",
-    "bioSource": "https://www.ygfamily.com/en/artists/jisoo/profile",
+    "bioSource": "https://ygfamily.com/en/artists/jisoo/profile",
     "careerSource": "https://blissoo.co.kr/en/",
     "photos": [
       {
@@ -940,6 +1082,20 @@
       "https://blissoo.co.kr/en/",
       "https://smart.mnetjp.com/profile/caITX07GyMb7f52mzByjTX/",
       "https://www.capitalfm.com/features/blackpink-jisoo/how-tall-height/"
+    ],
+    "praise": [
+      {
+        "date": "2024-02-03",
+        "source": "https://isplus.com/article/view/isp202402030037",
+        "publisher": "日刊体育",
+        "summary": "《日刊体育》在金智秀穿运动服的非广告花絮照片中，称赞露出的一段腹部有清晰肌肉轮廓。"
+      },
+      {
+        "date": "2024-11-05",
+        "source": "https://www.tenasia.co.kr/article/2024110511854",
+        "publisher": "TenAsia",
+        "summary": "TenAsia 点评金智秀发布的白色短款羽绒服照片，称其腰部收束明显，身形修长。"
+      }
     ]
   },
   {
@@ -950,7 +1106,7 @@
     "field": "演员",
     "bioSource": "https://en.wikipedia.org/wiki/Kim_Tae-ri",
     "birthDate": "1990-04-24",
-    "careerSource": "https://koreanfilm.or.kr/mobile3/pnc/peopleView.jsp?peopleCd=20201026",
+    "careerSource": "https://www.koreanfilm.or.kr/eng/films/index/peopleView.jsp?peopleCd=20201026",
     "photos": [
       {
         "src": "images/kim-tae-ri/1.jpg",
@@ -1021,68 +1177,82 @@
     ],
     "researchSources": [
       "https://sports.donga.com/ent/article/all/20250609/131772298/1"
+    ],
+    "praise": [
+      {
+        "date": "2026-03-28",
+        "source": "https://sports.donga.com/ent/article/all/20260328/133627739/1",
+        "publisher": "体育东亚",
+        "summary": "《体育东亚》点评金泰梨的运动装全身照，称赞从背面看到的臀部弧线与背肌轮廓。"
+      },
+      {
+        "date": "2026-06-12",
+        "source": "https://www.newsis.com/view/NISX20260611_0003666005",
+        "publisher": "NEWSIS",
+        "summary": "NEWSIS 报道金泰梨在山中单杠区留下的照片，称她的手臂肌肉结实，与纤长的全身轮廓相衬。"
+      }
     ]
   },
   {
-    "id": "son-ye-jin",
-    "name": "孙艺珍",
-    "latin": "Son Ye-jin",
+    "id": "uee",
+    "name": "金幽珍（Uie）",
+    "latin": "Kim Yu-jin (Uie)",
     "market": "韩国",
     "field": "演员",
-    "bioSource": "https://en.wikipedia.org/wiki/Son_Ye-jin",
-    "birthDate": "1982-01-11",
-    "careerSource": "https://koreanfilm.or.kr/eng/films/index/peopleView.jsp?peopleCd=10036883",
+    "bioSource": "https://cine21.com/db/person/info/?person_id=70742",
+    "birthDate": "1988-04-09",
+    "careerSource": "https://www.luckycompany.kr/blank-3",
     "photos": [
       {
-        "src": "images/son-ye-jin/1.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:140717_Son_Ye-jin_at_18th_Puchon_International_Fantastic_Film_Festival_01.jpg",
-        "title": "140717 Son Ye-jin at 18th Puchon International Fantastic Film Festival 01.jpg",
-        "author": "Jeon Han / Korea.net, Korean Culture and Information Service",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2014-07-17",
-        "caption": "富川电影节的全身照中，上身长度与腰际到地面的距离衔接较均衡。长裙下摆盖住双脚，腰部的放射形褶皱挡住髋侧。",
+        "source": "https://commons.wikimedia.org/wiki/File:UeeBarbie_%26_Cen_Awards2.jpg",
+        "title": "UeeBarbie & Cen Awards2.jpg",
+        "author": "KIYOUNG KIM from Seoul, South Korea",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "src": "images/uee/1.jpg",
+        "date": "2011-12-06",
+        "caption": "颁奖现场，短前摆让头、膝与鞋底同时可见，身体略偏向画面一侧，双手轻托奖座。",
+        "formNote": "裸露小腿的肌腹向踝部逐渐收窄，皮肤顺着小腿轮廓贴合。羽饰和奖座挡住胸腰交界，一长一短的裙摆遮住上胯。",
         "vertical": 3,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "银色连衣裙胸前褶线顺向肋部汇合。自然下垂的一侧上臂略有起伏，皮肤随局部轮廓转折。",
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3
       },
       {
-        "src": "images/son-ye-jin/2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Son_Ye-Jin_on_October_30,_2008_(2).jpg",
-        "title": "Son Ye-Jin on October 30, 2008 (2).jpg",
-        "author": "KIYOUNG KIM",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2008-10-30",
-        "caption": "绿色连衣裙的正面照显示，肩端略宽于胯部，腰侧收窄后柔和展开。画面在大腿附近截止。",
+        "source": "https://commons.wikimedia.org/wiki/File:101217_%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C_%ED%94%84%EB%A6%AC%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%95%A0%ED%94%84%ED%84%B0%EC%8A%A4%EC%BF%A8_06.jpg",
+        "title": "101217 롯데월드 프리크리스마스-애프터스쿨 06.jpg",
+        "author": "아이돌스토리",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "src": "images/uee/2.jpg",
+        "date": "2010-12-17",
+        "caption": "圣诞活动实拍，白色上装和贴身短裤使肩部与胯侧的横向距离、腰向髋侧的过渡可辨认。",
+        "formNote": "腰与短裤上缘间的收放较缓，双肩与髋侧宽度接近。胸前有手、话筒及装饰，蓝色和粉色的舞台灯影响肢体表面细节。",
         "vertical": null,
         "shoulderHip": 3,
         "waistHip": 3,
-        "formNote": "绿色连衣裙的腰线设在胸下，裙身离开躯干。手拎黑包的一侧受力，活动闪光令肌肤明暗跳变。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null
       },
       {
-        "src": "images/son-ye-jin/3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Son_Ye-Jin_on_October_30,_2008_(3).jpg",
-        "title": "Son Ye-Jin on October 30, 2008 (3).jpg",
-        "author": "KIYOUNG KIM",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2008-10-30",
-        "caption": "从斜前方看，绿色裙身沿腰侧向内，再逐渐过渡到胯部。侧转身体和叉腰手臂影响了肩胯宽度的比较。",
+        "source": "https://commons.wikimedia.org/wiki/File:130629_%EC%9C%A0%EC%9D%B4_02.jpg",
+        "title": "130629 유이 02.jpg",
+        "author": "babenana",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "src": "images/uee/3.jpg",
+        "date": "2013-06-29",
+        "caption": "签名会坐姿近景。放在桌面的一侧前臂在柔和室内光下可见，衣袖和桌面遮住躯干下半段。",
+        "formNote": "前臂肌肉平缓收向腕部，皮肤随轮廓贴合。坐姿和取景不足以连接胸、腰、臀三段。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "formNote": "衣料沿胸前轻微隆起，背面未入镜。垂落的右上臂从肩下过渡到肘部，外侧皮肤随之贴合。",
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3
@@ -1090,19 +1260,36 @@
     ],
     "measurements": [
       {
-        "date": "2025-09-01",
-        "source": "https://kadokawa-kplus.com/news/fc/1771/",
-        "label": "KADOKAWA Kプラス 孙艺珍日本官方活动资料",
-        "type": "机构资料",
+        "date": "2026-11-03",
+        "source": "https://isplus.com/article/view/isp202611040086",
+        "label": "《日刊体育》核对 Uie 发布的体成分检测结果单",
+        "type": "本人披露",
         "values": {
-          "height": 165
+          "bodyFatPct": 19.0,
+          "muscleKg": 23.9
         },
-        "note": "日期为主办方文章刊出日。人物简介列有身高 165 厘米，未说明测量方法和日期。"
+        "note": "11 月 3 日公布的体成分仪记录，肌肉量指骨骼肌量。文中未说明仪器型号。仅用于说明检测背景。"
       }
     ],
     "researchSources": [
-      "https://kadokawa-kplus.com/news/fc/1771/",
-      "https://sonyejin.jp/profile.html"
+      "https://isplus.com/article/view/isp202611040086",
+      "https://cine21.com/db/person/info/?person_id=70742",
+      "https://www.luckycompany.kr/blank-3",
+      "https://sports.khan.co.kr/article/202611131627003"
+    ],
+    "praise": [
+      {
+        "date": "2026-11-13",
+        "source": "https://sports.khan.co.kr/article/202611131627003",
+        "publisher": "体育京乡",
+        "summary": "《体育京乡》在 Uie 参加高阳 HYROX 体能赛前的照片中，称赞她清晰的腹肌和紧实的身体轮廓。"
+      },
+      {
+        "date": "2026-11-22",
+        "source": "https://www.newsis.com/view/NISX20261120_0003876970",
+        "publisher": "NEWSIS",
+        "summary": "NEWSIS 报道 Uie 在悉尼旅行时发布的跑步照片，称她腹肌紧实，整体身体线条匀称。"
+      }
     ]
   },
   {
@@ -1110,8 +1297,8 @@
     "name": "Lisa（莉莎）",
     "latin": "Lalisa Manobal",
     "market": "韩国",
-    "field": "舞者",
-    "bioSource": "https://www.ygfamily.com/en/artists/lisa/profile",
+    "field": "歌手",
+    "bioSource": "https://ygfamily.com/en/artists/lisa/profile",
     "birthDate": "1997-03-27",
     "careerSource": "https://www.lloud.co/",
     "photos": [
@@ -1185,6 +1372,20 @@
     "researchSources": [
       "https://news.sbs.co.kr/news/endPagePrintPopup.do?news_id=N1004954432",
       "https://v.daum.net/v/20180922141543169?s=print_news"
+    ],
+    "praise": [
+      {
+        "date": "2025-04-20",
+        "source": "https://www.newsis.com/view/NISX20250418_0003144987",
+        "publisher": "NEWSIS",
+        "summary": "NEWSIS 在 Lisa 穿黑色短上衣的照片中称赞她紧实鲜明的腰线。"
+      },
+      {
+        "date": "2026-05-23",
+        "source": "https://www.donga.com/news/Entertainment/article/all/20260523/133980898/1",
+        "publisher": "东亚日报（News1 供稿）",
+        "summary": "Lisa 发布一组球衣造型照片后，《东亚日报》刊载的报道以她的腰部收束和修长双腿为亮点。"
+      }
     ]
   },
   {
@@ -1279,6 +1480,20 @@
       "https://m.mbn.co.kr/news-amp/2693888",
       "https://www.youtube.com/watch?v=e0tTrKt4D6A",
       "https://www.starnewskorea.com/music/2021/07/13/2021071308281781457"
+    ],
+    "praise": [
+      {
+        "date": "2025-03-21",
+        "source": "https://www.newsen.com/news_view.php?uid=202503211415480310",
+        "publisher": "Newsen",
+        "summary": "Newsen 报道颂乐在练习室拍摄的新照，称短上衣下紧实的腹肌令人赞叹。"
+      },
+      {
+        "date": "2026-11-12",
+        "source": "https://kormedi.com/2904156/",
+        "publisher": "Kormedi",
+        "summary": "Kormedi 点评颂乐为 2027 年日历公开的照片，特别称赞腹部两侧清晰可辨的纵向肌肉线条。"
+      }
     ]
   },
   {
@@ -1360,6 +1575,20 @@
     ],
     "researchSources": [
       "https://www.sportschosun.com/entertainment/2022-11-25/202211260100194020024902"
+    ],
+    "praise": [
+      {
+        "date": "2025-10-04",
+        "source": "https://www.osen.co.kr/article/G1112670125",
+        "publisher": "OSEN",
+        "summary": "OSEN 报道宝儿的普拉提练习照片，特别称赞她突出的上臂肌肉。"
+      },
+      {
+        "date": "2026-08-31",
+        "source": "https://v.daum.net/v/20260831134858144",
+        "publisher": "体育首尔",
+        "summary": "《体育首尔》记者在宝儿澳门歌迷演唱会结束后，点评她分享的现场照片，称她的身形一如既往地紧实。"
+      }
     ]
   }
 ]

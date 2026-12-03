@@ -1,251 +1,5 @@
 [
   {
-    "id": "fan-bingbing",
-    "name": "范冰冰",
-    "latin": "Fan Bingbing",
-    "market": "中国内地",
-    "field": "演员",
-    "birthDate": "1981-09-16",
-    "bioSource": "https://www.wikidata.org/wiki/Q381074",
-    "photos": [
-      {
-        "src": "images/fan-bingbing/1.jpg",
-        "title": "Fan Bingbing at the 2026 Toronto International Film Festival 2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Fan_Bingbing_at_the_2026_Toronto_International_Film_Festival_2.jpg",
-        "author": "Kacy Bao",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "date": "2026-09-18",
-        "caption": "蓝裙上半段贴合躯干，肩与胯宽度接近，腰向胯侧平缓展开。下摆盖住腿部和双脚。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 2,
-        "skin": null,
-        "formNote": "胸前的缎面褶饰遮住边线。两臂自然靠拢，上臂外侧稍有起伏，人物较小，皮肤细部不清。"
-      },
-      {
-        "src": "images/fan-bingbing/2.jpg",
-        "title": "范爷就是一美美的正能量 (万物生长电影见面会 范冰冰) (5).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%83%E7%88%B7%E5%B0%B1%E6%98%AF%E4%B8%80%E7%BE%8E%E7%BE%8E%E7%9A%84%E6%AD%A3%E8%83%BD%E9%87%8F_(%E4%B8%87%E7%89%A9%E7%94%9F%E9%95%BF%E7%94%B5%E5%BD%B1%E8%A7%81%E9%9D%A2%E4%BC%9A_%E8%8C%83%E5%86%B0%E5%86%B0)_(5).jpg",
-        "author": "CHIFINELAU",
-        "license": "CC BY 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-        "date": "2015-04-20",
-        "caption": "《万物生长》见面会的照片中，范冰冰站在右侧。短上衣下沿、裙腰和脚都入镜，上下身衔接接近参照。展开的裙摆遮住了胯部。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "短上衣离开躯干，钟形裙遮住臀部，无法从这张舞台远景辨清裸露部位的表面。"
-      },
-      {
-        "src": "images/fan-bingbing/3.jpg",
-        "title": "Fan Bingbing - Being Heumann - TIFF 2026-40.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Fan_Bingbing_-_Being_Heumann_-_TIFF_2026-40.jpg",
-        "author": "Sarran Hamilton",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "date": "2026-09-10",
-        "caption": "肩宽与贴身裙面勾出的胯宽大致接近，腰部内收清楚，至胯部逐渐展开。画面未到脚部。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "胸衣有明显支撑结构。画面左侧上臂靠近躯干，外侧弧线平顺，皮肤与轮廓贴合。"
-      }
-    ],
-    "careerSource": "https://www.sansebastianfestival.com/2023/awards_and_jury_members/offical_selection_jury_members/1/20957/in",
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://piaofang.maoyan.com/i/celebrity/28233/intro",
-        "label": "猫眼专业版 · 范冰冰影人资料",
-        "type": "机构资料",
-        "values": {
-          "height": 168
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://www.sansebastianfestival.com/2023/awards_and_jury_members/offical_selection_jury_members/1/20957/in",
-      "https://piaofang.maoyan.com/i/celebrity/28233/intro"
-    ]
-  },
-  {
-    "id": "zhang-ziyi",
-    "name": "章子怡",
-    "latin": "Zhang Ziyi",
-    "market": "中国内地",
-    "field": "演员",
-    "birthDate": "1979-02-09",
-    "bioSource": "https://www.wikidata.org/wiki/Q180852",
-    "photos": [
-      {
-        "src": "images/zhang-ziyi/1.jpg",
-        "title": "Zhang Ziyi Cabourg 2014.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Zhang_Ziyi_Cabourg_2014.jpg",
-        "author": "Georges Biard",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "date": "2014",
-        "caption": "膝、踝与上半身都在画面内，下身略长。袖口向外撑开，腰间打褶，使肩宽和腰胯边界难以对照。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "紫色上衣宽松。自然光下，画面左侧小腿外缘有轻微肌肉起伏，表面沿腿部轮廓平顺贴合。"
-      },
-      {
-        "src": "images/zhang-ziyi/2.jpg",
-        "title": "Dangerous Liaisons 11 (8088075820).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Dangerous_Liaisons_11_(8088075820).jpg",
-        "author": "GabboT",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2012-09-10",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "多伦多首映照中，露出的双肩与礼服贴身的上胯接近等宽，腰部向内收、再向胯侧展开。长裙遮住足部。",
-        "bust": null,
-        "sCurve": null,
-        "muscle": 2,
-        "skin": null,
-        "formNote": "人物背对镜头，双臂垂下，右上臂外缘的起伏较浅。逆光和远距限制了对皮肤表面的判断。"
-      },
-      {
-        "title": "Dangerous Liaisons 10 (8088075831).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Dangerous_Liaisons_10_(8088075831).jpg",
-        "author": "GabboT",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2012-09-10",
-        "caption": "《危险关系》多伦多首映礼上，章子怡自然侧身站立。长裙遮住膝踝，肩和胯的左右两端也没有同时入镜。",
-        "src": "images/zhang-ziyi/3.jpg",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": 3,
-        "sCurve": 3,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "侧面可见前胸外缘、腰带处的内收及上臀向后的弧线，三处过渡平缓，裙料在上臀下方垂落。垂臂的肌腹外形柔和，低照度限制了皮肤观察。"
-      }
-    ],
-    "careerSource": "https://2019.tiff-jp.net/news/en/?p=15146",
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://ent.sina.com.cn/star/mainland/file/zhangziyi.shtml",
-        "label": "新浪娱乐 · 章子怡演员档案",
-        "type": "机构资料",
-        "values": {
-          "height": 164
-        },
-        "note": "成人演艺档案原列1.64米，换算为164厘米。未注明测量时间和方法。"
-      }
-    ],
-    "researchSources": [
-      "https://2019.tiff-jp.net/news/en/?p=15146",
-      "https://ent.sina.com.cn/star/mainland/file/zhangziyi.shtml"
-    ]
-  },
-  {
-    "id": "wang-feifei",
-    "name": "王霏霏",
-    "latin": "Wang Feifei (Fei)",
-    "market": "中国内地",
-    "field": "歌手",
-    "birthDate": "1987-04-27",
-    "bioSource": "https://www.iq.com/actor-info/%E7%8E%8B%E9%9C%8F%E9%9C%8F-fei-205149305?lang=zh_cn",
-    "careerSource": "https://www.chinanews.com/cul/2023/08-08/10057184.shtml",
-    "photos": [
-      {
-        "title": "Wang Feifei at K Collection in Seoul, 11 March 2012 01.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Wang_Feifei_at_K_Collection_in_Seoul,_11_March_2012_01.jpg",
-        "author": "와사비콘텐츠",
-        "license": "CC BY 2.0 kr",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
-        "src": "images/wang-feifei/1.jpg",
-        "date": "2012-03-11",
-        "caption": "首尔舞台的正面全身照里，肩与胯的宽度接近。腰侧轻微内收，接到短裤上缘以下的髋线。膝、踝和鞋跟的位置可区分，下身略显长。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "单肩上衣的前胸外缘与上身比例接近参照，较放松的一侧小腿有清楚的肌腹起伏。舞台灯光使皮肤表面偏亮。"
-      },
-      {
-        "title": "Wang Feifei at IFC Mall on Yeouido Island, 27 December 2013.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Wang_Feifei_at_IFC_Mall_on_Yeouido_Island,_27_December_2013.jpg",
-        "author": "와사비콘텐츠",
-        "license": "CC BY 2.0 kr",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
-        "src": "images/wang-feifei/2.jpg",
-        "date": "2013-12-27",
-        "caption": "格纹衣裙贴近上胯，肩与上胯的宽度接近，腰侧向内弯、在胯部展开。画面在大腿处截止，上下身比例无法比较。",
-        "vertical": null,
-        "shoulderHip": 4,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "方格上衣在胸部呈柔和的起伏，外缘与上身衔接平缓。袖子与半裙遮住大部分四肢。"
-      },
-      {
-        "title": "Fei on 2012-03-09.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Fei_on_2012-03-09.jpg",
-        "author": "paparazzistudio",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "src": "images/wang-feifei/3.jpg",
-        "date": "2012-03-09",
-        "caption": "短裤的裤裆、膝与脚踝都在画面内，腿部比可见躯干略长。侧腰与胯之间有弧度。肩部的一侧与后方人物重叠，肩宽不取分。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": 3,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "黑色装饰遮住胸部的一侧，未抬起一侧的大腿和小腿轮廓可辨。红色舞台光覆盖皮肤。"
-      }
-    ],
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://piaofang.maoyan.com/i/celebrity/2267873/intro",
-        "label": "猫眼专业版 · 王霏霏影人资料",
-        "type": "机构资料",
-        "values": {
-          "height": 165
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://www.chinanews.com/cul/2023/08-08/10057184.shtml",
-      "https://piaofang.maoyan.com/i/celebrity/2267873/intro"
-    ]
-  },
-  {
     "id": "amber-an",
     "name": "安心亚",
     "latin": "Amber An",
@@ -349,103 +103,20 @@
       "https://style.udn.com/style/story/8065/971045",
       "https://www.wowonews.com/2014/07/blog-post_4982.html",
       "https://www.mirrormedia.mg/story/20220907ent011"
-    ]
-  },
-  {
-    "id": "jolin-tsai",
-    "name": "蔡依林",
-    "latin": "Jolin Tsai",
-    "market": "中国台湾",
-    "field": "歌手",
-    "birthDate": "1980-09-15",
-    "bioSource": "https://www.wikidata.org/wiki/Q51101",
-    "photos": [
-      {
-        "src": "images/jolin-tsai/1.jpg",
-        "title": "JolinTsai.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:JolinTsai.jpg",
-        "author": "Yong Xin",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2007-04-07",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "肩端与胯部轮廓均能辨认，肩胯接近等宽，腰侧至胯部平缓展开。从头到脚完整，下身相对略长。",
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "手臂高举时前胸被强光和白色衣料覆盖，腿部也接受粉色灯光，无法作静态观察。"
-      },
-      {
-        "src": "images/jolin-tsai/2.jpg",
-        "title": "Jolin Tsai MAA.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Jolin_Tsai_MAA.jpg",
-        "author": "Sry85",
-        "license": "CC BY 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-        "date": "2006-05-06",
-        "caption": "曼谷颁奖礼红毯上，蔡依林侧前方朝向镜头。银色礼服的胸部裁片、立体裙摆均有固定形状，画面止于膝上。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": 3,
-        "formNote": "双手轻放在腰侧。肩到上臂中段的皮肤顺着局部外形贴合。银色胸衣的尖形裁片及两侧裙撑令胸部和臀部轮廓无法确定。"
-      },
-      {
-        "src": "images/jolin-tsai/3.jpg",
-        "title": "2008TaipeiGameShow Day3 IGS JolinTsai with WeDancingOnline theme.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:2008TaipeiGameShow_Day3_IGS_JolinTsai_with_WeDancingOnline_theme.jpg",
-        "author": "Rico Shen",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "date": "2008-01-26",
-        "caption": "台北电玩展活动现场，蔡依林在桌边就座，画面纳入她的一侧上臂。银色宽袖上衣从胸前垂到腰间。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "画面右侧的上臂自然放下，袖下至肘上有适度的肌肉起伏，表面与轮廓贴合。宽松反光上衣遮住胸部和侧腰。"
-      }
     ],
-    "careerSource": "https://focustaiwan.tw/culture/202606270019",
-    "measurements": [
+    "praise": [
       {
-        "date": "2015",
-        "source": "https://www.youtube.com/watch?v=FWAGp66xzPU",
-        "label": "台湾苹果日报 · 彭素娟台北演唱会现场报道",
-        "type": "机构资料",
-        "values": {
-          "waist": 55.88,
-          "hip": 86.36
-        },
-        "note": "2015年11月8日报道记载蔡依林要求演出动画比照她的真人尺寸，同组公布腰22英寸、臀34英寸。未说明量体日和方法。报道中的33G为胸罩尺码。",
-        "use": [
-          "waistHip"
-        ]
+        "date": "2023-12-31",
+        "source": "https://www.mirrormedia.mg/story/20231231ent019",
+        "publisher": "镜周刊",
+        "summary": "新竹跨年晚会演唱《女孩站出来》时，记者称赞她转身时呈现的臀部曲线，也提到现场可见的腰身和修长双腿。"
       },
       {
-        "date": null,
-        "source": "https://www.kiss.com.tw/music/artist.php?id=54",
-        "label": "KISS Radio 大众广播 · 蔡依林歌手资料",
-        "type": "机构资料",
-        "values": {
-          "height": 158
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
+        "date": "2026-10-20",
+        "source": "https://www.nownews.com/news/6885040",
+        "publisher": "NOWnews 今日新闻",
+        "summary": "桃园全民运动会开幕演出的后台照中，记者称赞安心亚的腰线、笔直的长腿，以及镜中所见背部至腰臀的曲线。"
       }
-    ],
-    "researchSources": [
-      "https://focustaiwan.tw/culture/202606270019",
-      "https://www.youtube.com/watch?v=FWAGp66xzPU",
-      "https://www.kiss.com.tw/music/artist.php?id=54"
     ]
   },
   {
@@ -528,182 +199,20 @@
     "researchSources": [
       "https://www.wmg.com/news/chinese-superstar-g-e-m-partners-with-warner-music-china-to-release-album-exclusively",
       "https://tw.news.yahoo.com/%E9%84%A7%E7%B4%AB%E6%A3%8B%E5%85%AC%E9%96%8B%E8%85%B0%E5%9C%8D%E9%A9%9A%E4%BA%BA%E5%B0%BA%E5%AF%B8%EF%BC%8C%E7%89%9B%E4%BB%94%E8%A4%B2xx-s%E9%82%84%E5%A4%AA%E9%AC%86%EF%BC%81%E9%9D%A0-4-%E7%98%A6%E8%BA%AB%E7%A7%98%E8%A8%A3%E6%88%90%E7%82%BA%E5%8F%B2%E4%B8%8A%E6%9C%80%E6%AD%A3%E3%80%8C%E5%B0%8F%E8%85%B0%E7%B2%BE%E3%80%8D-131320031.html"
-    ]
-  },
-  {
-    "id": "joey-yung",
-    "name": "容祖儿",
-    "latin": "Joey Yung",
-    "market": "中国香港",
-    "field": "歌手",
-    "birthDate": "1980-06-16",
-    "bioSource": "https://www.wikidata.org/wiki/Q2246720",
-    "photos": [
-      {
-        "title": "Live Earth China @ Shanghai Oriental Pearl TV Tower * Joey Yung",
-        "source": "https://www.flickr.com/photos/62799548@N00/751054485",
-        "author": "jiazi",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "date": "2007-07-07",
-        "caption": "上海东方明珠塔的Live Earth演出中，容祖儿垂下一臂，另一手持麦克风。礼服在胯外撑起，上身也有重叠布片。",
-        "src": "images/joey-yung/1.jpg",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "自然下垂的上臂外侧有轻缓肌腹起伏。明暗分界横过手臂，白色衣片和裙撑隔开了胸腰臀原有轮廓。"
-      },
-      {
-        "src": "images/joey-yung/2.jpg",
-        "title": "USCA2012 Best Singer Awards - Gold.JPG",
-        "source": "https://commons.wikimedia.org/wiki/File:USCA2012_Best_Singer_Awards_-_Gold.JPG",
-        "author": "Tksteven",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-        "date": "2013-01-01",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "caption": "白色上衣的束腰位置、膝盖和鞋尖均可见，下身与上身的长度大致均衡。上衣和短裙张开，腰胯宽度留空。",
-        "bust": null,
-        "sCurve": null,
-        "muscle": 2,
-        "skin": null,
-        "formNote": "宽大的袖子和上衣挡住前胸，站立时露出的小腿轮廓较平直。人物在画面中较远。"
-      },
-      {
-        "title": "Joey Yung @ Lan Kwai Fong Carnival - 2007-10-12 18h45m44s SN203517",
-        "source": "https://www.flickr.com/photos/43152922@N00/1562811099",
-        "author": "惡龍~Stewart",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "date": "2007-10-12",
-        "caption": "香港兰桂坊嘉年华的合影中，左起第二位、穿格纹衬衫和黑裤的是容祖儿。肩缘及贴身裤的胯宽大致相近，上身到裤腿的衔接协调，腰部稍内收。",
-        "src": "images/joey-yung/3.jpg",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "胸前的证件、珠饰和奖座遮挡衣料，长袖与长裤盖住四肢，只有正面的肩、腰和胯适合观察。"
-      }
     ],
-    "careerSource": "https://joeyyung.hk/",
-    "measurements": [
+    "praise": [
       {
-        "date": "2017",
-        "source": "https://orientaldaily.on.cc/cnt/entertainment/20171120/mobile/odn-20171120-1120_00282_019.html",
-        "label": "香港东方日报 · 容祖儿活动采访",
-        "type": "本人披露",
-        "values": {
-          "height": 171
-        },
-        "note": "本人在2017年11月19日活动中谈及先前体检，报身高1.71米。没有公布体检单或具体测量日。"
-      }
-    ],
-    "researchSources": [
-      "https://joeyyung.hk/",
-      "https://orientaldaily.on.cc/cnt/entertainment/20171120/mobile/odn-20171120-1120_00282_019.html"
-    ]
-  },
-  {
-    "id": "karen-mok",
-    "name": "莫文蔚",
-    "latin": "Karen Mok",
-    "market": "中国香港",
-    "field": "歌手",
-    "birthDate": "1970-06-02",
-    "bioSource": "https://www.wikidata.org/wiki/Q716027",
-    "photos": [
-      {
-        "src": "images/karen-mok/1.jpg",
-        "title": "莫文蔚 (5248549790).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:%E8%8E%AB%E6%96%87%E8%94%9A_(5248549790).jpg",
-        "author": "音樂雯 from Taipei",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2010-11-28",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "贴身的黑色上衣及长裤展现出较长的下身。肩端与裤装胯部的横向宽度接近，侧腰到胯部过渡清楚。",
-        "bust": 3,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "黑色上衣贴着胸部外侧，轮廓与上身相称。身体倾斜、双臂抬起，画面中的裸露部位正受力。"
+        "date": "2025-06-25",
+        "source": "https://www.madamefigaro.hk/wellness/gem-diet-tips-223326/",
+        "publisher": "Madame Figaro Hong Kong",
+        "summary": "香港启德演唱会前，编辑盘点她平日的核心训练，称她维持的腹部马甲线令人羡慕。"
       },
       {
-        "src": "images/karen-mok/2.jpg",
-        "title": "Karen Mok in Singapore 06.06-IMG 7273 (8638135801).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Karen_Mok_in_Singapore_06.06-IMG_7273_(8638135801).jpg",
-        "author": "SUPERADRIANME",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2013-04-10",
-        "caption": "莫文蔚在发布会现场侧身站立，蓝色裙腰贴近上胯。下肢没有全部入镜，角度也不便比较正面的肩胯宽度。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": 3,
-        "sCurve": 3,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "侧身时，前胸、内收的腰侧和向后的上臀依次可辨，三处曲线衔接平缓。垂下的上臂有轻微肌腹起伏，皮肤沿臂部轮廓贴合。"
-      },
-      {
-        "src": "images/karen-mok/3.jpg",
-        "title": "Karen Mok in Singapore 02.02-IMG 7261 (8638136991).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Karen_Mok_in_Singapore_02.02-IMG_7261_(8638136991).jpg",
-        "author": "SUPERADRIANME",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2013-04-10",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "新加坡活动照中，肩膀与裙装上段的胯宽接近，两侧腰线从较窄处缓缓向胯部展开。脚部在画面外。",
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "抹胸上衣紧贴上身，前胸轮廓与胸廓协调。并拢双手时，上臂轮廓平缓、表面自然贴合。"
+        "date": "2026-04-10",
+        "source": "https://www.elle.com/tw/beauty/skin/g70982606/gem-diet/",
+        "publisher": "ELLE Taiwan",
+        "summary": "台北大巨蛋演出期间，编辑在专题中称她的腰身抢眼，并点出卷腹训练后更明显的纵向腹肌线条。"
       }
-    ],
-    "careerSource": "https://www.karenmok.com/zh-cn/biography",
-    "measurements": [
-      {
-        "date": "2006",
-        "source": "https://ent.sina.com.cn/x/2006-03-27/15171028614.html",
-        "label": "新浪娱乐 · 莫文蔚《24hrs》活动采访",
-        "type": "本人披露",
-        "values": {
-          "waist": 60.96,
-          "legOther": 106.68
-        },
-        "note": "2006年3月27日活动报道转述本人说的24英寸腰、42英寸腿长。腿长起止点及测量日期不详，不能作为胯下内长。"
-      },
-      {
-        "date": null,
-        "source": "https://www.kiss.com.tw/music/artist.php?id=234",
-        "label": "KISS Radio 大众广播 · 莫文蔚歌手资料",
-        "type": "机构资料",
-        "values": {
-          "height": 167
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://www.karenmok.com/zh-cn/biography",
-      "https://ent.sina.com.cn/x/2006-03-27/15171028614.html",
-      "https://www.kiss.com.tw/music/artist.php?id=234"
     ]
   },
   {
@@ -786,334 +295,20 @@
     "researchSources": [
       "https://mantan-web.jp/article/20241114dog00m200051000c.html",
       "https://enews.imbc.com/News/RetrieveNewsInfo/205696"
-    ]
-  },
-  {
-    "id": "michelle-yeoh",
-    "name": "杨紫琼",
-    "latin": "Michelle Yeoh",
-    "market": "马来西亚",
-    "field": "演员",
-    "birthDate": "1962-08-06",
-    "bioSource": "https://www.wikidata.org/wiki/Q214289",
-    "photos": [
+    ],
+    "praise": [
       {
-        "src": "images/michelle-yeoh/1.jpg",
-        "title": "Michelle Yeoh - Tribute Awards - TIFF 2026-2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh_-_Tribute_Awards_-_TIFF_2026-2.jpg",
-        "author": "Sarran Hamilton",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "date": "2026-09-13",
-        "caption": "银色礼服贴合胯部上段，肩与胯的外缘大致接近，腰侧向内收后逐渐展开。腿部未拍全。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "礼服侧前方勾勒出胸部外缘。垂臂一侧肩下至肘上可见连续的肌肉线条和贴合的皮肤，臀后侧没有完整入镜。"
+        "date": "2024-06-20",
+        "source": "https://www.oricon.co.jp/news/2332650/full/",
+        "publisher": "ORICON NEWS",
+        "summary": "在鬼塚虎秋冬系列公开的形象照片中，编辑特别称赞露腰造型下腹肌的纵向线条。"
       },
       {
-        "src": "images/michelle-yeoh/2.jpg",
-        "title": "Michelle Yeoh Cannes 2017 2.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Michelle_Yeoh_Cannes_2017_2.jpg",
-        "author": "Georges Biard",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "date": "2017-05-18",
-        "caption": "在红毯近照中，双肩的宽度与黑色贴身裙装的胯缘大致相仿，腰侧轻收后向外放开。裁切位置在上胯下方。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "黑色上衣前片贴着胸廓，侧缘较缓。垂下的上臂可见柔和的肌腹起伏，日光下皮肤表面与上臂贴合。"
-      },
-      {
-        "src": "images/michelle-yeoh/3.jpg",
-        "title": "Hollywood Actress, Michelle Yeoh and Executive Producer and His Holiness Gyalwang Drukpa of “PAD YATRA, with the Director International Film Festival of India (IFFI), Shri Shankar Mohan on the Red Carpet.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Hollywood_Actress,_Michelle_Yeoh_and_Executive_Producer_and_His_Holiness_Gyalwang_Drukpa_of_%E2%80%9CPAD_YATRA,_with_the_Director_International_Film_Festival_of_India_(IFFI),_Shri_Shankar_Mohan_on_the_Red_Carpet.jpg",
-        "author": "Ministry of Information & Broadcasting ( GODL-India )",
-        "license": "GODL-India",
-        "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-        "date": "2013-11-29",
-        "caption": "印度国际电影节合影中，杨紫琼站在最左。裙腰和膝部、脚背都在画面内，下身所占比例略长。裙摆向两侧展开，难以据此确定胯宽。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "蓝色裙装在前胸处偏松。画面左侧上臂到肘上有适度起伏，合照中皮肤细节有限。"
+        "date": "2026-02-09",
+        "source": "https://thetv.jp/news/detail/1325746/",
+        "publisher": "WEBザテレビジョン",
+        "summary": "MISAMO 东京新作试听会的幕后照公开后，报道赞赏她从背部过渡到腰侧的曲线，也记录了歌迷对她腰线和背部的留言。"
       }
-    ],
-    "careerSource": "https://www.amacad.org/person/michelle-yeoh",
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://piaofang.maoyan.com/i/celebrity/16160/intro",
-        "label": "猫眼专业版 · 杨紫琼影人资料",
-        "type": "机构资料",
-        "values": {
-          "height": 165
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://www.amacad.org/person/michelle-yeoh",
-      "https://piaofang.maoyan.com/i/celebrity/16160/intro"
-    ]
-  },
-  {
-    "id": "li-yuchun",
-    "name": "李宇春",
-    "latin": "Li Yuchun",
-    "market": "中国内地",
-    "field": "歌手",
-    "birthDate": "1984-03-10",
-    "bioSource": "https://www.wikidata.org/wiki/Q698103",
-    "photos": [
-      {
-        "src": "images/li-yuchun/1.jpg",
-        "title": "先生力量演唱会 压轴主角—李宇春 (5).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:%E5%85%88%E7%94%9F%E5%8A%9B%E9%87%8F%E6%BC%94%E5%94%B1%E4%BC%9A_%E5%8E%8B%E8%BD%B4%E4%B8%BB%E8%A7%92%E2%80%94%E6%9D%8E%E5%AE%87%E6%98%A5_(5).jpg",
-        "author": "摄影师俊熙 (sheyingshi junxi)",
-        "license": "CC BY 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-        "date": "2015-07-24",
-        "caption": "白色西装裤从裆线延伸至脚踝，可以比较腿长与躯干的长度，下身略长。外套盖过腰胯，两侧宽度和腰部收放均难以分辨。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "西装从肩部垂落，遮住前胸、腰线和手臂。外套下方只露出裤装与少量脚部。"
-      },
-      {
-        "src": "images/li-yuchun/2.jpg",
-        "title": "Li Yuchun 2015 Chengdu WhyMe Chris Lee Concert part3.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Li_Yuchun_2015_Chengdu_WhyMe_Chris_Lee_Concert_part3.jpg",
-        "author": "Lee weekly",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "date": "2015-09-26",
-        "caption": "合体的白色上衣勾出肩到腰的收束。肩与黑色裤装上部的胯宽大致相近，腰胯过渡较平缓。脚部未入镜。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "胸前的铆钉与裁片有固定形状，舞者的手臂挡住腰胯。上衣和长裤覆盖身体。"
-      },
-      {
-        "src": "images/li-yuchun/3.jpg",
-        "title": "Li Yuchun 2015 Chengdu WhyMe Chris Lee Concert part6.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Li_Yuchun_2015_Chengdu_WhyMe_Chris_Lee_Concert_part6.jpg",
-        "author": "Lee weekly",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "date": "2015-09-26",
-        "caption": "贴身黑裤勾勒出上胯，红衬衫下摆在裤腰处收拢，腰围向胯部扩展的幅度较小。身体侧转，且画面止于大腿。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": 2,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "红衬衫胸前垂有褶皱，长袖和长裤覆盖四肢。照片止于大腿，也没有呈现完整臀部侧线。"
-      }
-    ],
-    "careerSource": "https://cn.weforum.org/stories/authors/li-yuchun/",
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://piaofang.maoyan.com/i/celebrity/5504/intro",
-        "label": "猫眼专业版 · 李宇春影人资料",
-        "type": "机构资料",
-        "values": {
-          "height": 175
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://cn.weforum.org/stories/authors/li-yuchun/",
-      "https://piaofang.maoyan.com/i/celebrity/5504/intro"
-    ]
-  },
-  {
-    "id": "mayn",
-    "name": "中林芽依",
-    "latin": "May'n",
-    "market": "日本",
-    "field": "歌手",
-    "birthDate": "1989-10-21",
-    "bioSource": "https://www.wikidata.org/wiki/Q259396",
-    "photos": [
-      {
-        "src": "images/mayn/1.jpg",
-        "title": "May'n performing at Nokia Theater LA Live.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:May%27n_performing_at_Nokia_Theater_LA_Live.jpg",
-        "author": "kndynt2099",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2010-07-02",
-        "caption": "全身入镜，躯干与可见腿长衔接大致均衡。侧面角度使两肩和两胯的横向宽度难以比较。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "靠近镜头的手臂弯起挡在身前。背心及短裤可以辨识，胸部前沿和臀后曲线没有同时显露。"
-      },
-      {
-        "src": "images/mayn/2.jpg",
-        "title": "May'n in 2014.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:May%27n_in_2014.jpg",
-        "author": "Dennis Amith",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2014-07-19",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 2,
-        "caption": "短裤露出上胯轮廓，胯宽与肩端大致相近。上衣下段较直，腰部向内收的幅度较小。画面只到大腿。",
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "双臂自然垂下，上臂肌腹向肩与肘过渡平顺，皮肤沿外缘贴合。宽松亮片上衣遮住胸部形状。"
-      },
-      {
-        "src": "images/mayn/3.jpg",
-        "title": "May'n at Nokia Theater, LA.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:May%27n_at_Nokia_Theater,_LA.jpg",
-        "author": "kndynt2099",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2013-01-14",
-        "caption": "深色背心和短裤贴着躯干，腰向内收后在上胯处缓缓展宽。镜头偏侧，双脚位于画外。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "背心贴着前胸，胸部外缘衔接至躯干。垂下的上臂近肘处渐细，侧后腰的设备挡住臀后缘，蓝色灯光覆盖皮肤。"
-      }
-    ],
-    "careerSource": "https://mayn.jp/profile/",
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://www.talent-databank.co.jp/search/profile/2000055329",
-        "label": "Talent Databank 日本艺人档案 · May’n",
-        "type": "机构资料",
-        "values": {
-          "height": 163
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://mayn.jp/profile/",
-      "https://www.talent-databank.co.jp/search/profile/2000055329"
-    ]
-  },
-  {
-    "id": "stefanie-sun",
-    "name": "孙燕姿",
-    "latin": "Stefanie Sun",
-    "market": "新加坡",
-    "field": "歌手",
-    "birthDate": "1978-07-23",
-    "bioSource": "https://www.wikidata.org/wiki/Q51157",
-    "photos": [
-      {
-        "src": "images/stefanie-sun/1.jpg",
-        "title": "Stefanie Sun in concert 2016.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Stefanie_Sun_in_concert_2016.jpg",
-        "author": "Andrew318",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "date": "2016-01-16",
-        "caption": "贴腿长裤显示下身占比略长，腰部位置与足部都可辨。上衣两侧的垂饰盖住肩端和腰胯交界。",
-        "vertical": 4,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "双手高举，黑色上衣和袖饰遮住前胸。后方黄色灯光与衣料反光都较强。"
-      },
-      {
-        "src": "images/stefanie-sun/2.jpg",
-        "title": "孙燕姿 echo回声嘉年华 (2).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:%E5%AD%99%E7%87%95%E5%A7%BF_echo%E5%9B%9E%E5%A3%B0%E5%98%89%E5%B9%B4%E5%8D%8E_(2).jpg",
-        "author": "我是CK不是CK",
-        "license": "CC BY 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-        "date": "2016-08-15",
-        "caption": "孙燕姿在舞台上穿着直身亮片上衣，衣摆盖住腰胯交界，镜头只拍到大腿。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 4,
-        "skin": 3,
-        "formNote": "垂下的一臂从肩下到肘上可见清楚的肌腹起伏，两端过渡连贯，外侧皮肤顺着肌肉轮廓贴合。亮片衣身盖住胸腰。"
-      },
-      {
-        "src": "images/stefanie-sun/3.jpg",
-        "title": "Tanya-chua-17th-golden-melody-awards-with-stefanie-sun-yan-zi (2).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Tanya-chua-17th-golden-melody-awards-with-stefanie-sun-yan-zi_(2).jpg",
-        "author": "Tanya Chua Fan",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "date": "2006-06-10",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "画面右侧的孙燕姿露出双肩，肩宽与浅色礼服贴身的上胯大致接近，腰部收束后柔和展开。双脚未入镜。",
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 2,
-        "skin": null,
-        "formNote": "孙燕姿在右侧，浅色礼服贴着前胸，外缘与上身的比例相称。自然垂下的上臂肌腹起伏较浅，皮肤细节有限。"
-      }
-    ],
-    "careerSource": "https://www.straitstimes.com/life/entertainment/home-grown-star-stefanie-sun-reflects-on-24th-year-as-singer-contemplates-concert-in-2025",
-    "measurements": [
-      {
-        "date": null,
-        "source": "https://www.kiss.com.tw/music/artist.php?id=4",
-        "label": "KISS Radio 大众广播 · 孙燕姿歌手资料",
-        "type": "机构资料",
-        "values": {
-          "height": 163
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://www.straitstimes.com/life/entertainment/home-grown-star-stefanie-sun-reflects-on-24th-year-as-singer-contemplates-concert-in-2025",
-      "https://www.kiss.com.tw/music/artist.php?id=4"
     ]
   },
   {
@@ -1198,183 +393,20 @@
       "https://twice.jype.com/discography/oikypz9f",
       "https://www.koreastardaily.com/tc/news/154535",
       "https://www.youtube.com/watch?v=JCxZnJW-bb8"
-    ]
-  },
-  {
-    "id": "kumi-koda",
-    "name": "幸田来未",
-    "latin": "Kumi Koda",
-    "market": "日本",
-    "field": "歌手",
-    "birthDate": "1982-11-13",
-    "bioSource": "https://rhythmzone.net/koda/profile/",
-    "careerSource": "https://www.avex.com.tw/kodakumi/bio/",
-    "photos": [
-      {
-        "src": "images/kumi-koda/1.jpg",
-        "title": "倖田來未2025.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:%E5%80%96%E7%94%B0%E4%BE%86%E6%9C%AA2025.jpg",
-        "author": "De81112",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "date": "2025-03-29",
-        "caption": "高雄演出原片中，短上衣露出腰侧，黑色短裤贴近上胯。两侧肩端与胯缘的宽度大致接近，腰线轻收后过渡到上胯。设备遮住脚面。",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "短上衣贴合胸廓，外侧自然过渡到躯干。垂下的手臂有柔和肌腹，短裤下大腿前侧保留连续明暗，皮肤沿大腿外缘贴合。"
-      },
-      {
-        "src": "images/kumi-koda/2.jpg",
-        "title": "Koda Kumi Live Earth.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Koda_Kumi_Live_Earth.jpg",
-        "author": "Ike Sato from Tokyo, Japan",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2007-07-07",
-        "caption": "Live Earth 舞台全身照中，短裤的裆线、膝部与靴底位置可以对照，下身与上身长度比例均衡。宽衬衫盖住腰胯，袖口也遮住肩线。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": 3,
-        "skin": null,
-        "formNote": "两手放在身前，宽袖和衣身挡住上半身轮廓。上靴口以上的大腿可见适度肌肉起伏，远景不足以辨别皮肤表面。"
-      },
-      {
-        "src": "images/kumi-koda/3.jpg",
-        "title": "Kumi Koda Con 2005.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Kumi_Koda_Con_2005.jpg",
-        "author": "https://www.flickr.com/people/9084760@N04/",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "date": "2005-03-25",
-        "caption": "音乐活动近照中，浅色合身上衣勾勒出侧腰内收、再向髋部放宽的轮廓。身体侧转，下半身仅拍到上胯。",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "浅色上衣贴着胸廓，能够观察胸部侧前方的量感。画面只到上胯，没有显露完整臀后缘。"
-      }
     ],
-    "measurements": [
+    "praise": [
       {
-        "date": "2018",
-        "source": "https://e-talentbank.co.jp/news/enta/56673/?type=desc",
-        "label": "E-TALENTBANK · 引述幸田来未本人社交账号",
-        "type": "本人披露",
-        "values": {
-          "height": 154
-        },
-        "note": "本人在2018年4月21日的合影文字中写明自己身高154厘米。原帖没有量体日期。"
-      }
-    ],
-    "researchSources": [
-      "https://www.avex.com.tw/kodakumi/bio/",
-      "https://e-talentbank.co.jp/news/enta/56673/?type=desc"
-    ]
-  },
-  {
-    "id": "elva-hsiao",
-    "name": "萧亚轩",
-    "latin": "Elva Hsiao",
-    "market": "中国台湾",
-    "field": "歌手",
-    "birthDate": "1979-08-24",
-    "bioSource": "https://www.wikidata.org/wiki/Q241604",
-    "photos": [
-      {
-        "src": "images/elva-hsiao/1.jpg",
-        "title": "先生力量演唱会 -萧亚轩 (4).jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:%E5%85%88%E7%94%9F%E5%8A%9B%E9%87%8F%E6%BC%94%E5%94%B1%E4%BC%9A_-%E8%90%A7%E4%BA%9A%E8%BD%A9_(4).jpg",
-        "author": "摄影师俊熙",
-        "license": "CC BY 2.5",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-        "date": "2015-07-24",
-        "caption": "上身与腿部完整入镜，下身看起来略长。黑裙从腰下即向外散开，不能据此确定胯部宽度。",
-        "vertical": 3,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "白衬衣袖和舞台上的浅色光斑遮住一侧前胸，人物距离较远，靴子覆盖了大部分小腿。"
+        "date": "2026-04-01",
+        "source": "https://istyle.ltn.com.tw/article/39538",
+        "publisher": "自由时报 iStyle",
+        "summary": "她发布台北街头拍摄的照片后，报道赞赏她的腿长占比，并记录了观众对长腿的赞叹。"
       },
       {
-        "title": "《衛生報導》第142期第43頁，蕭亞軒出席宣導活動",
-        "source": "https://www.mohw.gov.tw/dl-28500-28eb1969-54ec-4774-b33e-a4ba9bcaa358.html#page=43",
-        "author": "行政院衛生署《衛生報導》",
-        "license": "政府资料开放授权条款 1.0",
-        "licenseUrl": "https://www.mohw.gov.tw/www/cp-81-155-1.html",
-        "date": "2010",
-        "caption": "萧亚轩在《卫生报道》的活动合照左侧，与另一位参与者扶着纪念奖座。短袖上衣在胸腰之间自然垂落，画面止于胯部。",
-        "src": "images/elva-hsiao/2.jpg",
-        "vertical": null,
-        "shoulderHip": null,
-        "waistHip": null,
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": 3,
-        "formNote": "近侧的上臂贴近躯干，裸露处的皮肤沿外缘平顺贴合。前臂屈曲扶着奖座，T恤和头发遮住胸部外侧。"
-      },
-      {
-        "src": "images/elva-hsiao/3.jpg",
-        "title": "蕭亞軒勁歌熱舞，嗨翻全場",
-        "source": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=D6861F341EDE31D3&sms=72544237BBE4C5F6",
-        "author": "臺北市政府觀光傳播局",
-        "license": "台北市政府网站资料开放宣告",
-        "licenseUrl": "https://www.gov.taipei/News_Content.aspx?n=10FDEA7683714512&s=3B6C92FD22C01611&sms=AA987E1C50412097",
-        "date": "2015-12-31",
-        "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "台北跨年晚会画面中央的萧亚轩穿合身黑色演出服，肩线和上胯大致同宽，束腰以下的轮廓平缓展开。设备挡住了部分小腿和脚。",
-        "bust": null,
-        "sCurve": null,
-        "muscle": null,
-        "skin": null,
-        "formNote": "正面演出服有硬挺的肩线和装饰，双臂抬起、大腿交错，强色光线照到皮肤。"
+        "date": "2026-10-11",
+        "source": "https://style.udn.com/style/story/8065/9807143",
+        "publisher": "联合新闻网 udnSTYLE",
+        "summary": "在新加坡一级方程式赛车排位赛场边，编辑赞赏她短裙和长靴造型中突出的上下身比例。"
       }
-    ],
-    "careerSource": "https://www.wmg.com/news/warner-music-china-signs-iconic-artist-elva-hsiao",
-    "measurements": [
-      {
-        "date": "2008",
-        "source": "https://the-sun.on.cc/channels/ent/20080826/20080826000629_0000.html",
-        "label": "香港太阳报 · 萧亚轩29岁生日人物资料",
-        "type": "机构资料",
-        "values": {
-          "height": 163,
-          "waist": 60.96,
-          "hip": 86.36
-        },
-        "note": "2008年8月26日资料框列身高163厘米、腰围24英寸、臀围34英寸。没有说明量体时间或数据提供者，作为历史背景。"
-      },
-      {
-        "date": null,
-        "source": "https://www.kiss.com.tw/music/artist.php?id=134",
-        "label": "KISS Radio 大众广播 · 萧亚轩歌手资料",
-        "type": "机构资料",
-        "values": {
-          "height": 162
-        },
-        "note": "成人演艺资料列出的身高，单位为厘米。原页没有提供测量日期、是否赤足或测量方法。"
-      }
-    ],
-    "researchSources": [
-      "https://www.wmg.com/news/warner-music-china-signs-iconic-artist-elva-hsiao",
-      "https://the-sun.on.cc/channels/ent/20080826/20080826000629_0000.html",
-      "https://www.kiss.com.tw/music/artist.php?id=134"
     ]
   },
   {
@@ -1457,6 +489,1218 @@
     "researchSources": [
       "https://www.grammy.com/news/gidle-yuqi-solo-debut-interview-yuq1-videos/",
       "https://news.tvbs.com.tw/entertainment/jk-pop/2404214"
+    ],
+    "praise": [
+      {
+        "date": "2024-02-23",
+        "source": "https://woman.tvbs.com.tw/fitness/47028",
+        "publisher": "TVBS《女人我最大》",
+        "summary": "米兰 Fendi 秋冬时装周上，编辑点出她露肩礼服下清晰的肩部轮廓，赞赏双肩的直角线条。"
+      },
+      {
+        "date": "2026-03-19",
+        "source": "https://www.ftnn.com.tw/news/531261",
+        "publisher": "FTNN 新闻网",
+        "summary": "i-dle 官方发布十二秒跳舞片段后，报道赞她腹部马甲线结实，并记录了粉丝对腰线的赞叹。"
+      }
+    ]
+  },
+  {
+    "id": "ning-yizhuo",
+    "name": "宁艺卓",
+    "latin": "Ningning",
+    "market": "中国内地",
+    "field": "歌手",
+    "birthDate": "2002-10-23",
+    "bioSource": "https://aespa-official.jp/",
+    "careerSource": "https://aespa-official.jp/",
+    "researchSources": [
+      "https://aespa-official.jp/",
+      "https://www.juksy.com/article/134545"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.juksy.com/article/134545",
+        "label": "JUKSY《Dirty Work》时期报道",
+        "type": "机构资料",
+        "values": {
+          "height": 161
+        },
+        "note": "报道在介绍《Dirty Work》拍摄花絮时列身高161厘米，未说明测量日期或方法。文中未给出三围数字。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/ning-yizhuo/1.jpg",
+        "title": "250111 aespa Ningning.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:250111_aespa_Ningning.jpg",
+        "author": "snow plumflower",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2025-01-11",
+        "caption": "迷彩短上衣与低腰下装之间，腰侧向内收束后向髋部展开。画面在髋下截断。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "右上臂藏在袖内，左上臂又被长发遮住；胸前上衣有褶，未取胸廓或局部肌肤分。"
+      },
+      {
+        "src": "images/ning-yizhuo/2.jpg",
+        "title": "250315-16 aespa Ningning 01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:250315-16_aespa_Ningning_01.jpg",
+        "author": "snow plumflower",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2025-03",
+        "caption": "无袖表演服贴着两侧腰线，肩和上胯的横向宽度相近。照片只拍到髋部。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "两臂自然垂下，上臂的肌腹起伏适中，外侧皮肤顺着轮廓延伸；胸前银饰叠层盖住边界。"
+      },
+      {
+        "src": "images/ning-yizhuo/3.jpg",
+        "title": "250316 Ningning at SYNK PARALLEL LINE Encore 2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:250316_Ningning_at_SYNK_PARALLEL_LINE_Encore_2.jpg",
+        "author": "plumflower snow",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2025-03-16",
+        "caption": "白色连衣裙腰部合身，胸廓到上臂之间的外侧线条和腰向胯的过渡可以分别辨认。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "持话筒的手臂抬起，另一臂垂着，垂下的一侧上臂有缓和起伏，皮肤贴合；身体接近正面。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2024-09-16",
+        "source": "https://style.udn.com/style/story/8065/8230917",
+        "publisher": "联合新闻网 udnSTYLE",
+        "summary": "在讨论 aespa 成员近期造型的专题中，编辑点出宁宁的肩部和腰身线条，粉丝尤其赞赏她的肩部轮廓。"
+      },
+      {
+        "date": "2026-11-09",
+        "source": "https://www.nownews.com/news/6890564",
+        "publisher": "NOWnews 今日新闻",
+        "summary": "报道宁艺卓在比佛利山庄泳池旁拍的度假照，点出她的腰部线条和修长双腿，并记录照片获得的热烈反响。"
+      }
+    ]
+  },
+  {
+    "id": "victoria-song",
+    "name": "宋茜",
+    "latin": "Victoria Song",
+    "market": "中国内地",
+    "field": "演员",
+    "birthDate": "1987-02-02",
+    "bioSource": "https://m.1905.com/m/star/info/3012912/",
+    "careerSource": "https://m.1905.com/m/star/info/3012912/",
+    "researchSources": [
+      "https://m.1905.com/m/star/info/3012912/",
+      "https://i.maoyan.com/asgard/celebrity/13158"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://i.maoyan.com/asgard/celebrity/13158",
+        "label": "猫眼电影人物档案",
+        "type": "机构资料",
+        "values": {
+          "height": 168
+        },
+        "note": "成人时期人物档案列出的身高，单位为厘米，未注明实际测量日期。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/victoria-song/1.jpg",
+        "title": "Victoria Song at the 2010 SBS Gayo Daejun (2).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Victoria_Song_at_the_2010_SBS_Gayo_Daejun_(2).jpg",
+        "author": "Idol Story",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2010-12-29",
+        "caption": "黑色长袖和贴身长裤从肩部一直拍到鞋，腿较上身略长，腰到胯部逐渐展开。",
+        "vertical": 3,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "上衣贴着胸廓过渡到侧面，有些反光。袖和裤包住四肢，不能观察放松肌腹或皮肤。"
+      },
+      {
+        "src": "images/victoria-song/2.jpg",
+        "title": "Victoria Song at the 2010 KBS Gayo Daejun (1).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Victoria_Song_at_the_2010_KBS_Gayo_Daejun_(1).jpg",
+        "author": "Idol Story",
+        "license": "CC BY 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
+        "date": "2010-12-30",
+        "caption": "浅色紧身上衣与绿色短裤之间的腰带标出自然腰身，向下过渡到髋侧；脚部在画面外。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 4,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "近正面能看出胸廓到上身的衔接，两臂举起、腿部承重，未按用力的肌肉形态计分。"
+      },
+      {
+        "src": "images/victoria-song/3.jpg",
+        "title": "Victoria Song at the 22nd Seoul Music Awards Red Carpet.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Victoria_Song_at_the_22nd_Seoul_Music_Awards_Red_Carpet.jpg",
+        "author": "Toto 0309",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2013-01-31",
+        "caption": "黑色连衣裙近侧腰线内收，向上胯打开；构图止于髋部，远侧和双腿看不全。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "胸侧到肋缘的线条平顺。挥手一侧的上臂靠近身侧，可见肌腹的起伏和皮肤外缘。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2024-06-28",
+        "source": "https://style.udn.com/style/amp/story/8065/8061184",
+        "publisher": "联合新闻网 udnSTYLE",
+        "summary": "在上海电视节宣传《山河枕》时，编辑称赞宋茜的腰身线条，并指出她的手臂有显得有力量的肌肉线条。"
+      },
+      {
+        "date": "2026-09-14",
+        "source": "https://yule.360.com/detail/5202889",
+        "publisher": "360 娱乐",
+        "summary": "在她发布健身照后，评论指出其腹肌轮廓清晰、腰腹与肩颈线条衔接自然，并赞赏其肌肉所呈现的力量感。"
+      },
+      {
+        "date": "2026-10-20",
+        "source": "https://www.juksy.com/article/153255/",
+        "publisher": "JUKSY 街星",
+        "summary": "报道她发布《向上》单曲期间的背心短裤近照，特别提到粉丝对收紧的腰腹和纵向腹肌线条的赞赏。"
+      }
+    ]
+  },
+  {
+    "id": "rainie-yang",
+    "name": "杨丞琳",
+    "latin": "Rainie Yang",
+    "market": "中国台湾",
+    "field": "歌手",
+    "birthDate": "1984-06-04",
+    "bioSource": "https://www.iq.com/actor-info/%E6%9D%A8%E4%B8%9E%E7%90%B3-rainie-yang-215131005?lang=zh_cn",
+    "careerSource": "https://www.sonymusic.co.jp/artist/Rainie/profile/",
+    "researchSources": [
+      "https://www.sonymusic.co.jp/artist/Rainie/profile/",
+      "https://m.1905.com/m/star/info/308/",
+      "https://www.iq.com/actor-info/%E6%9D%A8%E4%B8%9E%E7%90%B3-rainie-yang-215131005?lang=zh_cn",
+      "https://ent.sina.com.cn/s/2004-04-19/1124368891.html",
+      "https://www.chinanews.com/tw/2011/05-19/3051939.shtml"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.sonymusic.co.jp/artist/Rainie/profile/",
+        "label": "日本索尼音乐艺人档案",
+        "type": "机构资料",
+        "values": {
+          "height": 162
+        },
+        "note": "成人时期人物档案列出的身高，单位为厘米，未注明实际测量日期。"
+      },
+      {
+        "date": null,
+        "source": "https://www.chinanews.com/tw/2011/05-19/3051939.shtml",
+        "label": "中新网转述台湾今日新闻网牛仔裤代言活动报道",
+        "type": "机构资料",
+        "values": {
+          "waist": 58.42
+        },
+        "note": "2011年5月19日的报道记载腰围23英寸，换算为58.42厘米。报道未说明测量日期或方法。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/rainie-yang/1.jpg",
+        "title": "2015 hito 流行音樂獎頒獎典禮 · 楊丞琳",
+        "source": "https://www.flickr.com/photos/gene_wang/19408839086/",
+        "author": "Gene Wang",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2015-05-31",
+        "caption": "2015 年 hito 流行音乐奖现场，黄色连体裤两侧开口露出腰部，裤裆和鞋尖均可见，下身相对略长。",
+        "vertical": 4,
+        "shoulderHip": null,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "衣身贴合胸廓到侧腰，胸前与躯干的相对量感可辨；肩头有荷叶饰，两臂抬高，未评肩胯或放松的肌肉。"
+      },
+      {
+        "src": "images/rainie-yang/2.jpg",
+        "title": "Rainie Yang 2009.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rainie_Yang_2009.jpg",
+        "author": "spar yen",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2009-10-03",
+        "caption": "在台北的掌机活动上，杨丞琳身穿黑色无袖上衣，双手与话筒挡住部分胸前，腰胯没有入镜。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "双前臂靠拢，未佩臂带的一侧上臂自然靠近身体，肩到肘的肌腹较平缓，裸露皮肤的轮廓清楚。"
+      },
+      {
+        "src": "images/rainie-yang/3.jpg",
+        "title": "Rainie 2013 concert.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Rainie_2013_concert.JPG",
+        "author": "Azntsx5at",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "date": "2013-03-26",
+        "caption": "演唱会近景中，杨丞琳侧身坐着，弯起的膝盖与白色演出服挡住躯干，腰臀与全身比例留空。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "近侧裸露上臂靠在身旁，肌腹轮廓较柔和，局部皮肤贴合可见；没有用持麦的前臂判断。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2024-04-19",
+        "source": "https://news.tvbs.com.tw/entertainment/2460505",
+        "publisher": "TVBS 新闻网",
+        "summary": "前往录制节目的牛仔装影像公开后，网民明确赞赏杨丞琳的背部线条，记者也点出其背部紧实。"
+      },
+      {
+        "date": "2026-04-17",
+        "source": "https://istyle.ltn.com.tw/amp/article/39687",
+        "publisher": "自由时报 iStyle",
+        "summary": "《房间里的大象》巡演期间发布的杂志照片中，记者称赞她明显的纵向腹肌线条与紧实曲线。"
+      }
+    ]
+  },
+  {
+    "id": "cheng-xiao",
+    "name": "程潇",
+    "latin": "Cheng Xiao",
+    "market": "中国内地",
+    "field": "歌手",
+    "birthDate": "1998-07-15",
+    "bioSource": "https://www.iq.com/actor-info/%E7%A8%8B%E6%BD%87-cheng-xiao-232393005?lang=zh_cn",
+    "careerSource": "https://www.iq.com/actor-info/%E7%A8%8B%E6%BD%87-cheng-xiao-232393005?lang=zh_cn",
+    "researchSources": [
+      "https://www.iq.com/actor-info/%E7%A8%8B%E6%BD%87-cheng-xiao-232393005?lang=zh_cn",
+      "https://www.yuehuamusic.com/product-13960-18224.html",
+      "https://www.mgtv.com/b/343103/9874283.html",
+      "https://fashion.sina.com.cn/d/2020-09-23/1109/doc-iivhuipp5738139.shtml"
+    ],
+    "measurements": [
+      {
+        "date": "2020",
+        "source": "https://fashion.sina.com.cn/d/2020-09-23/1109/doc-iivhuipp5738139.shtml",
+        "label": "《哎呀好身材》第二季首集体测（新浪时尚逐项记录）",
+        "type": "现场实测",
+        "values": {
+          "height": 166,
+          "bust": 85,
+          "waist": 66,
+          "hip": 86
+        },
+        "use": [
+          "waistHip",
+          "bustWaistHip"
+        ],
+        "note": "节目在2020年9月播出，未披露录制日。四项尺寸来自同一次节目体测，原单位均为厘米。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/cheng-xiao/1.jpg",
+        "title": "170716 수서역 게릴라 (3).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:170716_%EC%88%98%EC%84%9C%EC%97%AD_%EA%B2%8C%EB%A6%B4%EB%9D%BC_(3).jpg",
+        "author": "미의 기준",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-07",
+        "caption": "蓝色七号上衣与短裙的腰位、双膝与鞋都在画面内，下身略长。百褶裙向外展开，盖住了胯宽。",
+        "vertical": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "上衣前襟贴身，胸廓宽度与躯干衔接自然；屈膝和手臂动作使肌肉外形随动作改变。"
+      },
+      {
+        "src": "images/cheng-xiao/2.jpg",
+        "title": "20160910 우주소녀 성소 신촌 게릴라 공연 (1).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:20160910_%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80_%EC%84%B1%EC%86%8C_%EC%8B%A0%EC%B4%8C_%EA%B2%8C%EB%A6%B4%EB%9D%BC_%EA%B3%B5%EC%97%B0_(1).jpg",
+        "author": "f2.8",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2016-09-10",
+        "caption": "新村街头演出中，程潇的粉色合身马甲贴到上胯，腰部向外展开。肩部外缘与马甲下方贴身的髋部宽度接近，百褶裙下摆没有用于比较。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "马甲上半部顺着胸部外缘收回腰侧。双臂置于身后，腿在裙摆下自然站立，露出的大腿呈轻缓肌腹，皮肤边缘可辨。"
+      },
+      {
+        "src": "images/cheng-xiao/3.jpg",
+        "title": "170716 수서역 게릴라 (5).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:170716_%EC%88%98%EC%84%9C%EC%97%AD_%EA%B2%8C%EB%A6%B4%EB%9D%BC_(5).jpg",
+        "author": "미의 기준",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-07",
+        "caption": "蓝色七号上衣显示肩胸到躯干的衔接。白裙褶子展开，下摆与腿没有完整拍入。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "垂在近侧的大臂外缘和外侧大腿肌腹可见，起伏适中；裸露部位的皮肤随曲面延伸。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2026-02-05",
+        "source": "https://style.udn.com/style/story/8065/9310757",
+        "publisher": "联合新闻网 udnSTYLE",
+        "summary": "编辑在微博之夜的红毯报道中，特别赞赏程潇的腰线与饱满胯部之间形成的腰臀比例。"
+      },
+      {
+        "date": "2026-08-25",
+        "source": "https://yule.360.com/detail/5169211",
+        "publisher": "360 娱乐作者专栏",
+        "summary": "一篇评论讨论她穿黑色短款皮衣跳舞的现场照片，称她长年跳舞练出的肌肉轮廓紧实流畅，具有力量感。"
+      }
+    ]
+  },
+  {
+    "id": "liu-yifei",
+    "name": "刘亦菲",
+    "latin": "Liu Yifei",
+    "market": "中国内地",
+    "field": "演员",
+    "birthDate": "1987-08-25",
+    "bioSource": "https://i.maoyan.com/asgard/celebrity/753",
+    "careerSource": "https://i.maoyan.com/asgard/celebrity/753",
+    "researchSources": [
+      "https://i.maoyan.com/asgard/celebrity/753",
+      "https://app2.atmovies.com.tw/star/sHJ0072379/"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://i.maoyan.com/asgard/celebrity/753",
+        "label": "猫眼电影人物档案",
+        "type": "机构资料",
+        "values": {
+          "height": 170
+        },
+        "note": "成人时期人物档案列出的身高，单位为厘米，未注明实际测量日期。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/liu-yifei/1.jpg",
+        "title": "刘亦菲 (2016).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E4%BA%A6%E8%8F%B2_(2016).jpg",
+        "author": "刘亦菲吧官方",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "date": "2016-09-09",
+        "caption": "慈善活动的正面全身照中，绿色上衣和贴髋长裙形成连续的肩、腰、胯外沿。裙摆遮住脚与腿的分界。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "上衣顺着胸廓到侧腰展开，两侧上臂自然向下，肌腹和皮肤外缘可辨；手包挡在身前。"
+      },
+      {
+        "src": "images/liu-yifei/2.jpg",
+        "title": "Liu Yifei attended the brand event.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Liu_Yifei_attended_the_brand_event.jpg",
+        "author": "刘亦菲吧官方",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "date": "2017-04-12",
+        "caption": "白色斜肩上衣贴在胸廓两侧，手包所在处正好切断腰到胯的观察。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 4,
+        "formNote": "双手握包时，上臂仍贴近身侧，可见肌肉由肩向肘的平缓过渡和贴合的皮肤轮廓。"
+      },
+      {
+        "src": "images/liu-yifei/3.jpg",
+        "title": "Liu Yifei at the Beijing International Film Festival.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Liu_Yifei_at_the_Beijing_International_Film_Festival.jpg",
+        "author": "刘亦菲吧官方",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "date": "2017-04-16",
+        "caption": "北京国际电影节的礼服上半段贴身，胸前从领口向外侧平顺展开。裙身蓬起，腰以下比例留空。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "双手轻合，近侧裸露上臂从肩向肘逐渐收窄，外侧皮肤贴着局部轮廓。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2025-07-12",
+        "source": "https://news.tvbs.com.tw/entertainment/2929889",
+        "publisher": "TVBS 新闻网",
+        "summary": "围绕一组镜前照片的修图争议，报道肯定了倒影中较丰盈的腰臀，认为曲线自然匀称、过渡柔和。"
+      },
+      {
+        "date": "2026-01-02",
+        "source": "https://style.udn.com/style/story/8090/9237953",
+        "publisher": "Bella 侬侬（联合新闻网刊载）",
+        "summary": "运动习惯专题在回顾她近年的银幕作品时，赞赏其较丰盈的大腿和向内收束的腰线形成的身体轮廓。"
+      }
+    ]
+  },
+  {
+    "id": "a-lin",
+    "name": "黄丽玲",
+    "latin": "A-Lin",
+    "market": "中国台湾",
+    "field": "歌手",
+    "birthDate": "1983-09-20",
+    "bioSource": "https://piaofang.maoyan.com/i/celebrity/2844374/intro",
+    "careerSource": "https://piaofang.maoyan.com/i/celebrity/2844374/intro",
+    "researchSources": [
+      "https://piaofang.maoyan.com/i/celebrity/2844374/intro",
+      "https://www.kiss.com.tw/music/artist.php?id=180"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.kiss.com.tw/music/artist.php?id=180",
+        "label": "KISS Radio 歌手档案",
+        "type": "机构资料",
+        "values": {
+          "height": 168
+        },
+        "note": "成人时期人物档案列出的身高，单位为厘米，未注明实际测量日期。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/a-lin/1.jpg",
+        "title": "臺北最High新年城-2017跨年晚會 A-Lin.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E6%9C%80High%E6%96%B0%E5%B9%B4%E5%9F%8E-2017%E8%B7%A8%E5%B9%B4%E6%99%9A%E6%9C%83_A-Lin.jpg",
+        "author": "臺北市政府觀光傳播局",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "date": "2016-12-31",
+        "caption": "台北跨年舞台中央，黄丽玲穿合身的花纹短装。腰与短裙上胯的衔接、腿和鞋均清楚，肩胯宽度接近。",
+        "vertical": 3,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "上装外侧贴着胸廓向腰收束。照明色彩强，人物在远景中，手臂和大腿的局部细节留空。"
+      },
+      {
+        "src": "images/a-lin/2.jpg",
+        "title": "A-Lin (16483095685).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:A-Lin_(16483095685).jpg",
+        "author": "Gene Wang",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "date": "2015-02-08",
+        "caption": "深色无袖短裙的腰封与上胯外沿清楚，肩胯横向接近，腰部适度收束。画面只到膝下。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "无袖裙上身贴合胸廓，胸外缘至躯干的过渡可见。抬手唱歌时两臂都在用力。"
+      },
+      {
+        "src": "images/a-lin/3.jpg",
+        "title": "CMJTaiwan ALin 10242014 59 (15007116173).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CMJTaiwan_ALin_10242014_59_(15007116173).jpg",
+        "author": "May S. Young from Metro NYC, United States",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2014-10-24",
+        "caption": "纽约 CMJ 的白色演出服从胸口垂下，低处的荷叶下摆挡住真实胯宽。双脚未完整拍入。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null,
+        "formNote": "胸前轮廓在衣料下仍可辨，裸露大腿近膝的肌腹有缓和的起伏；舞台色光使皮肤细节不稳。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2025-03-16",
+        "source": "https://www.orientaldaily.com.my/news/entertainment/2025/03/16/719334",
+        "publisher": "马来西亚东方日报",
+        "summary": "记者在云顶的演唱会现场称赞她穿红裙登台时呈现出的腿部线条和腰部轮廓。"
+      },
+      {
+        "date": "2026-06-27",
+        "source": "https://woman.tvbs.com.tw/beauty/62062",
+        "publisher": "TVBS 女人我最大",
+        "summary": "第37届金曲奖红毯报道特别提到她腰际轮廓从礼服圆环间显现，称赞她的身体曲线和整体体态。"
+      }
+    ]
+  },
+  {
+    "id": "sana-minatozaki",
+    "name": "凑崎纱夏",
+    "latin": "Sana Minatozaki",
+    "market": "日本",
+    "field": "歌手",
+    "birthDate": "1996-12-29",
+    "bioSource": "https://www.twicejapan.com/feature/profile",
+    "careerSource": "https://www.twicejapan.com/feature/profile",
+    "researchSources": [
+      "https://www.twicejapan.com/feature/profile"
+    ],
+    "measurements": [],
+    "photos": [
+      {
+        "src": "images/sana-minatozaki/1.jpg",
+        "title": "Sana Minatozaki at Lotte Family Concert on May 20, 2017 (1).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Sana_Minatozaki_at_Lotte_Family_Concert_on_May_20,_2017_(1).jpg",
+        "author": "월아조운's",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-05-20",
+        "caption": "白色短上衣下是窄腰头的深色下装，肩线、腰到上胯的轮廓可见，腿和双脚没有入镜。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "胸廓到上身侧缘较平缓；举话筒与挥手时两臂都有动作，没有取放松状态的肌肉分。"
+      },
+      {
+        "src": "images/sana-minatozaki/2.jpg",
+        "title": "180717 열린음악회 트와이스 (2).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(2).jpg",
+        "author": "월아조운",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-07-17",
+        "caption": "蓝条纹演出服在胸廓处贴合，腰以下为外展的裙摆，裙身的宽度不足以反映胯宽。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "上装一侧有荷叶边，另一侧胸廓与躯干的过渡可见。扬起的手臂和舞台色光限制了其余观察。"
+      },
+      {
+        "src": "images/sana-minatozaki/3.jpg",
+        "title": "Twice in Seattle 2026 - TWICE. Sana (55044093812).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Sana_(55044093812).jpg",
+        "author": "David Lee from Redmond, WA, USA",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2026-01-13",
+        "caption": "西雅图演出近景只拍到髋上。细肩带上衣贴着近侧胸廓，束腰衣片和头发遮住另一侧。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "近侧胸外缘与上身的相对量感可辨。双臂外展、躯干偏转，未据此估计自然侧面或放松肌腹。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2025-01-24",
+        "source": "https://news.allabout.co.jp/articles/o/89467/",
+        "publisher": "All About News",
+        "summary": "在米兰 Prada 活动的场外照片中，记者赞赏凑崎纱夏修长的腿部线条与全身比例。"
+      },
+      {
+        "date": "2026-07-09",
+        "source": "https://www.thefirsttimes.jp/news/0000843481/",
+        "publisher": "THE FIRST TIMES",
+        "summary": "报道她为韩国版 Harper’s Bazaar 拍摄摩托车主题照片，读者称她的身体曲线是自己向往的样子。"
+      }
+    ]
+  },
+  {
+    "id": "mina-myoui",
+    "name": "名井南",
+    "latin": "Mina Myoui",
+    "market": "日本",
+    "field": "歌手",
+    "birthDate": "1997-03-24",
+    "bioSource": "https://www.twicejapan.com/feature/profile",
+    "careerSource": "https://www.twicejapan.com/feature/profile",
+    "researchSources": [
+      "https://www.twicejapan.com/feature/profile"
+    ],
+    "measurements": [],
+    "photos": [
+      {
+        "src": "images/mina-myoui/1.jpg",
+        "title": "160618 TWICELAND ENCORE CONCERT 2nd 6.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:160618_TWICELAND_ENCORE_CONCERT_2nd_6.jpg",
+        "author": "월아조운's",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-06-18",
+        "caption": "在 TWICELAND 返场时，名井南的牛仔短裤从裤裆到鞋完整入镜，下身在画面中相对略长。白色上衣在腰间堆叠。",
+        "vertical": 4,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "大腿外侧到膝上的肌腹较平缓，皮肤顺着轮廓。宽松上衣和手中物品遮住腰胸与一侧肩胯。"
+      },
+      {
+        "src": "images/mina-myoui/2.jpg",
+        "title": "202205 Twice's Mina, Sana & Momo.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:202205_Twice%27s_Mina,_Sana_%26_Momo.jpg",
+        "author": "techjunkie452",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "date": "2022-05-14",
+        "caption": "洛杉矶场演唱会中，名井南在最左侧。腰际、短裙与落地的长靴给出上下身的衔接，肩宽与上胯接近。",
+        "vertical": 3,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "无袖上装贴合胸廓，能看见从胸外缘到侧身的自然过渡。舞台色光较强，大腿覆着网袜。"
+      },
+      {
+        "src": "images/mina-myoui/3.jpg",
+        "title": "160617 TWICELAND ENCORE CONCERT 1st 2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:160617_TWICELAND_ENCORE_CONCERT_1st_2.jpg",
+        "author": "mcjoun",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2017-06-17",
+        "caption": "浅蓝色表演服的侧前方近照中，胸前到肋缘有连续的弧度，构图在上胯处截断，腿和完整后臀未入镜。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "贴身衣料显示胸廓的侧面量感；靠在身侧的上臂由袖口往肘收窄，局部皮肤有连续的贴合轮廓。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2024-01-11",
+        "source": "https://news.allabout.co.jp/articles/o/74576/",
+        "publisher": "All About News",
+        "summary": "名井南发布一组全黑造型的个人照，记者特别称赞黑色连裤袜下的腿部线条和整体比例。"
+      },
+      {
+        "date": "2026-01-19",
+        "source": "https://thetv.jp/news/detail/1320834/",
+        "publisher": "WEB ザテレビジョン",
+        "summary": "她两年后分享短连衣裙造型时，报道点出腿部的修长轮廓，也赞赏锁骨到胸口的线条。"
+      }
+    ]
+  },
+  {
+    "id": "sakura-miyawaki",
+    "name": "宫胁咲良",
+    "latin": "Sakura Miyawaki",
+    "market": "日本",
+    "field": "歌手",
+    "birthDate": "1998-03-19",
+    "bioSource": "https://www.le-sserafim.jp/profile",
+    "careerSource": "https://www.le-sserafim.jp/profile",
+    "researchSources": [
+      "https://www.le-sserafim.jp/profile",
+      "https://www.ellegirl.jp/beauty/celeb-beauty/g61051431/lesserafim-profile-240626/"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.ellegirl.jp/beauty/celeb-beauty/g61051431/lesserafim-profile-240626/",
+        "label": "ELLEgirl 日本版组合成员档案",
+        "type": "机构资料",
+        "values": {
+          "height": 163
+        },
+        "note": "成人时期人物档案列出的身高，单位为厘米，未注明实际测量日期。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/sakura-miyawaki/1.jpg",
+        "title": "181006 아이즈원 장원영 미야와키 사쿠라 잠실 시구시타 08.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:181006_%EC%95%84%EC%9D%B4%EC%A6%88%EC%9B%90_%EC%9E%A5%EC%9B%90%EC%98%81_%EB%AF%B8%EC%95%BC%EC%99%80%ED%82%A4_%EC%82%AC%EC%BF%A0%EB%9D%BC_%EC%9E%A0%EC%8B%A4_%EC%8B%9C%EA%B5%AC%EC%8B%9C%ED%83%80_08.jpg",
+        "author": "hdpics",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-10-06",
+        "caption": "背对镜头持球棒的二号球衣上写有宫胁咲良的名字。牛仔裤从腰到双脚完整可见，腿部略长，肩与上胯接近。",
+        "vertical": 4,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "背面球衣遮住胸廓，手臂握棒、腿部被长裤包裹，未取正面或裸露局部的分。"
+      },
+      {
+        "src": "images/sakura-miyawaki/2.jpg",
+        "title": "Easy Crazy Hot Tour in Seattle - le sserafim (54848411767).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Easy_Crazy_Hot_Tour_in_Seattle_-_le_sserafim_(54848411767).jpg",
+        "author": "David Lee from Redmond, WA, USA",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2025-09-17",
+        "caption": "西雅图场的黑白实拍里，黑色短上衣与短下装之间露出腰腹，近侧腰到上胯的过渡可见。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "上衣外缘显示胸廓与上身的相对宽度；举臂及侧移使肩线和肌肉形态发生变化，未评肩胯与放松状态。"
+      },
+      {
+        "src": "images/sakura-miyawaki/3.jpg",
+        "title": "180510 상암 미야와키 사쿠라 (1).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:180510_%EC%83%81%EC%95%94_%EB%AF%B8%EC%95%BC%EC%99%80%ED%82%A4_%EC%82%AC%EC%BF%A0%EB%9D%BC_(1).jpg",
+        "author": "sodacityfunk",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2018-05-10",
+        "caption": "在上岩活动现场，宫胁咲良身穿短袖衬衫，近侧胳膊清楚，腰以下没有完整拍入。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "近侧上臂在身侧，皮肤与从袖口至肘的肌腹外缘清楚；衬衫宽松，胸部和侧面三段均未取分。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2025-10-30",
+        "source": "https://www.rbbtoday.com/article/2025/10/30/238823.html",
+        "publisher": "RBB TODAY",
+        "summary": "在报道宫胁咲良的牛仔色短上衣和红裤造型时，编辑称赞了露出的腹部肌肉轮廓。"
+      },
+      {
+        "date": "2026-09-22",
+        "source": "https://kstyle.com/article.ksn?articleNo=2284319",
+        "publisher": "Kstyle",
+        "summary": "她在 iHeartRadio 音乐节后发布纪念照，报道特别点出收窄的腰线和清晰的腹肌。"
+      }
+    ]
+  },
+  {
+    "id": "kazuha-nakamura",
+    "name": "中村一叶",
+    "latin": "Kazuha Nakamura",
+    "market": "日本",
+    "field": "歌手",
+    "birthDate": "2003-08-09",
+    "bioSource": "https://www.le-sserafim.jp/profile",
+    "careerSource": "https://www.le-sserafim.jp/profile",
+    "researchSources": [
+      "https://www.le-sserafim.jp/profile",
+      "https://www.ellegirl.jp/beauty/celeb-beauty/g61051431/lesserafim-profile-240626/"
+    ],
+    "measurements": [
+      {
+        "date": null,
+        "source": "https://www.ellegirl.jp/beauty/celeb-beauty/g61051431/lesserafim-profile-240626/",
+        "label": "ELLEgirl 日本版组合成员档案",
+        "type": "机构资料",
+        "values": {
+          "height": 170
+        },
+        "note": "成人时期人物档案列出的身高，单位为厘米，未注明实际测量日期。"
+      }
+    ],
+    "photos": [
+      {
+        "src": "images/kazuha-nakamura/1.jpg",
+        "title": "Easy Crazy Hot Tour in Seattle - le sserafim (54797069808).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Easy_Crazy_Hot_Tour_in_Seattle_-_le_sserafim_(54797069808).jpg",
+        "author": "David Lee from Redmond, WA, USA",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2025-09-17",
+        "caption": "中村一叶在前方，白色连体短装贴合腰部和上胯，肩与髋宽度接近，双腿没有拍到脚。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "formNote": "胸廓到腋下的轮廓可辨。中间调下的外侧大腿有轻微肌腹起伏，裸露处皮肤顺着局部外缘。"
+      },
+      {
+        "src": "images/kazuha-nakamura/2.jpg",
+        "title": "Easy Crazy Hot Tour in Seattle - le sserafim (54795963297).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Easy_Crazy_Hot_Tour_in_Seattle_-_le_sserafim_(54795963297).jpg",
+        "author": "David Lee from Redmond, WA, USA",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2025-09-17",
+        "caption": "白色表演服侧方开口，下装层叠，腰以下的后侧和胯宽被裙布遮住。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "近侧胸部至肋缘的轮廓连续，双臂拿话筒或外展，无法据此评放松时的线条。"
+      },
+      {
+        "src": "images/kazuha-nakamura/3.jpg",
+        "title": "Easy Crazy Hot Tour in Seattle - le sserafim (54797054074).jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Easy_Crazy_Hot_Tour_in_Seattle_-_le_sserafim_(54797054074).jpg",
+        "author": "David Lee from Redmond, WA, USA",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "date": "2025-09-17",
+        "caption": "西雅图演出的黑白侧照显示胸前至腰部有收放。下装束褶遮住后臀的真实边界。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "formNote": "侧面胸廓的前缘到上身收束处可见；手持话筒挡住一部分腰际，后臀与布料无法分开，侧面三段留空。"
+      }
+    ],
+    "praise": [
+      {
+        "date": "2025-05-13",
+        "source": "https://www.thefirsttimes.jp/news/0000615755/",
+        "publisher": "THE FIRST TIMES",
+        "summary": "报道她在镜前展示腰腹的照片，评论者称赞腹部两道纵向线条清晰，并表示向往这样的体态。"
+      },
+      {
+        "date": "2026-06-14",
+        "source": "https://mdpr.jp/k-enta/detail/4797441",
+        "publisher": "Modelpress",
+        "summary": "在牛仔短裤的街头近照中，读者特别称赞她的腿部线条，报道也记录了对全身比例的赞赏。"
+      }
+    ]
+  },
+  {
+    "id": "yang-mi",
+    "name": "杨幂",
+    "latin": "Yang Mi",
+    "birthDate": "1986-09-12",
+    "market": "中国内地",
+    "field": "演员",
+    "bioSource": "https://www.iq.com/actor-info/%E6%9D%A8%E5%B9%82-yang-mi-200072305?lang=zh_cn",
+    "careerSource": "https://www.iq.com/actor-info/%E6%9D%A8%E5%B9%82-yang-mi-200072305?lang=zh_cn",
+    "praise": [
+      {
+        "date": "2024-05-26",
+        "publisher": "NOWnews 今日新闻",
+        "source": "https://www.nownews.com/news/6435573",
+        "summary": "戛纳《酱园弄》首映报道中，作者从现场照片谈到她的上身比例与胸部轮廓，也指出工作室图与现场图的差异。"
+      },
+      {
+        "date": "2024-09-15",
+        "publisher": "联合报 udnSTYLE",
+        "source": "https://style.udn.com/style/story/8065/8229221",
+        "summary": "在她 38 岁生日的两组造型中，编辑特别称赞了黑色礼服下显出的腿部线条。"
+      }
+    ],
+    "photos": [
+      {
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%A8%E5%B9%82_ELLE30%E5%91%A8%E5%B9%B4%E9%A3%8E%E5%B0%9A%E5%A4%A7%E5%85%B8_%EF%BC%885%EF%BC%89.jpg",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "title": "杨幂 ELLE30周年风尚大典 （5）.jpg",
+        "author": "Mercury水星記·杨幂",
+        "date": "2018-09-06",
+        "caption": "ELLE 周年活动留影，正面取景至大腿。",
+        "formNote": "手臂垂放，可看上臂肌肉与皮肤的过渡及胸廓正面。腰带下的褶裙撑开，胯宽受面料影响。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "src": "images/yang-mi/1.jpg"
+      },
+      {
+        "source": "https://www.flickr.com/photos/69052650@N02/16453695901",
+        "title": "7O2A8213",
+        "author": "UN Women Asia & the Pacific",
+        "authorUrl": "https://www.flickr.com/people/unwomenasiapacific/",
+        "license": "CC BY-NC-ND 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "date": "2015-01-12",
+        "src": "images/yang-mi/2.jpg",
+        "caption": "女性传媒大奖颁奖时，杨幂站在左侧，与颁奖人交谈。",
+        "formNote": "从侧面可见头顶、腰带、小腿和鞋底，上下身比例可作整体观察。裙摆遮住膝部，鞋有高跟，臀部轮廓受裙身影响。",
+        "kind": "联合国妇女署亚太区域办公室现场照片",
+        "edit": "使用发布方提供的 1024 像素整幅照片。",
+        "vertical": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null
+      },
+      {
+        "source": "https://www.flickr.com/photos/69052650@N02/16268033500",
+        "title": "7O2A8277",
+        "author": "UN Women Asia & the Pacific",
+        "authorUrl": "https://www.flickr.com/people/unwomenasiapacific/",
+        "license": "CC BY-NC-ND 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "date": "2015-01-12",
+        "src": "images/yang-mi/3.jpg",
+        "caption": "2014 女性传媒大奖颁奖现场，杨幂穿白色及膝裙与主持人交谈。",
+        "formNote": "白色裙身贴合，正面肩宽与胯宽接近，两侧腰线向内收束，小腿起伏清楚。手中证书挡住胸前，裙子遮住腿根，鞋跟也影响腿身比例。",
+        "kind": "联合国妇女署亚太区域办公室现场照片",
+        "edit": "使用发布方提供的 1024 像素整幅照片。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": null
+      }
+    ],
+    "measurements": [
+      {
+        "date": "2016-10-21",
+        "label": "《真正男子汉》现场测量 · 新浪娱乐播后报道",
+        "type": "现场实测",
+        "source": "https://ent.sina.com.cn/z/v/2016-10-22/doc-ifxwztru6883312.shtml",
+        "values": {
+          "height": 166.5
+        },
+        "note": "日期为播出日。节目公布身高 166.5 厘米，未同时给出坐高或胯下内长。"
+      }
+    ],
+    "researchSources": [
+      "https://www.iq.com/actor-info/%E6%9D%A8%E5%B9%82-yang-mi-200072305?lang=zh_cn",
+      "https://ent.sina.com.cn/z/v/2016-10-22/doc-ifxwztru6883312.shtml"
+    ]
+  },
+  {
+    "id": "kuo-shu-yao",
+    "name": "郭书瑶",
+    "latin": "Kuo Shu-yao",
+    "birthDate": "1990-07-18",
+    "market": "中国台湾",
+    "field": "演员",
+    "bioSource": "https://www.myvideo.net.tw/person/%E9%83%AD%E6%9B%B8%E7%91%A4_S0000953/",
+    "careerSource": "https://www.cna.com.tw/news/amov/202511070223.aspx",
+    "careerNote": "早年曾做外拍模特，后以歌手及演员身份发展，凭《志气》获金马奖最佳新演员。中央社报道了她 2025 年以歌手和演员身份签约的新工作。",
+    "praise": [
+      {
+        "date": "2025-05-13",
+        "publisher": "民视新闻网",
+        "source": "https://www.ftvnews.com.tw/news/detail/2025513W0529",
+        "summary": "报道她公开的训练片段时，记者具体称赞了她上身可见的紧实肌肉线条。"
+      },
+      {
+        "date": "2026-08-20",
+        "publisher": "造咖",
+        "source": "https://cava.tw/fitness/body/266868",
+        "summary": "七夕造型报道中，编辑以她的短裤照片为例，称赞了臀部圆润的轮廓。"
+      }
+    ],
+    "photos": [
+      {
+        "date": "2025-12-27",
+        "source": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8787999&sms=9748",
+        "title": "南瀛草地音乐会 · S__5365878_0",
+        "author": "台南市政府新闻及国际关系处",
+        "license": "台南市政府网站资料开放授权",
+        "licenseUrl": "https://data.tainan.gov.tw/About?id=e91a821f-f3f2-4ce7-931f-02ca16118579",
+        "caption": "南瀛草地音乐会，牛仔上衣与长裤的舞台近景。",
+        "formNote": "上衣和裤腰之间留有完整腰腹线，胸前轮廓和一侧肩臂清楚。宽裤遮挡臀侧，抬起的手臂未用于判断放松肌肉。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": 3,
+        "src": "images/kuo-shu-yao/1.jpg"
+      },
+      {
+        "source": "https://www.flickr.com/photos/97259196@N07/21111877556",
+        "title": "郭書瑤",
+        "author": "king263262",
+        "authorUrl": "https://www.flickr.com/people/97259196@N07/",
+        "license": "CC BY-ND 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nd/2.0/",
+        "date": "2015-09-04",
+        "src": "images/kuo-shu-yao/2.jpg",
+        "vertical": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
+        "sCurve": null,
+        "muscle": 3,
+        "skin": 3,
+        "caption": "电视活动红毯，花色短装的侧前方全身照。",
+        "formNote": "短裙露出大腿与小腿，腰部位置可辨，鞋跟使下身显长。垂下的手臂轮廓可见，腰后和髋侧被荷叶边遮住。",
+        "edit": "使用摄影方提供的 1024 像素整幅照片。"
+      },
+      {
+        "date": "2023-12-09",
+        "source": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=9d79b6b23f6e92c0d55b7b7b2d9b46cd&id=e8ca970cde5c00e1",
+        "title": "郭書瑤 瑤瑤首次登上「巨星耶誕演唱會」的舞臺。",
+        "author": "新北市政府观光旅游局",
+        "license": "政府资料开放授权条款第 1 版",
+        "licenseUrl": "https://www.ntpc.gov.tw/ch/home.jsp?id=a1e9c949d23835d7",
+        "caption": "2023 新北欢乐耶诞城演唱会，粉色短上衣与同色长裤的正面独照。",
+        "formNote": "双臂与躯干分开，肩端和贴身裤装上段的胯线均可辨认，两者宽度接近。身体略有侧倾，照片在膝上截断。",
+        "vertical": null,
+        "shoulderHip": 3,
+        "waistHip": 3,
+        "bust": 3,
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "src": "images/kuo-shu-yao/3.jpg"
+      }
+    ],
+    "measurements": [
+      {
+        "date": "2020-11-26",
+        "label": "镜周刊人物专访",
+        "type": "机构资料",
+        "source": "https://www.mirrormedia.mg/story/20201118fin001",
+        "values": {
+          "height": 155
+        },
+        "note": "专访记载身高 155 厘米，未公布同次腿长或三围。"
+      },
+      {
+        "date": "2015-04-02",
+        "type": "机构资料",
+        "label": "GQ 台湾人物专访资料栏",
+        "source": "https://www.gq.com.tw/women/content-21431",
+        "values": {
+          "waist": 58.42,
+          "hip": 83.82
+        },
+        "use": [
+          "waistHip"
+        ],
+        "note": "资料栏原列“33E、23、33”。腰、臀按英寸换算，23:33 的比值可直接复算。首项混有罩杯标记，未据此推算胸围或 S 型。日期为刊发日。"
+      },
+      {
+        "date": null,
+        "source": "https://piaofang.maoyan.com/i/celebrity/3548/intro",
+        "label": "猫眼专业版 · 郭书瑶人物档案",
+        "type": "机构资料",
+        "values": {
+          "bust": 84,
+          "waist": 58,
+          "hip": 84
+        },
+        "use": [
+          "bustWaistHip"
+        ],
+        "note": "同一档案明确按厘米分列胸围、腰围和臀围。档案未注明测量时间或方法，S 型项按这组三围计算。"
+      }
+    ],
+    "researchSources": [
+      "https://www.myvideo.net.tw/person/%E9%83%AD%E6%9B%B8%E7%91%A4_S0000953/",
+      "https://www.mirrormedia.mg/story/20201118fin001",
+      "https://www.gq.com.tw/women/content-21431",
+      "https://www.mirrormedia.mg/story/20260112ent013",
+      "https://www.cna.com.tw/news/amov/202511070223.aspx",
+      "https://piaofang.maoyan.com/i/celebrity/3548/intro"
     ]
   }
 ]

@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
+import { ageOn, selectionDate, batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const site = "https://gnailegoac.github.io/asian-star-form-index/";
@@ -16,6 +16,11 @@ const fingerprints = new Set();
 const paths = new Set();
 const names = new Set();
 assert.equal(people.length, 50, "本期应收录 50 位人物");
+
+assert.equal(ageOn("1982-12-03"), 44);
+assert.equal(ageOn("1982-12-04"), 43);
+assert.equal(ageOn("2008-12-03"), 18);
+assert.equal(ageOn("2008-12-04"), 17);
 
 assert.deepEqual(dimensions.map(d => [d.key,d.weight]), [
   ["vertical",20], ["shoulderHip",15], ["waistHip",15], ["bust",15],
@@ -63,6 +68,19 @@ for (const p of people) {
   checkLink(p.careerSource, p.id + " 职业履历");
   assert.ok(!p.field.includes("模特") && p.id !== "ming-xi", p.id + " 不符合本期选人范围");
   assert.match(p.birthDate, /^\d{4}-\d{2}-\d{2}$/, p.id + " 出生日期");
+  assert.equal(new Date(p.birthDate).toISOString().slice(0,10), p.birthDate, p.id + " 出生日期无效");
+  assert.ok(ageOn(p.birthDate) >= 18 && ageOn(p.birthDate) <= 43, p.id + " 入选时须为18至43周岁");
+  assert.ok(Array.isArray(p.praise) && p.praise.length >= 2,p.id + " 近三年入选依据不足");
+  assert.equal(new Set(p.praise.map(item => item.source)).size,p.praise.length,p.id + " 重复报道");
+  assert.ok(new Set(p.praise.map(item => item.publisher.trim())).size >= 2,p.id + " 独立来源不足");
+  for (const report of p.praise) {
+    checkLink(report.source,p.id + " 入选依据");
+    assert.ok(report.publisher.trim() && report.summary.trim(),p.id + " 报道署名与赞誉内容");
+    assert.match(report.date,/^\d{4}-\d{2}-\d{2}$/,p.id + " 报道日期");
+    assert.ok(report.date >= "2023-12-03" && report.date <= selectionDate,p.id + " 报道超出三年窗口");
+    assert.equal(new Date(report.date).toISOString().slice(0,10),report.date,p.id + " 报道日期无效");
+    assert.ok(report.date >= String(Number(p.birthDate.slice(0,4)) + 18) + p.birthDate.slice(4),p.id + " 报道时成年");
+  }
   assert.ok(Array.isArray(p.researchSources) && p.researchSources.length, p.id + " 查阅资料");
   assert.equal(new Set(p.researchSources).size, p.researchSources.length, p.id + " 重复查阅链接");
   p.researchSources.forEach(url => checkLink(url,p.id + " 查阅资料"));
@@ -98,6 +116,7 @@ for (const p of people) {
     assert.match(photo.date, /^\d{4}(?:-\d{2}(?:-\d{2})?)?$/, label + " 拍摄日期");
     const adultDate = String(Number(p.birthDate.slice(0,4)) + 18) + p.birthDate.slice(4);
     const earliestDate = (photo.date + "-01-01").slice(0,10);
+    assert.ok(earliestDate <= selectionDate, label + " 照片超出本期截止日");
     assert.ok(earliestDate >= adultDate, label + " 日期精度不足以确认拍摄时成年");
     const sourceUrl = decodeURI(photo.source).replaceAll("_"," ");
     assert.ok(!sources.has(sourceUrl), "重复来源 " + label);
@@ -158,13 +177,13 @@ const md = value => String(value).replace(/([\\|\[\]*_])/g,"\\$1").replace(/\s+/
 const href = url => "<" + url.replace(/[<>\s]/g, c => encodeURIComponent(c)) + ">";
 const output = [
   "# 明星身材排行榜 · 亚洲特辑第一期", "",
-  "50 位人物，150 张公开实拍。每人七项，逐项公开资料出处、可用数值、计算过程及照片观察。", "",
+  "50 位人物，150 张公开实拍。年龄按 2026 年 12 月 3 日计算，入选范围为 18 至 43 周岁。每位入选者在 2023 年 12 月 3 日至 2026 年 12 月 3 日间均有至少两次独立的公开身材赞誉。报道用于筛选名单，七项身材分数另按公开尺寸与实拍计算。", "",
   "本期排除现役职业模特。曾以模特为业、现已转为全职演员的人可以入选，人物条目附有职业履历来源。", "",
   `本期 ${ranked.length} 位进入总榜，${people.length - ranked.length} 位待补证据。`, "",
   `[图文榜单](${site}) · [完整规则](README.md#七项评选体系)`, "",
-  "| 名次 | 人物 | 关联地区 | 领域 | 综合分 / 100 |",
-  "| ---: | --- | --- | --- | ---: |",
-  ...ranking.map(p => `| ${p.rank ?? "未排名"} | [${md(p.name)}](${site}#star/${p.id}) | ${md(p.market)} | ${md(p.field)} | ${p.score?.toFixed(1) ?? "资料不足"} |`), "",
+  "| 名次 | 人物 | 周岁 | 关联地区 | 领域 | 综合分 / 100 |",
+  "| ---: | --- | ---: | --- | --- | ---: |",
+  ...ranking.map(p => `| ${p.rank ?? "未排名"} | [${md(p.name)}](${site}#star/${p.id}) | ${ageOn(p.birthDate)} | ${md(p.market)} | ${md(p.field)} | ${p.score?.toFixed(1) ?? "资料不足"} |`), "",
   "## 照片与原始记录", "", "<details>", "<summary>查看逐人评分、照片与资料出处</summary>", "",
   issueSummary(ranking), "", sampleScope(people), "",
   `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。可比的成组尺寸优先用于对应比例；其余以有效照片的 0–4 分求平均。全期 ${people.length * 3 * dimensions.length} 个照片分项中，${validCells} 项可判断，其余留空。仅七项齐全者计算总分。照片缩放版沿用原许可。`, ""
@@ -172,7 +191,9 @@ const output = [
 for (const p of ranking) {
   output.push(`### ${p.rank === null ? "未排名" : "第 " + p.rank + " 名"} · ${md(p.name)}（${md(p.latin)}）`, "", `[职业履历](${href(p.careerSource)}) · [人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
   if (p.careerNote) output.push(md(p.careerNote), "");
-  output.push("**七项评分**", "");
+  output.push("**近三年入选依据**", "");
+  for (const item of p.praise) output.push(`- ${item.date} · ${md(item.summary)} [${md(item.publisher)}](${href(item.source)})`);
+  output.push("", "**七项评分**", "");
   for (const d of dimensions) {
     const detail = p.breakdown[d.key];
     output.push(`- ${d.label} · ${detail.points === null ? "待补证据" : detail.points.toFixed(1) + " / " + d.weight} · ${md(scoreBasis(detail))}${detail.measured ? " · [数值出处](" + href(detail.measured.record.source) + ")" : ""}`);
