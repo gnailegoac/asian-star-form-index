@@ -91,14 +91,44 @@ export function scoreBasis(detail) {
     return label + " · " + formula + " → " + grade + "/4";
   }
   if (detail.textEstimate) return "按文字估评 · " + detail.textEstimate.grade + "/4 · " + detail.textEstimate.note;
-  if (detail.reference) return "本期参考值 · " + detail.reference.sampleSize + " 位按尺寸或照片计分者的该项中位数";
+  if (detail.reference) {
+    const { sampleSize, photoComparisons } = detail.reference;
+    if (photoComparisons) return "本期参考值 · " + sampleSize + " 位可比人物的合格照片估分中位数（" +
+      photoComparisons.map(p => p.name + " 照片 " + p.photoNumbers.join("、") + " 得 " + p.points.toFixed(1) + " 分").join("，") + "）";
+    return "本期参考值 · " + sampleSize + " 位按尺寸或照片计分者的该项中位数";
+  }
   if (!detail.count) return "待补证据";
-  return "仅据照片 " + detail.photoNumbers.join("、") + " · (" + detail.photoValues.join(" + ") + ") ÷ " + detail.count;
+  const average = "(" + detail.photoValues.join(" + ") + ") ÷ " + detail.count;
+  return "仅据照片 " + detail.photoNumbers.join("、") + " · " + average +
+    (detail.photoCapped ? "，仅能确认一个拍摄场合，计 3/4" : "");
+}
+
+function usablePhoto(photo, key) {
+  return Number.isInteger(photo[key]) && typeof photo.visible?.[key] === "string" &&
+    photo.visible[key].trim().length > 0 && !Object.hasOwn(photo.exclusions ?? {}, key);
+}
+
+function distinctShootingDates(photos) {
+  const dates = photos.map(photo => photo.date).filter(Boolean);
+  // A year or month by itself cannot distinguish two shoots within the same period.
+  return dates.some((a,i) => dates.slice(i+1).some(b => !a.startsWith(b) && !b.startsWith(a)));
+}
+
+function ratePhotos(photos, detail, weight) {
+  const total = detail.photoValues.reduce((a,b) => a+b,0);
+  const capped = total > 3 * detail.count && !distinctShootingDates(detail.photoNumbers.map(i => photos[i-1]));
+  return { units: capped ? weight * 36 : weight * total * (12 / detail.count), capped };
 }
 
 export function photoContributions(person, photo) {
-  return dimensions.filter(d => person.breakdown[d.key].basis === "photo" && Number.isInteger(photo[d.key]))
-    .map(d => d.short + " " + photo[d.key] + "/4").join(" · ");
+  return dimensions.filter(d => person.breakdown[d.key].basis === "photo" && usablePhoto(photo,d.key))
+    .map(d => d.short + " " + photo[d.key] + "/4" + (person.breakdown[d.key].photoCapped ? "（该项合计按 3/4）" : "")).join(" · ");
+}
+
+export function photoUsage(person, photo) {
+  const contributions = photoContributions(person, photo);
+  if (contributions) return "本张计入总分 · " + contributions;
+  return Object.keys(photo.visible ?? {}).length ? "本张未计入本人总分。" : "本张仅作图录展示。";
 }
 
 export function issueSummary(ranking) {
@@ -138,8 +168,9 @@ export function rankPeople(people) {
     const breakdown = {};
     let textCount = 0;
     for (const { key, weight } of dimensions) {
-      const values = person.photos.map(photo => photo[key]).filter(Number.isInteger);
-      const photoNumbers = person.photos.flatMap((photo, i) => Number.isInteger(photo[key]) ? [i + 1] : []);
+      const photoNumbers = person.photos.flatMap((photo, i) => usablePhoto(photo,key) ? [i + 1] : []);
+      const eligible = photoNumbers.map(i => person.photos[i - 1]);
+      const values = eligible.map(photo => photo[key]);
       // Units of 1/48 represent each three-photo average and each even-sample median exactly.
       const detail = { count: values.length, photoNumbers, photoValues: values, measured: measured[key], basis: null, units: null };
       const estimate = person.textEstimates?.[key];
@@ -154,17 +185,31 @@ export function rankPeople(people) {
         textCount++;
       } else if (values.length) {
         detail.basis = "photo";
-        detail.units = weight * values.reduce((a,b) => a+b,0) * (12 / values.length);
+        const photoRating = ratePhotos(person.photos,detail,weight);
+        detail.photoCapped = photoRating.capped;
+        detail.units = photoRating.units;
       }
       breakdown[key] = detail;
     }
     return { ...person, breakdown, textCount, referenceCount: 0 };
   });
 
-  for (const { key } of dimensions) {
+  for (const { key, weight } of dimensions) {
     const observed = records.map(p => p.breakdown[key])
       .filter(d => d.basis === "measurement" || d.basis === "photo")
-      .map(d => d.units).sort((a,b) => a-b);
+      .map(d => d.units);
+    let photoComparisons;
+    if (!observed.length) {
+      photoComparisons = [];
+      for (const person of records) {
+        const detail = person.breakdown[key];
+        if (!detail.count) continue;
+        const { units } = ratePhotos(person.photos,detail,weight);
+        observed.push(units);
+        photoComparisons.push({ name: person.name, photoNumbers: detail.photoNumbers, points: units / 48 });
+      }
+    }
+    observed.sort((a,b) => a-b);
     const middle = Math.floor(observed.length / 2);
     const median = observed.length ? (observed[middle] + observed[Math.floor((observed.length-1)/2)]) / 2 : null;
     for (const person of records) {
@@ -172,6 +217,7 @@ export function rankPeople(people) {
       if (detail.units === null && median !== null) {
         detail.basis = "reference";
         detail.reference = { sampleSize: observed.length, points: median / 48 };
+        if (photoComparisons) detail.reference.photoComparisons = photoComparisons;
         detail.units = median;
         person.referenceCount++;
       }

@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ageOn, selectionDate, batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoContributions, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
+import { ageOn, selectionDate, batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoTitle, photoUsage, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const site = "https://gnailegoac.github.io/asian-star-form-index/";
@@ -28,7 +28,11 @@ assert.deepEqual(dimensions.map(d => [d.key,d.weight]), [
 ]);
 // A disclosed ratio replaces a photo rating, including when the photo is missing.
 // Single values from different records must never become one synthetic ratio.
-const example = { id: "example", photos: [1,2,3].map(() => Object.fromEntries(dimensions.map(d => [d.key,3]))), measurements: [] };
+const example = { id: "example", photos: [1,2,3].map(i => ({
+  date: "2025-05-0" + i,
+  visible: Object.fromEntries(dimensions.map(d => [d.key,"测试用可见部位"])),
+  ...Object.fromEntries(dimensions.map(d => [d.key,3]))
+})), measurements: [] };
 const fixture = records => rankPeople([{ ...example, measurements: records }])[0];
 const measuredWaist = v => ({ values: { waist:v, hip:100 }, use:["waistHip"] });
 for (const [waist,grade] of [[68,4],[82,4],[88,3],[60,2],[110,0]]) {
@@ -45,9 +49,28 @@ assert.ok(rankPeople([{...unsupported,measurements:[measuredWaist(75)]}])[0].ran
 // The median uses one direct score per person from the entire unfiltered cohort.
 const missing = {...unsupported,id:"missing"};
 const upper = {...example,id:"upper",photos:example.photos.map(p=>({...p,waistHip:4}))};
+const reviewWaist = photos => rankPeople([{...example,photos}])[0].breakdown.waistHip;
+const standalone = upper.photos[0];
+assert.equal(reviewWaist([standalone]).points,11.25);
+assert.equal(reviewWaist([standalone,{...standalone,date:"2025"}]).points,11.25);
+assert.equal(reviewWaist(upper.photos.slice(0,2)).points,15);
+assert.equal(reviewWaist([{...standalone,visible:{}}]).points,null);
+assert.equal(reviewWaist([{...standalone,exclusions:{waistHip:"被衣摆挡住"}}]).points,null);
+assert.equal(reviewWaist([{...standalone,waistHip:1}]).points,3.75);
+assert.equal(reviewWaist([{...standalone,waistHip:null}]).points,null);
+const singlePhotoPerson = {...example,id:"single",photos:[standalone]};
+const singleAndMissing = rankPeople([singlePhotoPerson,missing]);
+assert.equal(singleAndMissing.find(p => p.id === "missing").breakdown.waistHip.reference.points,11.25);
 const lower = {...example,id:"lower",photos:example.photos.map((p,i)=>({...p,waistHip:i===0?1:2}))};
 const estimate = { grade: 0, note:"两份独立报道", sources:["https://one.example/a","https://two.example/b"] };
 const textual = {...missing,id:"text",textEstimates:{waistHip:estimate}};
+const reviewAndPhoto = {...singlePhotoPerson,name:"样本人",textEstimates:{waistHip:estimate}};
+const comparative = rankPeople([reviewAndPhoto,missing]);
+assert.equal(comparative.find(p=>p.id==="single").breakdown.waistHip.points,0);
+assert.deepEqual(comparative.find(p=>p.id==="missing").breakdown.waistHip.reference,{
+  sampleSize:1,points:11.25,photoComparisons:[{name:"样本人",photoNumbers:[1],points:11.25}]
+});
+assert.equal(rankPeople([{...reviewAndPhoto,photos:[{...standalone,visible:{}}]},missing]).find(p=>p.id==="missing").score,null);
 const cohort = rankPeople([textual,upper,missing,lower]);
 const rankedExample = id => cohort.find(p => p.id===id);
 assert.equal(rankedExample("missing").breakdown.waistHip.reference.points,10.625);
@@ -159,7 +182,14 @@ for (const p of people) {
     sources.add(sourceUrl);
     for (const key of ["stance", "lines", "motion"]) assert.ok(!(key in photo), label + " 含旧版评分 " + key);
     for (const {key} of dimensions) assert.ok(photo[key] === null || (Number.isInteger(photo[key]) && photo[key] >= 0 && photo[key] <= 4), label + " " + key);
-    assert.ok(dimensions.some(({key}) => photo[key] !== null), label + " 应能观察至少一项身材指标");
+    for (const field of ["visible","exclusions"]) {
+      assert.ok(photo[field] === undefined || (photo[field] && typeof photo[field] === "object" && !Array.isArray(photo[field])), label + " " + field);
+      for (const [key,note] of Object.entries(photo[field] ?? {})) {
+        assert.ok(dimensions.some(d => d.key === key) && typeof note === "string" && note.trim(),label + " " + field + " " + key);
+        assert.equal(Number.isInteger(photo[key]),field === "visible",label + " 照片依据与分项矛盾 " + key);
+      }
+    }
+    for (const {key} of dimensions) if (Number.isInteger(photo[key])) assert.ok(photo.visible?.[key],label + " 缺少可见部位说明 " + key);
     const bytes = await read(photo.src);
     assert.ok(bytes.length > 3500 && bytes[0] === 255 && bytes[1] === 216 && bytes[2] === 255, "JPEG " + label);
     const sha = createHash("sha256").update(bytes).digest("hex");
@@ -178,6 +208,15 @@ assert.equal(ranking.length,50);
 assert.ok(ranking.every(p => p.rank >= 1 && Number.isFinite(p.score)), "全员须有有效分数和名次");
 const withReference = ranking.filter(p => p.referenceCount > 0).length;
 const validCells = people.flatMap(p => p.photos).reduce((n,p) => n + dimensions.filter(d => p[d.key] !== null).length, 0);
+function photoPoints(photos, key, weight) {
+  const valid = photos.filter(photo => Number.isInteger(photo[key]));
+  if (!valid.length) return null;
+  const avg = valid.reduce((sum, photo) => sum + photo[key],0) / valid.length;
+  const dates = valid.map(photo => photo.date);
+  const latestPossibleStart = dates.map(date => (date + "-01-01").slice(0,10)).sort().at(-1);
+  const earliestPossibleEnd = dates.map(date => date.length === 4 ? date + "-12-31" : date.length === 7 ? date + "-31" : date).sort()[0];
+  return weight / 4 * (latestPossibleStart > earliestPossibleEnd ? avg : Math.min(3,avg));
+}
 for (const [i,p] of ranking.entries()) {
   assert.equal(p.referenceCount,dimensions.filter(d => p.breakdown[d.key].reference).length);
   assert.equal(p.textCount,dimensions.filter(d => p.breakdown[d.key].textEstimate).length);
@@ -214,16 +253,24 @@ for (const [i,p] of ranking.entries()) {
         const measured = measuredRatings(q)[d.key];
         if (measured) return [measured.grade*d.weight/4];
         if (q.textEstimates?.[d.key]) return [];
-        const grades = q.photos.map(ph=>ph[d.key]).filter(Number.isInteger);
-        return grades.length ? [grades.reduce((a,b)=>a+b)/grades.length*d.weight/4] : [];
-      }).sort((a,b)=>a-b);
+        const points = photoPoints(q.photos,d.key,d.weight);
+        return points === null ? [] : [points];
+      });
+      if (!pool.length) {
+        const comparisons = people.filter(q => q.photos.some(photo => Number.isInteger(photo[d.key])));
+        for (const q of comparisons) pool.push(photoPoints(q.photos,d.key,d.weight));
+        assert.deepEqual(detail.reference.photoComparisons,comparisons.map(q => ({
+          name:q.name,photoNumbers:q.photos.flatMap((photo,i)=>Number.isInteger(photo[d.key])?[i+1]:[]),points:photoPoints(q.photos,d.key,d.weight)
+        })));
+      } else assert.equal(detail.reference.photoComparisons,undefined);
+      pool.sort((a,b)=>a-b);
       const median = (pool[Math.floor(pool.length/2)] + pool[Math.floor((pool.length-1)/2)]) / 2;
       assert.equal(detail.reference?.sampleSize,pool.length);
       assert.ok(Math.abs(detail.reference.points-median)<1e-9);
       return median;
     }
     assert.equal(detail.basis,"photo");
-    return (values.reduce((sum, value) => sum + value, 0) / values.length) * d.weight / 4;
+    return photoPoints(p.photos,d.key,d.weight);
   });
   for (const [j,d] of dimensions.entries()) assert.ok(Math.abs(p.breakdown[d.key].points-contributions[j]) < 1e-9,p.id + " " + d.key);
   assert.ok(Math.abs(p.score - contributions.reduce((sum,v) => sum + v, 0)) < 1e-9);
@@ -244,7 +291,7 @@ const output = [
   ...ranking.map(p => `| ${p.rank} | [${md(p.name)}](${site}#star/${p.id}) | ${ageOn(p.birthDate)} | ${md(p.market)} | ${md(p.field)} | ${p.score.toFixed(1)} | ${p.textCount} | ${p.referenceCount} |`), "",
   "## 照片与原始记录", "", "<details>", "<summary>查看逐人评分、照片与资料出处</summary>", "",
   issueSummary(ranking), "", sampleScope(people), "",
-  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。采用照片的分项以有效照片的 0–4 档求平均。全期 ${people.length * 3 * dimensions.length} 个照片观察中，${validCells} 项可判断。人物页标明每个分项实际采用的依据。`, ""
+  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。只有可核对关键部位的照片才能参加该项估评，以合格照片档位求均值。超过三档须有不同拍摄日期的照片互证。全期 ${people.length * 3 * dimensions.length} 个照片观察中，${validCells} 项可判断。[照片计分标准](README.md#照片计分标准)`, ""
 ];
 for (const p of ranking) {
   output.push(`### 第 ${p.rank} 名 · ${md(p.name)}（${md(p.latin)}）`, "", `[职业履历](${href(p.careerSource)}) · [人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
@@ -268,8 +315,11 @@ for (const p of ranking) {
   output.push("", p.researchSources.map((url,i) => "[查阅资料 " + (i+1) + "](" + href(url) + ")").join(" · "), "", "**三张选照**", "");
   for (const [i,photo] of p.photos.entries()) {
     const author = photo.authorUrl ? `[${md(photo.author)}](${href(photo.authorUrl)})` : md(photo.author);
-    const contributions = photoContributions(p, photo);
-    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} ${md(photo.formNote)} ${contributions ? "本张计入总分 · " + contributions : "本张仅作图录展示"}。摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
+    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} ${md(photo.formNote)} ${photoUsage(p,photo)} 摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
+    for (const {key,label} of dimensions) {
+      if (photo.visible?.[key]) output.push("  - " + label + " · " + md(photo.visible[key]));
+      if (photo.exclusions?.[key]) output.push("  - " + label + "未采用 · " + md(photo.exclusions[key]));
+    }
   }
   output.push("");
 }

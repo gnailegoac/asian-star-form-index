@@ -17,15 +17,20 @@
         "license": "CC BY-NC-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
         "date": "2017-05-19",
-        "caption": "2017 年台北演唱会，黑色短上衣配条纹长裤，露出的腰线向上胯平缓展开，肩端与髋侧宽度接近。鞋和脚踝在取景外。",
+        "caption": "台北演唱会上，泰妍身穿黑色短上衣与条纹阔腿裤，手持话筒。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "上衣沿胸侧过渡到肋缘，发梢遮住部分上缘。袖口盖住上臂下段，聚光灯照亮肩部，肌肉与皮肤细节均不计分。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "外套滑到上臂，裤腰下的条纹随宽松衣料展开。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "一侧肩被抬起的持麦手和头发遮住，阔腿裤没有贴出实际胯宽。",
+          "waistHip": "裤腰有抽绳，裤身从腰头起放量，遮住上胯的真实外缘。",
+          "bust": "持麦前臂、长发和上衣的叠层遮住胸前至胸侧的轮廓。"
+        }
       },
       {
         "src": "images/taeyeon/2.jpg",
@@ -35,15 +40,19 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2024-08-31",
-        "caption": "日间近景收至腰际，黑色无袖上衣露出上臂。另一侧手抬向脸部。",
+        "caption": "日间近景收至腰际，泰妍穿黑色无袖上衣，一手抬向头侧。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "放松的右臂从肩下向肘部略有收窄，肌肉起伏较轻。日光下可见皮肤贴合上臂外缘；这里看不到完整的胯部。",
+        "formNote": "画面左侧的手臂放低，在均匀的日光下可以分别观察上臂轮廓和皮肤。",
         "bust": null,
         "sCurve": null,
         "muscle": 2,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "muscle": "画面左侧的上臂自然下垂，从肩下至肘上可见轻微的起伏。",
+          "skin": "自然光下，画面左侧裸露上臂的表面与外缘均清晰。"
+        }
       },
       {
         "src": "images/taeyeon/3.jpg",
@@ -53,16 +62,21 @@
         "license": "CC BY-NC-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
         "date": "2018-04-22",
-        "caption": "台北 Best of Best 演唱会，白色短裙与鞋尖都在画面内。近正面的肩线与上胯相近，躯干与腿部衔接均衡。",
-        "formNote": "上衣平贴胸前，向肋侧收拢。裙腰的缀饰挡住腰侧，紫色舞台灯光也限制了对手臂和双腿的判断。",
+        "caption": "演唱会全身照中，泰妍穿白色宽松短袖、银色短裙和高跟鞋。",
+        "formNote": "正面舞台照拍到了膝盖与鞋尖，宽袖、短裙和持麦前臂遮住躯干的多个参照位置。",
         "edit": "从活动全景裁出泰妍独唱时的全身，保留头部和双脚。",
-        "vertical": 3,
-        "shoulderHip": 3,
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "向外张开的裙摆遮住腿根，高跟鞋抬高足跟。",
+          "shoulderHip": "宽袖外扩，银色裙身有明显放量，不能确定两肩端与两胯端的实宽。",
+          "bust": "宽松的白上衣在胸前悬垂，话筒与前臂也遮住部分轮廓。"
+        }
       }
     ],
     "measurements": [
@@ -130,15 +144,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2014-08-15",
-        "caption": "短上衣与白裤之间露出腰腹，两侧从腰部平顺展开到髋部。肩、胯宽度相近，取景未收全双腿。",
+        "caption": "舞台上，允儿抬起一只手，另一手支在身侧，躯干明显向一侧倾斜。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 4,
-        "formNote": "抬臂和侧倾牵动腰腹，牛仔衬衣又在胸前起褶。这一角度看不全静立的侧身轮廓。",
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "短款牛仔衬衣下可见一段腹部；侧弯使一侧腰部压缩、另一侧拉长。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "高举手臂、歪肩并侧倾，双肩与胯部不在可比较的正面位置。",
+          "waistHip": "身体明显侧弯，一侧手肘也在腰边，腰侧至上胯的静立轮廓变形。"
+        }
       },
       {
         "src": "images/im-yoon-ah/2.jpg",
@@ -148,15 +166,19 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "date": "2025-03-25",
-        "caption": "全身照中，敞开的风衣露出上衣、裤腰和双脚，下身显得略长。风衣覆盖身体两侧，肩胯实宽难以辨认。",
-        "vertical": 4,
+        "caption": "机场全身照中，允儿穿敞开的长风衣、白上衣和宽腿长裤。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "风衣中央可见贴身白上衣随胸廓过渡至肋下。两侧被风衣遮住，图中只有正面轮廓。",
-        "bust": 3,
+        "formNote": "裤脚盖到鞋面，风衣的翻领与前襟遮住上身两侧。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "宽裤的裆部与实际腿根分离，裤脚遮住踝与大部分鞋面。",
+          "bust": "风衣前襟盖住胸廓两侧，只露出白上衣的中间部分。"
+        }
       },
       {
         "src": "images/im-yoon-ah/3.jpg",
@@ -166,16 +188,21 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-07-21",
-        "caption": "允儿在新加坡活动现场近侧面站立，胸前、水平裙腰与上臀在同一视角中可见。",
+        "caption": "新加坡活动现场，允儿穿白上衣与蓝色裙装，双手在身前展示衣服。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "侧影中胸前向腰带收回，裙面在上臀处又向身后展开。未把更下方散开的裙摆算入轮廓。近侧上臂放低，肩下至肘上起伏平缓，皮肤随之贴合。",
+        "formNote": "身体斜向镜头，近侧手臂屈肘持物；裙子自腰带下展开。",
         "bust": null,
-        "sCurve": 3,
-        "muscle": 3,
-        "skin": 3,
-        "edit": "从活动原图裁出林允儿，缩小身旁展架所占画幅，保留手部和裙身。"
+        "sCurve": null,
+        "muscle": null,
+        "skin": null,
+        "edit": "从活动原图裁出林允儿，缩小身旁展架所占画幅，保留手部和裙身。",
+        "exclusions": {
+          "sCurve": "上衣前方被胳膊和展示物遮挡，裙面从腰带下放量，胸前和臀后轮廓无法连看。",
+          "muscle": "可见手臂正屈肘托起展示物，手臂放松时的线条无法判断。",
+          "skin": "屈起并托物的近侧手臂是主要裸露部位，无法据此观察放松部位的贴合状态。"
+        }
       }
     ],
     "measurements": [
@@ -244,16 +271,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "date": "2016-03-26",
-        "caption": "活动结束后，黑色外套、牛仔裤的裆位、膝与鞋面可辨，躯干至腿部的长度交接均衡。围栏横过腿部，外套下摆遮住裤腰。",
-        "formNote": "连帽外套挡住胸线与手臂。抬臂使左右肩高度不同，两腿在脚踝处交叠。",
+        "caption": "活动现场，孝渊身穿黑色连帽外套、牛仔裤与运动鞋。",
+        "formNote": "前方数道栏杆横穿大腿和小腿，她举起一只手并把双脚交叠。",
         "edit": "裁去画面左侧的同行人员，保留挥手与站立全身。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "外套下摆与栏杆遮住髋部定位点，双脚交叠且一只脚抬起。"
+        }
       },
       {
         "src": "images/kim-hyoyeon/2.jpg",
@@ -263,15 +293,21 @@
         "license": "CC BY 2.0 kr",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
         "date": "2012-07-12",
-        "caption": "黑色上衣与短裤勾出肩、胯外缘，肩部略宽，腰侧到髋部有柔和的弧度。取景在膝部附近截止。",
+        "caption": "舞台照中，孝渊穿黑色亮片上衣与短裤，一只手臂横抬至脸侧。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "贴身黑背心可见胸侧向腋下延伸的斜线。持麦克风一侧上臂自然向下，肩下略鼓，再收向肘部；红光覆盖皮肤。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "上衣下方两侧外扩，串珠和大块亮片覆盖胸前，红色舞台灯照向身体。",
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": null
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "抬肘使一肩上移，肩宽与斜向镜头的骨盆无法同面比较。",
+          "waistHip": "上衣两侧放量的下摆盖住腰部到短裤上缘的连接。",
+          "bust": "串珠、厚亮片与装饰片盖住胸前到肋侧的过渡。",
+          "muscle": "上身偏斜，低侧手正握话筒，带红光的近黑阴影盖住上臂细节。"
+        }
       },
       {
         "src": "images/kim-hyoyeon/3.jpg",
@@ -281,15 +317,21 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2012-09-01",
-        "caption": "坐姿近照中，深色上衣贴近胸廓，双手轻放在腿上。坐姿限制了对全身分段的判断。",
+        "caption": "坐姿近景中，孝渊穿深色短袖上衣，双手轻放在大腿前。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "条纹衣身随胸廓转折，裸露上臂向肘部逐渐收细。定向舞台灯在皮肤上形成亮斑。",
-        "bust": 3,
+        "formNote": "衣服胸前为条纹拼接，头发垂在两侧。手臂放低，肘部足以分辨。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "胸前条纹拼片和两侧长发遮住胸廓的连续边缘。"
+        },
+        "visible": {
+          "muscle": "双手轻放在腿上，画面右侧裸露上臂到肘部的收放可辨。"
+        }
       }
     ],
     "measurements": [
@@ -389,15 +431,18 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-09-08",
-        "caption": "在电视台外的全身照中，修身牛仔裤从髋部一直延伸至靴口，下身相对略长。外套遮住两侧腰线和部分肩部。",
+        "caption": "电视台外的全身照中，宣美穿修身牛仔裤和低底短靴，正面站立。",
         "vertical": 4,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "皮夹克遮住躯干两侧和双臂，里面的黑色上衣只露出中段。可见全身长度，侧面和肌肤证据有限。",
+        "formNote": "裤料贴合到腿根，双腿近乎伸直并同时落地。皮夹克遮住上身两侧。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "visible": {
+          "vertical": "近正面全身图同时收进头顶、贴身牛仔裤内侧腿根、膝和两只短靴的落脚面。"
+        }
       },
       {
         "src": "images/sunmi/2.jpg",
@@ -407,15 +452,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.ko",
         "date": "2023-05-25",
-        "caption": "韩国高丽大学校庆现场，宣美穿红色短上衣和牛仔短裤。正面可见肩与胯的宽度接近，腰侧收进后向髋部展开。",
+        "caption": "大学校庆舞台上，宣美穿红色上衣和带腰带的牛仔短裤。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "两手在胸前，一侧衣袖遮住下胸缘。裤腰以上可见腹部，但灯光从侧面直射，肌肉与皮肤细节留空。",
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "持麦手在脸侧，另一只前臂横在胸前。一侧裤袋与腰带向外突出。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "一侧肩端在长发和持麦手臂后，短裤口袋与腰带外凸妨碍定位胯宽。",
+          "waistHip": "肚脐附近露出一段腰线，但倾斜的腰带、外翻衣袋和宽裤片遮住上胯。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sunmi_STRANGER_Showcase_2023_standing.png",
@@ -425,17 +474,21 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
         "date": "2023-10-17",
         "src": "images/sunmi/3.jpg",
-        "caption": "《STRANGER》单曲展示会，宣美身穿浅色不对称裙装和短靴，单人全身留影。",
-        "formNote": "能定位躯干、腰部、膝盖和鞋底，腿相对上身略长。不对称裙片与长发遮住一侧上胯，贴身裙身可见腰廓和胸前衣料的过渡。",
+        "caption": "《STRANGER》展示会全身照中，宣美穿不对称浅色裙装与短靴，一腿侧伸。",
+        "formNote": "上身有立体杯形裁片，裙摆一侧长及脚踝。",
         "kind": "公开展示会录像中的实拍画面。",
         "edit": "按共享资源的完整画幅等比保存为 JPEG。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "不对称裙片遮住裆部和一条腿的起点，一条腿又向斜外侧伸。",
+          "bust": "胸前有突出的立体杯形裁片和纵向束身结构，一侧还被头发遮住。"
+        }
       }
     ],
     "measurements": [
@@ -512,17 +565,23 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2015-11-18",
-        "caption": "《桃李花歌》媒体试映会，浅紫色上衣与蕾丝裙显出腰部与上胯，两侧肩端与上胯跨度接近。画面包括头部、膝部和鞋。",
-        "formNote": "衣料贴合胸廓，胸侧至肋缘的过渡可辨。长袖遮住手臂，裙身挡住大部分腿部肌肉。",
+        "caption": "《桃李花歌》试映会全身照中，秀智穿长袖上衣、蕾丝裙与高跟鞋，一手抬至耳边。",
+        "formNote": "衬衣塞进裙腰，下摆有褶皱；裙腰和裙侧另有花边装饰。",
         "dateSource": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A201511180610",
         "kind": "拍摄日期依据韩国经济电视台对浅紫色蕾丝裙试映会的当日报道核对。Commons 文件名所标的 11 月 24 日与当日报道不符。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "及膝裙遮住腿根，高跟鞋抬起足跟，无法定位躯干与腿的分界。",
+          "shoulderHip": "一只手臂抬至脸旁，一侧肩端被手与头发遮住，花边裙亦盖住胯侧。",
+          "waistHip": "上衣的褶皱和蕾丝裙腰装饰遮住从自然腰侧到上胯的转折。",
+          "bust": "上衣在胸前松垂，长发和抬起的前臂挡住两侧的衣料边界。"
+        }
       },
       {
         "src": "images/bae-suzy/2.jpg",
@@ -532,16 +591,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-05-03",
-        "caption": "百想艺术大赏主持现场，白色礼服接近侧面，腰后线与裙身贴合的上臀可辨，腿脚在取景外。",
+        "caption": "主持现场，秀智穿白色露肩礼服，双手在身前握住话筒。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "她直立持麦，胸前线可从前臂间辨认，腰后稍收再转向臀后。两臂弯曲，亮白的舞台光遮去局部皮肤细节。",
-        "bust": 3,
-        "sCurve": 3,
+        "formNote": "近侧手臂从胸前横过。亮白灯光使礼服表面失去细节，腰后有下垂的叠层。",
+        "bust": null,
+        "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "从双人主持照片中裁出裴秀智，保留礼服的胸、腰及上臀侧影。"
+        "edit": "从双人主持照片中裁出裴秀智，保留礼服的胸、腰及上臀侧影。",
+        "exclusions": {
+          "bust": "双手及前臂挡住胸前外缘，亮白衣料过曝。",
+          "sCurve": "持麦前臂挡住胸前，后腰至臀部之间又有礼服垂片，三处轮廓没有连续显露。"
+        }
       },
       {
         "src": "images/bae-suzy/3.jpg",
@@ -551,15 +614,24 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2014-07-26",
-        "caption": "印花短上衣与牛仔裤露出腰线的位置，肩部和髋侧宽度接近，腰到上胯的过渡较柔和。前景横杆挡住一部分裤装。",
+        "caption": "秀智在绿色栏杆后穿印花短上衣与牛仔裤，一手靠近头发。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "吊带上衣勾出胸侧弧线，垂在身旁的上臂从肩下逐渐收窄。光线均匀，可以观察局部肌肤的贴合程度。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "照片从低处拍摄，横杆穿过胯部；画面右侧手臂放低，手指轻搭栏杆。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "shoulderHip": "仰视角度明显，长发挡住肩端，绿色栏杆横过两侧胯部。",
+          "waistHip": "绿色栏杆切断腰侧向胯部延伸的线条。",
+          "bust": "印花上衣有杯形缝线和纵向裁片，且镜头从下方仰拍。"
+        },
+        "visible": {
+          "muscle": "画面右侧手臂放低，手指轻搭栏杆，裸露上臂下段至肘部的外侧可见。",
+          "skin": "自然光下，画面右侧裸露上臂下半段和肘上皮肤清晰。"
+        }
       }
     ],
     "measurements": [
@@ -627,15 +699,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2014-05-31",
-        "caption": "《Just One Step… So Much More》演唱会，牛仔短裤的裤腰和裆位、并拢的膝、脚踝与鞋尖都入镜。",
-        "formNote": "小腿中段向脚踝逐渐收窄，外侧线条连续。花衬衣下摆盖住腰线，双手置于脸旁，舞台暖光限制皮肤观察。",
-        "vertical": 3,
+        "caption": "演唱会全身照里，IU 穿花衬衣和牛仔短裤，在话筒架后并腿站立。",
+        "formNote": "双手抬在脸旁，鞋的前端被话筒架底座挡住。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": null
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "从较高位置俯拍，话筒架横在脚前，鞋跟与实际落脚面难以区分。",
+          "muscle": "双膝并紧、身体前倾，一侧小腿又紧贴立杆，无法确定放松状态。"
+        }
       },
       {
         "src": "images/iu/2.jpg",
@@ -645,16 +721,25 @@
         "license": "CC BY 2.0 kr",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
         "date": "2014-11-13",
-        "caption": "颁奖现场的黑色花裙贴身，两肩与上胯宽度接近，腰际至髋部自然展开。双手轻持奖座。",
+        "caption": "颁奖现场，IU 穿黑色印花连衣裙，双手在身前轻托奖座。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "胸前到两侧平缓收窄。上臂自然垂在体侧，向肘部的过渡清楚；手臂外侧与局部皮肤在正面中性光下贴合。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "裙身自蕾丝腰节下方散开；画面左侧上臂与肘部露出。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "edit": "裁去颁奖人所在的画面右侧，保留李知恩及其奖座。"
+        "edit": "裁去颁奖人所在的画面右侧，保留李知恩及其奖座。",
+        "exclusions": {
+          "shoulderHip": "手臂、长发和话筒架遮住一侧肩胯边缘，裙身也从腰线向外垂开。",
+          "waistHip": "从腰部开始外扩的是裙身，手臂和奖座又挡住两侧上胯。",
+          "bust": "长发遮在胸前两侧，深色印花衣身难以辨认从胸前至肋侧的起伏。"
+        },
+        "visible": {
+          "muscle": "画面左侧上臂放在身旁，前臂仅轻托奖座，肩下至肘上的外缘可分。",
+          "skin": "画面左侧裸露上臂的表面与外缘在明暗适中的区域可见。"
+        }
       },
       {
         "src": "images/iu/3.jpg",
@@ -664,16 +749,22 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2013-10-27",
-        "caption": "黑色针织裙的胸前缘、腰后与上臀外线可辨。画面下沿在大腿中段。",
+        "caption": "近景中，IU 穿贴身黑色针织裙，身体斜向镜头，画面在大腿处截止。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "近侧胳膊落在躯干中段，胸前外缘仍清楚。胸下轻收，腰后弧线再向臀后展开，双腿完整长度在取景外。",
+        "formNote": "近侧手臂屈起。可见前方衣料顺着胸前弧度向下收窄。",
         "bust": 3,
-        "sCurve": 3,
+        "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "从公演横幅照片裁出李知恩的侧面。伴舞的手仍在画面右缘。"
+        "edit": "从公演横幅照片裁出李知恩的侧面。伴舞的手仍在画面右缘。",
+        "exclusions": {
+          "sCurve": "躯干朝向斜前方，近侧手臂盖住后腰，裙身在臀侧起褶，缺少完整侧影。"
+        },
+        "visible": {
+          "bust": "斜前方视角中，黑色针织面料贴合，胸前外缘到下胸方向的过渡可见。"
+        }
       }
     ],
     "measurements": [
@@ -745,15 +836,20 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "date": "2025-03-11",
-        "caption": "西雅图个人演唱会，白衬衣贴着腰侧，腰至条纹短裤上胯的轮廓明显展开，两侧肩端与胯部宽度接近。",
-        "formNote": "黑色内搭和白衬衣敞口显出胸廓的两侧过渡。双肘弯曲，一手叉腰，画面止于大腿。",
+        "caption": "西雅图演唱会，华莎穿白衬衣、黑色内搭和条纹短裤，一手叉腰。",
+        "formNote": "双臂抬起并屈肘，白衬衣在腰部缠绕。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 4,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "抬臂、斜肩加上蓬松的白衬衣袖口，外侧不能代表肩宽。",
+          "waistHip": "白衬衣在腰间缠绕，一只手压在腰胯交界处。",
+          "bust": "内搭和缠绕白衬衣承托上身，衣缘影响胸前外形。"
+        }
       },
       {
         "src": "images/hwasa/2.jpg",
@@ -763,15 +859,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2019-04-27",
-        "caption": "花色吊带上衣贴合胸廓，高腰长裤较宽松。人物稍微转向镜头，取景未到双脚。",
+        "caption": "华莎穿花色吊带上衣和白色长裤，两只手在身前轻持话筒。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "胸前至胸侧的走势连贯，放低的上臂有适度起伏。可见局部皮肤随臂形过渡；髋部被宽裤遮住。",
+        "formNote": "画面右侧上臂放低，花色上衣贴合至胸侧。宽松高腰裤盖住腰胯。",
         "bust": 4,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "bust": "花色上衣平贴，斜前方可辨胸前、胸侧与肋缘的连续轮廓。",
+          "muscle": "画面右侧裸露上臂自然下垂，肩下、上臂外侧到肘部的起伏可辨。",
+          "skin": "画面右侧上臂有连续的中间色调，可分别辨认皮肤表面和外缘。"
+        }
       },
       {
         "src": "images/hwasa/3.jpg",
@@ -781,16 +882,23 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2019-05-16",
-        "caption": "全身侧影里，躯干与双腿衔接均衡，膝部、脚踝和脚掌均入镜。侧身角度压缩了两侧肩、胯的距离。",
-        "vertical": 3,
+        "caption": "演出现场，华莎穿黑色连衣裙与高跟鞋，斜侧身持麦，身后另有表演者。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "画面前方穿黑衣者自然侧立，胸前、肋下和腰后到臀部的轮廓连续。后方浅色衣装与她的臀后线分界清楚。",
+        "formNote": "胸前黑色裙身的前缘完整，后腰与肘部和长发重叠。",
         "bust": 4,
-        "sCurve": 4,
+        "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "收窄演出照片左右两侧，保留前景黑衣华莎的完整侧影和双脚。"
+        "edit": "收窄演出照片左右两侧，保留前景黑衣华莎的完整侧影和双脚。",
+        "exclusions": {
+          "vertical": "连衣裙遮住腿根，双腿前后错开并穿高跟鞋。",
+          "sCurve": "近侧肘和长发挡住后腰，身后的人影紧邻臀后，无法连续追踪三段侧面。"
+        },
+        "visible": {
+          "bust": "贴身黑裙的胸前缘与肋下在斜侧面清楚可辨，持麦手没有挡住这一段前缘。"
+        }
       }
     ],
     "measurements": [
@@ -874,15 +982,21 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2015-08-02",
-        "caption": "演出间隙，绿裙、橙色上衣的涩琪双脚落地，头顶到鞋底完整入镜。肩臂自然垂在身旁。",
-        "vertical": 3,
+        "caption": "演出间隙，涩琪穿橙色上衣、绿色百褶裙与运动鞋，双臂放低。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "小腿的肌腹缓缓收向踝部。橙色上衣面料宽松，图像颗粒影响皮肤细节，百褶裙使胯部外缘无法辨认。",
+        "formNote": "百褶裙向外散开，小腿裸露；舞台远景有颗粒。",
         "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "百褶裙盖住真实腿根，无法从裙腰或裙摆确定腿身分界。"
+        },
+        "visible": {
+          "muscle": "一侧垂直落地的小腿外缘从肌腹向踝部收窄，运动鞋底近平。"
+        }
       },
       {
         "src": "images/seulgi/2.jpg",
@@ -892,15 +1006,22 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-05-20",
-        "caption": "画面左侧能看到腰带以下的髋部逐渐向外展开，另一侧被手袋覆盖。宽领短袖贴合度有限。",
+        "caption": "机场近照里，涩琪穿宽松短袖上衣和牛仔裤，手袋在画面右侧。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "formNote": "右臂自然垂落，明暗交界处可见前臂轻微起伏和皮肤的贴合。宽松上衣和手袋遮挡胸侧与部分胯部。",
+        "waistHip": null,
+        "formNote": "画面左侧的手臂自然垂落，日光下前臂裸露。",
         "bust": null,
         "sCurve": null,
         "muscle": 2,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "waistHip": "上衣在腰带处堆褶，手袋遮住一侧胯缘，只看到部分牛仔裤轮廓。"
+        },
+        "visible": {
+          "muscle": "画面左侧前臂自然垂下，从肘下至腕部的缓和起伏可辨。",
+          "skin": "日光下同一条裸露前臂的表面及其外缘没有被手袋盖住。"
+        }
       },
       {
         "src": "images/seulgi/3.jpg",
@@ -910,16 +1031,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-01-14",
-        "caption": "首尔歌谣大赏现场，牛仔短裤勾出髋部，两侧跨度与肩端接近。敞开的外套和双手遮住腰线。",
+        "caption": "颁奖活动上，涩琪穿宽松的牛仔拼接外套与短裤，双手交叠在身前。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": null,
-        "formNote": "双手交叠在身前，外套遮住胸和腰。活动灯光照亮双腿，局部阴影和皮肤细节有限。",
+        "formNote": "宽外套盖住实际肩端，长发落在肩前。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "从原双人照片裁出右侧的姜涩琪，保留肩、牛仔短裤及双腿。"
+        "edit": "从原双人照片裁出右侧的姜涩琪，保留肩、牛仔短裤及双腿。",
+        "exclusions": {
+          "shoulderHip": "拼接外套在肩头外扩、衣摆落到胯侧，两肩端和实际胯侧宽度不能同时定位。"
+        }
       }
     ],
     "measurements": [
@@ -1006,15 +1130,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "date": "2015-09-06",
-        "caption": "黑色贴身短裙显出腰侧缓缓展开的轮廓，躯干至膝、踝的长度衔接均衡。下沿切去部分脚掌。",
-        "vertical": 3,
+        "caption": "舞台上，俞利穿黑色亮片吊带短裙，屈肘持麦。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "formNote": "黑色吊带上衣的胸侧顺接胸廓。肩臂和大腿的高光细节丢失，正面取景也看不到臀后线。",
-        "bust": 3,
+        "waistHip": null,
+        "formNote": "裙装上身带有支撑裁片，裙摆有流苏；取景下方切去部分鞋脚。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "鞋脚没有拍全，短裙又遮住腿根。",
+          "waistHip": "腰部有收紧的支撑裁片，流苏和裙层盖住真实胯缘。",
+          "bust": "上衣有成形胸杯、硬质亮片和交叉装饰，外形明显受服装支撑。"
+        }
       },
       {
         "src": "images/kwon-yuri/2.jpg",
@@ -1024,15 +1153,24 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
         "date": "2025-03-01",
-        "caption": "露肩白裙勾出双肩和髋侧，肩部与胯部宽度接近，腰部到髋部的曲线连续。裙摆下段未入镜。",
+        "caption": "活动现场，俞利穿白色露肩礼服，一只手挥起，另一侧手臂放低。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 4,
-        "formNote": "白色贴身礼服可辨胸前至两侧的过渡。左臂自然垂落时上臂到肘部线条连续，光照下皮肤贴合。",
-        "bust": 4,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "礼服的胸腰位置有交叠斜向缀饰，画面在裙摆处截止。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 4
+        "skin": 4,
+        "exclusions": {
+          "shoulderHip": "挥手使一侧肩端抬高，另一侧垂臂又紧贴最宽的胯侧。",
+          "waistHip": "多道斜向束身裁片交会在腰身，评估会把衣服的收紧效果计入腰胯。",
+          "bust": "交叉结构从下胸向上承托，胸前轮廓随礼服固定裁片成形。"
+        },
+        "visible": {
+          "muscle": "画面右侧放低的手臂从露出的上臂下段、肘外侧延伸到前臂，自然起伏可辨。",
+          "skin": "画面右侧袖口以下的裸露上臂、肘部及前臂均入镜，局部皮肤表面可辨。"
+        }
       },
       {
         "src": "images/kwon-yuri/3.jpg",
@@ -1042,16 +1180,24 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2024-03-10",
-        "caption": "黑色礼服上身贴合，腰部略收后向画面右边的上胯展开，取景止于大腿上方。",
+        "caption": "活动近景中，俞利穿抹胸黑色礼服，双手轻搭身前。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "formNote": "抹胸边缘以下可见胸前向躯干过渡。轻搭双手时两侧上臂均放松，近侧上臂皮肤随轮廓平顺起伏。",
-        "bust": 3,
+        "waistHip": null,
+        "formNote": "胸口有多层纱边，裙身一侧有薄纱装饰，近侧上臂裸露。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "dateSource": "https://www.afa-academy.com/awards/17th/"
+        "dateSource": "https://www.afa-academy.com/awards/17th/",
+        "exclusions": {
+          "waistHip": "双臂和手覆在两侧胯部，裙褶和外伸的薄纱盖住腰到上胯的连续边缘。",
+          "bust": "抹胸裙的硬挺上缘、横向褶裥和纱片叠在胸前。"
+        },
+        "visible": {
+          "muscle": "近侧上臂从肩峰至肘外侧完整显露，双手轻搭，没有举臂或持重。",
+          "skin": "近侧裸露上臂在柔和明暗中有可辨的表面与轮廓。"
+        }
       }
     ],
     "measurements": [
@@ -1154,16 +1300,20 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "src": "images/park-jihyo/1.jpg",
         "date": "2016-07-31",
-        "caption": "洛杉矶 KCON 红毯合影的右侧局部，穿黑色长袖上衣和短裙者为志效。头顶至鞋底完整，膝部位置清楚。",
-        "formNote": "双腿直立，近侧小腿的肌腹轻微隆起，向脚踝收窄。上衣遮住腰线，一侧肩胯与同伴相邻，舞台光和颗粒限制皮肤细节。",
+        "caption": "KCON 红毯合影的局部，志效穿黑色短裙和细高跟鞋，手臂在身前抬起。",
+        "formNote": "取景保留头顶和鞋，但同伴和黑色衣料贴近身体一侧。",
         "edit": "从原合影裁出志效所在的右侧，未调整身体形状。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": null
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "直筒短裙盖住腿根，高跟鞋抬高足跟；头脚虽入镜，腿身分界仍不可辨。",
+          "muscle": "小腿承担高跟鞋踮起的站姿，图像颗粒也影响局部肌肉外形判读。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:171030_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_LIKEY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_%EC%A7%80%ED%9A%A8_(2).jpg",
@@ -1173,15 +1323,18 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "src": "images/park-jihyo/2.jpg",
         "date": "2017-10-30",
-        "caption": "《Likey》发布活动，红色针织短上衣贴近上身，衣料从胸前收向胸侧、肋下。双手放在身前。",
-        "formNote": "胸侧与上身轮廓的过渡连贯。腰部的一侧被手遮住，百褶裙下摆向外展开，不能沿裙摆判断髋部宽度。",
+        "caption": "《Likey》发布活动，志效穿系带的红色上衣和黑色百褶裙，双手在身前合拢。",
+        "formNote": "胸前的系带将两侧布料向中央聚拢，内搭和长发也在上缘。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 4,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "中央系带拉紧面料并形成明显褶裥，观察到的胸前起伏受衣物牵拉影响。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Jihyo_(55044093797).jpg",
@@ -1191,15 +1344,18 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "src": "images/park-jihyo/3.jpg",
         "date": "2026-01-13",
-        "caption": "西雅图巡演实拍。短上衣与低腰短裤之间露出两侧腰线，髋部上缘可辨。",
-        "formNote": "腰线在肋下向内收，再向髋侧展开。演出时一手持麦、另一臂侧举，肩高与站姿随动作改变。前胸长饰片和舞台灯限制其他观察。",
+        "caption": "西雅图巡演现场，志效一手持麦，另一只手臂伸向外侧。",
+        "formNote": "腰间的宽腰带斜搭，一侧裆腿附近另有长饰物。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "waistHip": "侧举手臂带动躯干和腰侧，宽腰带斜跨上胯，实际静立时的腰胯衔接无法看清。"
+        }
       }
     ],
     "measurements": [
@@ -1252,16 +1408,19 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "date": "2019-05-16",
-        "caption": "仁川机场出发，白色上衣、黑色长裤与平底鞋完整入镜。可沿裤腰、裆位和鞋面辨认躯干与腿部的长度关系。",
-        "formNote": "披发与上衣遮住肩和胸，红色手袋挡住一侧腰胯。宽裤和长袖也遮住了可用来观察肌肉及皮肤的部位。",
+        "caption": "仁川机场，金智秀穿白色上衣、宽腿长裤与运动鞋，手袋在身前。",
+        "formNote": "她向前迈步，宽松裤管自腰部垂落。",
         "edit": "从机场公共区域的原图裁出金智秀与双脚，去除左侧路人。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "红色手袋和垂坠的宽裤遮住实际腿根，一只脚还在迈步。"
+        }
       },
       {
         "src": "images/jisoo/2.jpg",
@@ -1271,15 +1430,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-05-14",
-        "caption": "正面照中，肩端与胯部的横向跨度接近。腰侧与上胯之间的宽度变化较小，轮廓较为平直。",
+        "caption": "金智秀穿花色宽袖衬衣和黑色贴身短裤，抬手扶在头侧。",
         "vertical": null,
-        "shoulderHip": 4,
-        "waistHip": 2,
-        "formNote": "花衬衫遮住胸廓，腰部以上接近正面。较直的一侧大腿可见从中段向膝上收窄的起伏，紫光影响皮肤细节。",
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "短裤上缘可见，上衣在腰头堆褶；画面下沿截在大腿处。",
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": null
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "花色宽袖和抬起的手臂遮住肩端，两肩的真实宽度不可比较。",
+          "waistHip": "衬衣在腰带处堆起，实际腰侧到短裤上缘之间被盖住。",
+          "muscle": "画面只保留大腿的一段，膝部不在取景内，紫色灯光下缺少可辨的肌腹过渡。"
+        }
       },
       {
         "src": "images/jisoo/3.jpg",
@@ -1289,15 +1453,22 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2019-08-19",
-        "caption": "绿色抹胸连衣裙和腰带入镜，金智秀在活动现场正面站立，双臂自然放低。",
+        "caption": "活动近景中，金智秀穿绿色抹胸连衣裙和宽腰带，双臂自然放低。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "可见胸廓与抹胸上缘的过渡，近侧上臂向肘部平缓收窄。局部皮肤随臂形贴合，裙身与宽腰带遮住胯部。",
-        "bust": 3,
+        "formNote": "裙装胸前有叠层和硬挺的上缘，一侧头发盖住胸口；裸露上臂与肘部清楚。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "bust": "抹胸衣身的硬挺上缘和叠层在胸前定形，长发另遮住一侧。"
+        },
+        "visible": {
+          "muscle": "放低的裸露上臂从肩下平顺延伸至肘部，双手没有持物。",
+          "skin": "近景中裸露上臂与肘部的表面、两侧边缘均可辨认。"
+        }
       }
     ],
     "measurements": [
@@ -1366,15 +1537,23 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-10-07",
-        "caption": "黑裙的斜边露出膝部与脚踝，躯干和腿部衔接较均衡。裙摆放量，髋侧轮廓难以辨认。",
-        "vertical": 3,
+        "caption": "红毯全身照中，金泰梨穿单肩黑裙与细跟凉鞋，一只手挥起。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "黑色无袖裙勾出一侧胸廓；垂在身旁的手臂从肩下逐渐收向肘部，外侧肌肤贴合。",
-        "bust": 3,
+        "formNote": "裙摆斜落在腿前，放低的一侧手臂在深色裙身旁显露。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": null,
+        "exclusions": {
+          "vertical": "宽幅长裙盖住腿根和一侧膝踝，细高跟鞋抬高足跟。",
+          "bust": "长发盖在胸前，单肩裙垂落的衣料使胸侧与肋缘分界不清。",
+          "skin": "全身取景里上臂所占画幅很小，亮处的皮肤表面层次分辨不清。"
+        },
+        "visible": {
+          "muscle": "放低的一侧上臂至肘部无遮挡，手指自然垂下，臂外侧轮廓可辨。"
+        }
       },
       {
         "src": "images/kim-tae-ri/2.jpg",
@@ -1384,15 +1563,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-07-27",
-        "caption": "白色上衣与长裤的接缝勾出腰际，两侧向上胯缓缓展开。两肩略宽于胯部，照片止于大腿上段。",
+        "caption": "金泰梨穿荷叶袖白色衬衫和浅色长裤，正面站立。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "宽松长袖白衬衫在胸前垂坠，也遮住肩臂，腰头形成的收束无法说明胸腹侧面。",
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "宽松衣袖自然垂下，裤子是高腰剪裁，镜头收至大腿上段。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "肩头的荷叶装饰超出实际肩端，宽袖与宽裤线条妨碍比较肩胯跨度。",
+          "waistHip": "蓬松衬衫在高腰裤头折入，裤身从腰以下垂开，遮住自然腰侧到上胯的交界。"
+        }
       },
       {
         "src": "images/kim-tae-ri/3.jpg",
@@ -1402,15 +1585,18 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-11-25",
-        "caption": "青龙电影奖领奖现场，象牙色长袖礼服的上身贴合至腰，两手所持奖座挡住腰部中段，长裙遮住髋腿。",
-        "formNote": "胸侧在贴身蕾丝下向肋缘平缓收窄。双臂屈肘领奖，衣袖及舞台光线遮去裸露部位的细节。",
+        "caption": "青龙电影奖领奖现场，金泰梨穿象牙色蕾丝礼服，双手轻托奖座。",
+        "formNote": "胸前有蕾丝花纹与衣襟，奖座和话筒位于正前方。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "奖座、话筒和长发挡住胸前和一侧，宽松蕾丝衣身也未连续贴出轮廓。"
+        }
       }
     ],
     "measurements": [
@@ -1471,15 +1657,20 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "src": "images/uee/1.jpg",
         "date": "2011-12-06",
-        "caption": "颁奖现场，短前摆让头、膝与鞋底同时可见，身体略偏向画面一侧，双手轻托奖座。",
-        "formNote": "裸露小腿的肌腹向踝部逐渐收窄，皮肤顺着小腿轮廓贴合。羽饰和奖座挡住胸腰交界，一长一短的裙摆遮住上胯。",
-        "vertical": 3,
+        "caption": "颁奖现场，Uie 穿羽饰白裙与带踝带的鞋，双手托着奖座。",
+        "formNote": "裙子的长后摆拖地，前摆较短，两腿靠拢。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "羽饰裙盖住实际腿根，两腿前后错开，鞋面装饰遮住足部参照位置。",
+          "muscle": "两腿靠拢且前后错开，踝部抬高，难以判断小腿放松时的起伏。",
+          "skin": "全身远景的焦点偏软，裸露小腿受较强正面光照，皮肤表面缺少足够细节。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:101217_%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C_%ED%94%84%EB%A6%AC%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%95%A0%ED%94%84%ED%84%B0%EC%8A%A4%EC%BF%A8_06.jpg",
@@ -1489,15 +1680,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "src": "images/uee/2.jpg",
         "date": "2010-12-17",
-        "caption": "圣诞活动实拍，白色上装和贴身短裤使肩部与胯侧的横向距离、腰向髋侧的过渡可辨认。",
-        "formNote": "腰与短裤上缘间的收放较缓，双肩与髋侧宽度接近。胸前有手、话筒及装饰，蓝色和粉色的舞台灯影响肢体表面细节。",
+        "caption": "圣诞活动现场，Uie 穿饰有金属肩章的浅色上衣和黑色亮面短裤。",
+        "formNote": "双手在身前，上衣下摆与短裤腰头有重叠，舞台灯呈蓝粉色。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "突出的方形肩章替代了肩端的边缘，上身又略有侧转。",
+          "waistHip": "上衣下缘盖住腰侧，一侧手臂横过腰胯，下方为反光短裤。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:130629_%EC%9C%A0%EC%9D%B4_02.jpg",
@@ -1507,15 +1702,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "src": "images/uee/3.jpg",
         "date": "2013-06-29",
-        "caption": "签名会坐姿近景。放在桌面的一侧前臂在柔和室内光下可见，衣袖和桌面遮住躯干下半段。",
-        "formNote": "前臂肌肉平缓收向腕部，皮肤随轮廓贴合。坐姿和取景不足以连接胸、腰、臀三段。",
+        "caption": "签名会近景，Uie 坐在桌后，一侧肘与前臂由桌面承托。",
+        "formNote": "画面右侧露出上臂至肘部，桌面盖住躯干下半段。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "muscle": "肘部由桌面托住，裸露上臂外侧从肩下至肘上可辨。",
+          "skin": "裸露上臂与肘上在近距离柔和光线下能看清表面，观察范围止于手臂。"
+        }
       }
     ],
     "measurements": [
@@ -1580,16 +1779,22 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
         "date": "2022-12-01",
-        "caption": "伦敦演出现场，粉色短上衣与黑色短裤之间的腰线、肩端和上胯可见。双腿到靴口入镜，鞋底在取景外。",
+        "caption": "伦敦演出现场，Lisa 穿粉色短上衣和黑色短裤，躯干斜向镜头。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "短上衣的胸侧随胸廓平缓过渡。停下说话时，一侧大腿自然伸直，可见从大腿中段向膝部的过渡。远景及舞台打光限制皮肤观察。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "上衣带有立体杯形结构，中间有宽黑色腰封，舞台远景带有明显颗粒。",
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": null,
-        "edit": "从 BLACKPINK 伦敦演出合照裁出最左方的 Lisa，保留头部至靴口。"
+        "edit": "从 BLACKPINK 伦敦演出合照裁出最左方的 Lisa，保留头部至靴口。",
+        "exclusions": {
+          "shoulderHip": "斜向镜头，一只肩端与远侧胯缘被压缩，无法比较双侧实际宽度。",
+          "waistHip": "宽腰封及反光腰带盖住腰侧至上胯的连续转折。",
+          "bust": "立体杯形和胸前的黑色束带定形，衣装主导眼前的外缘。",
+          "muscle": "远处舞台照的图像颗粒明显，双膝略弯，腿部明暗不足以辨认放松肌肉走向。"
+        }
       },
       {
         "src": "images/lisa/2.jpg",
@@ -1599,15 +1804,18 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-11-19",
-        "caption": "Lisa 穿红色上衣、黑色百褶裙站在舞台上，衣袖与装饰层叠在身体两侧。",
+        "caption": "舞台上，Lisa 穿红色上衣、黑色百褶裙，衣袖有装饰叠层。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "红色上衣中央随胸廓形成轻微弧度。位置接近正面，百褶裙遮住臀后，偏蓝舞台光及图像颗粒影响皮肤细节。",
-        "bust": 3,
+        "formNote": "上衣面料在前胸起褶，头发盖住一侧，舞台光偏蓝。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "衣料在胸前鼓起和打褶，头发遮住一侧，轮廓不能与衣料区分。"
+        }
       },
       {
         "src": "images/lisa/3.jpg",
@@ -1617,15 +1825,18 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "date": "2025",
-        "caption": "釜山红毯的全身侧影中，腰际、迈出的一条腿和双脚均可辨认，腿部相对略长。侧面视角不宜对照肩胯宽度。",
-        "vertical": 4,
+        "caption": "釜山红毯的侧面全身照里，Lisa 正向前迈步，长裙上缀满花饰。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "行走时上身接近侧面。礼服胸前有立体饰片，臀后被多层花饰遮住，无法连接胸、腰及臀后三段。",
+        "formNote": "一条腿前伸，层叠的裙片与花饰盖住腰臀与腿部交接处。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "正在大步行走并穿高跟鞋，层叠花饰裙遮住腿根。"
+        }
       }
     ],
     "measurements": [
@@ -1702,15 +1913,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "date": "2015-08-29",
-        "caption": "印花短裙的全身照中，腰际、双膝和一侧脚掌可见，下身相对略长。向外展开的裙摆遮住胯部。",
-        "vertical": 3,
+        "caption": "舞台全身照中，颂乐穿印花短裙与高跟鞋，一手持麦。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "无袖裙上身靠近胸廓；一侧小腿在肌腹处略向外，又收向踝部。聚光灯下裸露部位的表面细节有限。",
-        "bust": 3,
+        "formNote": "双膝相错，一侧足部被前景物体遮挡，裙子从腰际向外散开。",
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": null
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "蓬裙遮住腿根，一只脚被前景挡住，双腿交错并穿高跟鞋。",
+          "bust": "长发、屈肘持麦的前臂和印花衣料盖住胸前至肋侧的轮廓。",
+          "muscle": "穿高跟鞋、双腿交错并屈膝，无法区分自然放松的小腿与承重轮廓。"
+        }
       },
       {
         "src": "images/solar/2.jpg",
@@ -1720,15 +1936,24 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2024-04-13",
-        "caption": "直立正面照中，贴身黑上衣与长裤勾出腰际和双侧髋部，肩部与胯部宽度接近。",
+        "caption": "户外近景中，颂乐穿黑色短袖与长裤，双手轻搭在身前。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "formNote": "贴身面料随胸廓起伏。双手轻搭时前臂线条自然收向腕部，户外散射光下的皮肤贴合可见。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "formNote": "前臂在均匀自然光下清晰可见，手臂横过腰和上胯的一部分。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "shoulderHip": "双臂贴在身侧、交叠于胯前，远侧胯缘和一侧肩端都无法定位。",
+          "waistHip": "交叠的前臂挡住腰侧转向胯部的部分边缘。",
+          "bust": "黑色短袖在胸下形成松褶，头发和手臂遮住两侧，边缘难以分开。"
+        },
+        "visible": {
+          "muscle": "双手松搭，裸露前臂的肘下起伏和向腕部收窄的外缘可见。",
+          "skin": "柔和自然光下，裸露前臂表面与外缘均分明。"
+        }
       },
       {
         "src": "images/solar/3.jpg",
@@ -1738,15 +1963,18 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-11-28",
-        "caption": "短牛仔外套露出白色贴身上衣，裤腰和臀后边缘在画面中可见。",
+        "caption": "颂乐穿短牛仔外套与白色上衣，麦克风垂在身侧，身体后仰。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "白色上衣勾出胸前至肋下的弧度。上身后仰且胯部前移，不能据此判断自然站立时的侧面曲线。袖口一直盖到腕部。",
-        "bust": 3,
+        "formNote": "胸前仅显露一部分白色衣料；外套遮住侧边。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "后仰改变了胸前投影，牛仔外套遮住胸侧到肋部的过渡。"
+        }
       }
     ],
     "measurements": [
@@ -1820,15 +2048,18 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "date": "2010-12-09",
-        "caption": "红毯全身照里，短裙下方能看清膝、踝与脚掌，下身与上身衔接大致均衡。豹纹外套覆盖了肩部和髋侧。",
-        "vertical": 3,
+        "caption": "红毯全身照中，宝儿穿长款豹纹外套和黑色短裙，正抬手前行。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "formNote": "印花外套挡住躯干两侧，裙摆和交错的步姿遮住臀腿衔接。红毯灯光在小腿投下较硬的阴影。",
+        "formNote": "外套从肩盖到膝部附近，两腿在迈步时交叠。",
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "长外套与裙摆挡住实际腿根，两条腿交错迈步，拍摄角度向下。"
+        }
       },
       {
         "src": "images/boa/2.jpg",
@@ -1838,16 +2069,21 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "date": "2013-03-21",
-        "caption": "活动现场的绿色外套较贴肩，双肩与黑色短裤的胯部宽度相近。外套盖过裤腰，腰侧的线条被遮住。",
+        "caption": "活动现场，宝儿穿绿色夹克与黑色短裤，双臂放低。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": null,
-        "formNote": "绿色夹克袖口下两侧前臂在放松时向下收窄，腕上肌肉起伏较轻，皮肤沿外缘贴合；夹克敞口遮住胸侧。",
+        "formNote": "原图宽 271 像素，夹克袖口以下露出的前臂在画面中很窄。",
         "bust": null,
         "sCurve": null,
-        "muscle": 2,
-        "skin": 3,
-        "edit": "收窄活动照片左右两侧，减少背景海报所占面积。"
+        "muscle": null,
+        "skin": null,
+        "edit": "收窄活动照片左右两侧，减少背景海报所占面积。",
+        "exclusions": {
+          "shoulderHip": "夹克盖住肩端与一侧上胯，身体也斜向镜头。",
+          "muscle": "露出的前臂在小幅原图中很窄，无法区分肌腹起伏和衣袖投影。",
+          "skin": "原图宽 271 像素，前臂只占极小区域，压缩和颗粒妨碍辨认表面。"
+        }
       },
       {
         "src": "images/boa/3.jpg",
@@ -1857,15 +2093,19 @@
         "license": "CC BY 2.0 kr",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
         "date": "2012-08-18",
-        "caption": "黑色上衣贴近躯干，浅色低腰下装露出上胯。画面右侧的腰际轻收，再向裤侧平缓展开。",
+        "caption": "舞台照中，宝儿穿黑色上衣和有印花的浅色下装，手腕在腰前交叠。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "formNote": "胸前面料随胸廓转折，腰封收束可辨。长袖遮住两臂，手腕在腰前交叠。",
-        "bust": 3,
+        "waistHip": null,
+        "formNote": "大块配饰与多层面料叠在胸前，腰带横过下装上缘。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "waistHip": "黑色上衣与手袖盖住腰侧，腰带和印花裙布遮住实际胯缘。",
+          "bust": "长发、颈饰和胸前相叠的衣片遮住从胸廓至肋侧的连续边缘。"
+        }
       }
     ],
     "measurements": [

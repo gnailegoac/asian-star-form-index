@@ -19,15 +19,23 @@
         "title": "Deepika Padukone promotes 'Cocktail' on DLF IPL's Extraaa Innings (2).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/deepika-padukone/1.jpg",
-        "caption": "白色短裤给出了大腿起点，前腿从胯下到踝部略长于上身。两肩较胯部稍宽，宽松背心盖住腰侧。",
-        "vertical": 4,
-        "shoulderHip": 3,
+        "caption": "白色短裤与平底凉鞋的活动照，双腿交叠，一侧脚跟抬起。",
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "背心下摆垂离身体，正面无法追踪胸部向躯干的过渡。垂手一侧的上臂从肩头到肘部缓慢收细，皮肤顺着外缘贴合。"
+        "formNote": "宽松上衣垂到短裤上缘。较近的一条腿看似修长，另一腿的膝、踝位置和承重方式却不同。",
+        "exclusions": {
+          "vertical": "双腿交叉，一侧屈膝抬脚，左右胯位和落脚面不在同一自然站姿。",
+          "shoulderHip": "宽松背心遮住一侧上胯，另一侧叉腰的手掌与上胯外缘相叠。"
+        },
+        "visible": {
+          "muscle": "画面左侧上臂自然下垂，从肩下至肘上有轻微起伏。",
+          "skin": "同侧裸露上臂受光均匀，中段皮肤沿臂缘的状态清楚。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Deepika_Padukone_at_3rd_Annual_Academy_Museum_Gala.jpg",
@@ -37,15 +45,23 @@
         "date": "2023",
         "title": "Deepika Padukone at 3rd Annual Academy Museum Gala.jpg",
         "src": "images/deepika-padukone/2.jpg",
-        "caption": "双肩与胯部的横向宽度接近，腰部两侧适度内收，再向胯部渐渐展开。画面在大腿处截断。",
+        "caption": "深蓝色单肩礼服的正面照，画面止于大腿。",
         "vertical": null,
         "shoulderHip": 4,
-        "waistHip": 4,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 4,
-        "formNote": "双臂放下时，肩下至肘上有轻缓的起伏，皮肤贴合上臂前后缘。礼服上身有固定胸线，正面镜头也未呈现侧面三段。"
+        "formNote": "双臂放下，肩部与裙身贴合处可辨；腰际有固定接缝和纵向裁片。",
+        "exclusions": {
+          "waistHip": "礼服在腰际有固定接缝，纵向裁片收紧腰侧，难以分开人体与衣身塑出的内收。"
+        },
+        "visible": {
+          "shoulderHip": "双肩近正对镜头；贴合的裙身在两侧上胯处贴近身体，两侧边界均可辨。",
+          "muscle": "两臂放下，肩头到肘上的肌肉起伏在侧光中清楚。",
+          "skin": "裸露上臂边缘和受光过渡清楚，双手自然垂下。"
+        }
       },
       {
         "src": "images/deepika-padukone/3.jpg",
@@ -56,16 +72,20 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2023-10-21",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "caption": "卡尔街区车旁的侧身全身照。腰线以上比腰下至脚踝短，红裙贴着侧后腰与胯部，侧面透视不适合比较肩胯横宽。",
-        "bust": 3,
+        "caption": "红色长袖裙和高跟鞋的车旁侧身照，一只手扶着车门。",
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "车旁侧身时，近侧胸廓的弧线可辨。双脚前后错开，手扶车门，无法确认已自然站定；长袖与裙身盖住大部分四肢。",
-        "edit": "经原许可裁去画面两侧的随行者，保留迪皮卡从头到鞋的身影。"
+        "formNote": "后脚跟抬高，腿根被长裙覆盖；近侧手臂横在下胸前。",
+        "edit": "经原许可裁去画面两侧的随行者，保留迪皮卡从头到鞋的身影。",
+        "exclusions": {
+          "vertical": "长裙盖住真实腿根，两脚前后错开，高跟鞋抬高脚跟。",
+          "bust": "侧向抬起的前臂横过下胸至肋侧的衔接处，无法确认完整外缘。"
+        }
       }
     ],
     "measurements": [
@@ -136,15 +156,22 @@
         "title": "Alia Bhatt at first look & trailer launch of Wedding Pullav (01).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/alia-bhatt/1.jpg",
-        "caption": "贴身牛仔裤显出胯下、膝和踝部，下身略长于上身。马甲两侧垂到大腿，仅能看到腰腹中央，实际腰宽和胯宽不能确认。",
-        "vertical": 4,
+        "caption": "蓝色上衣配敞开马甲和牛仔裤的宣传照，双脚穿高跟鞋。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "背心外还有敞开的马甲，胸廓两侧被分割。放在身侧的一臂肩下略圆，向肘部渐细，皮肤和这段轮廓大致贴合。"
+        "formNote": "一手叉腰，另一臂下垂；马甲盖住腰胯一侧。",
+        "exclusions": {
+          "vertical": "双脚穿高跟鞋且一膝弯曲，长马甲下摆挡在胯旁，难以按正常站姿定位胯腿交界。"
+        },
+        "visible": {
+          "muscle": "画面左侧裸露上臂放下，肩下到肘部的肌肉过渡可见。",
+          "skin": "下垂一侧的上臂皮肤在灯光下仍可分辨边界和明暗过渡。"
+        }
       },
       {
         "src": "images/alia-bhatt/2.jpg",
@@ -155,15 +182,25 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2019-02-06",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "《Gully Boy》宣传活动的庭院全身照中，腰位到踝略长于上身，肩胯宽度接近。连衣裙腰部收束，腰下向两侧平缓展开。",
-        "bust": 3,
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "caption": "《Gully Boy》宣传活动的庭院全身照，腰间系带，裙身前方开衩。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 4,
-        "formNote": "无袖上衣的一侧贴近胸廓，向腰部过渡平缓。垂手一侧肩下至肘上有轻微起伏，散射光下上臂皮肤贴合外缘。"
+        "formNote": "腰际的结和从裙腰垂下的布片改变前身形状；未叉腰的一臂自然垂下。",
+        "exclusions": {
+          "vertical": "长裙的前襟和开衩只露出部分小腿及鞋子，真实腿根完全被盖住。",
+          "shoulderHip": "裙腰以下的布片从两侧放开，不能据此定位两侧最宽的上胯。",
+          "waistHip": "腰前系结及斜向交叠的裙片遮住腰侧到上胯的过渡。",
+          "bust": "宽肩带连衣裙前胸有斜褶和宽松余量，无法分出胸廓两侧的实际轮廓。"
+        },
+        "visible": {
+          "muscle": "画面右侧上臂放松下垂，肩头至肘上的轮廓可辨。",
+          "skin": "庭院散射光下，垂臂一侧的上臂皮肤与边缘贴合处清楚。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Alia_Bhatt_at_grace_the_GQ_Men_of_the_Year_Awards_2023.jpg",
@@ -174,15 +211,21 @@
         "title": "Alia Bhatt at grace the GQ Men of the Year Awards 2023.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/alia-bhatt/3.jpg",
-        "caption": "腿根、膝和踝部可辨，下身略长；鞋底较厚，长度判断只参考到脚踝的位置。肩端稍宽于胯部，直筒短裙挡住腰侧。",
-        "vertical": 3,
-        "shoulderHip": 3,
+        "caption": "酒红色无袖短装的发布活动全身照，她双手相合，穿厚底鞋站在红色背板前。",
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": null,
-        "formNote": "上胸与侧胸在深色上衣中呈平缓过渡。相对放松的一腿，从大腿前侧到膝上有轻微起伏；红色会场灯使局部皮肤明暗失真。"
+        "formNote": "前襟垂至大腿，两脚错开，厚底鞋明显垫高足部。",
+        "exclusions": {
+          "vertical": "直垂的前襟遮住腿根，厚底鞋也改变自然落脚高度。",
+          "shoulderHip": "下摆离开实际胯部，两侧外缘是短装的裁片。",
+          "bust": "深色上身的直裁衣片遮住胸侧，胸廓到肋侧的贴合关系不清。",
+          "muscle": "两手在身前相扣，一膝前送、另一腿承重，原先参考的大腿处于支撑姿势。"
+        }
       }
     ],
     "measurements": [
@@ -244,17 +287,22 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2022",
-        "caption": "开衩露出前腿和脚部，下身视觉上稍长；肩端与胯部外缘宽度接近。双手和深色裙身挡住腰侧过渡。",
+        "caption": "黑色露肩开衩长裙的活动照，双手在身前相合。",
         "title": "Tamannaah Bhatia grace the Hindustan Times India Most Stylish Awards 2022.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
-        "vertical": 3,
-        "shoulderHip": 3,
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "上胸与两侧胸廓之间有渐变的弧度。双手在身前相合，单腿又从裙衩中迈出，缺少足够放松且光照均匀的肢体。"
+        "formNote": "黑色裙身与后方暗处相接，前腿从开衩迈出。",
+        "exclusions": {
+          "vertical": "前腿从裙衩伸出，真实腿根被长裙盖住，高跟鞋另改变落脚高度。",
+          "shoulderHip": "深色裙身在旁侧与背景相接，胯围下有外展裙料，左右胯缘不清。",
+          "bust": "礼服上身有固定形状的心形领口和支撑裁片，实际胸廓外缘被遮住。"
+        }
       },
       {
         "src": "images/tamannaah-bhatia/2.jpg",
@@ -266,14 +314,23 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2013",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "caption": "《Himmatwala》预告片发布会上，她穿着无袖短裙。正面双肩与胯宽大致接近，腰两侧稍收后平缓展开，镜头未到膝部。",
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "caption": "《Himmatwala》预告发布会，米色无袖短裙两侧带有口袋。",
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "无袖短裙沿着上胸向肋侧渐收。身侧的上臂在肩下略有起伏、近肘部渐细，皮肤贴合较均匀；正面未显示臀后。"
+        "formNote": "裙身较厚，口袋撑起胯旁；双臂下垂的部分清楚。",
+        "exclusions": {
+          "shoulderHip": "织纹短裙和两侧袋口在上胯处留有余量，只能辨认裙宽。",
+          "waistHip": "袋口向外撑开，腰部以下的实际收展被厚织物遮住。",
+          "bust": "织纹直身裙的前片垂过胸廓，难以分清胸部到肋侧的过渡。"
+        },
+        "visible": {
+          "muscle": "自然下垂的画面右臂可见从肩下到肘上平缓起伏。",
+          "skin": "裸露的上臂在原图中清晰，手肘以上的皮肤边缘和明暗过渡可辨。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Tamannaah_Bhatia_at_59th_Idea_Filmfare_Awards_2013_Pre-Awards_party.jpg",
@@ -284,15 +341,23 @@
         "title": "Tamannaah Bhatia at 59th Idea Filmfare Awards 2013 Pre-Awards party.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/tamannaah-bhatia/3.jpg",
-        "caption": "能辨出腰部和小腿、踝部，上下身衔接较均衡。裙身从腰下向外散开，实际胯宽及腰胯曲线缺少可靠依据。",
-        "vertical": 3,
+        "caption": "蓝、橙、白拼色连衣裙的活动照，她一手叉腰，另一臂放下。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "上胸外缘随躯干下行，接到肋侧时没有明显突折。垂在身侧的手臂从肩到肘有柔和弧度，皮肤随上臂线条贴合。"
+        "formNote": "裙摆从腰下放开，覆盖上胯和大腿；拼接布片盖过胸前。",
+        "exclusions": {
+          "vertical": "宽裙摆盖住胯和腿根，裙下仅有小腿、踝和高跟鞋可见。",
+          "bust": "胸前由整块浅色布及深色拼条覆盖，局部边界随拼接线改变，难以辨认实际轮廓。"
+        },
+        "visible": {
+          "muscle": "画面左臂放下，肩头至肘上均可见，肌腹外形连续。",
+          "skin": "同侧上臂裸露，皮肤与外侧轮廓贴合处清楚可见。"
+        }
       }
     ],
     "measurements": [],
@@ -352,15 +417,20 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "date": "2015-03-26",
-        "caption": "腿根、膝和脚踝均在画面中，躯干与双腿的长度看起来较为均衡。身体略侧转，难以正面比较肩和胯。",
-        "vertical": 3,
+        "caption": "舞台上的持麦侧前照，穿带饰片的上衣、长裤和短靴。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": null,
-        "formNote": "上衣侧前方勾出胸部与肋侧的平缓过渡。向下放的一臂从肩到肘有适度起伏；有色舞台光落在肩臂上，腰后被上衣下摆盖住。"
+        "formNote": "双膝弯曲，一臂向侧后方伸出，舞台光落在上臂上。",
+        "exclusions": {
+          "vertical": "双腿屈膝、躯干后仰，上衣下摆盖住裤裆上缘，短靴遮住落脚姿态。",
+          "bust": "密集饰片覆盖胸前，上衣侧面另有拼接，不能分清衣料和胸廓的外形。",
+          "muscle": "持麦以外的手臂向侧后方伸展并固定手腕，肩臂发力。"
+        }
       },
       {
         "src": "images/sunidhi-chauhan/2.jpg",
@@ -371,15 +441,18 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2012-05-30",
         "authorUrl": "https://www.bollywoodhungama.com/more/photos/view/stills/parties/id/1443713",
-        "caption": "正面能看清两侧肩端，露在外套下方的上腿外缘和肩部跨度大致相近。上衣遮住腰侧，照片止于膝部。",
+        "caption": "蓝色舞台灯下双手持麦的正面照，外罩宽松薄衫。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "外层薄衫及宽下摆遮住胸廓和腰侧，双手将话筒举在胸前。灯光偏蓝，近肘与上臂都被衣袖盖住。"
+        "formNote": "外层薄衫的下摆张开至胯部，画面止于膝上。",
+        "exclusions": {
+          "shoulderHip": "宽松外套和内搭均盖过胯缘，下方露出的腿侧不足以定位胯的最大宽度。"
+        }
       },
       {
         "title": "Sunidhi Chauhan performing in Delhi.jpg",
@@ -389,15 +462,18 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "src": "images/sunidhi-chauhan/3.jpg",
-        "caption": "2024 年德里 I AM HOME 巡演，她穿亮片连身舞台服，独自居于画面中央。",
-        "formNote": "贴身衣料使肋下至胯侧收展可见，长发遮住部分胸廓；身体前倾、抓握话筒，且舞台光线较强。",
+        "caption": "2024 年德里 I AM HOME 巡演，她穿亮片舞台服，手持话筒向前俯身。",
+        "formNote": "躯干前屈而且侧转，舞台服两侧和腰际出现折叠。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "waistHip": "前屈和转体使一侧腰线压缩，亮片衣折盖过上胯的连续边缘。"
+        }
       }
     ],
     "measurements": [],
@@ -450,15 +526,25 @@
         "title": "Samantha Ruth Prabhu spotted at Krome studio in Bandra.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/samantha-ruth-prabhu/1.jpg",
-        "caption": "她在班德拉摄影棚外正面站立，肩、腰和裤侧线均可定位，牛仔裤遮住了臀腿交界。",
-        "formNote": "针织上衣贴合胸廓，垂下的上臂从肩头向肘部逐渐收细，外侧皮肤顺着轮廓。没有自然侧面。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
+        "caption": "她在班德拉摄影棚外站立，穿黑色无袖针织上衣和高腰宽腿牛仔裤。",
+        "formNote": "牛仔裤在腰头以下留有余量，裤腿垂到鞋面；针织上衣与垂下的上臂清楚。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "vertical": "高腰宽腿裤覆盖腿根，竖向裤面垂到鞋面，不能按裤裆推定上下身分界。",
+          "shoulderHip": "较松的牛仔裤在两侧胯部形成褶皱，露出的是裤侧轮廓。",
+          "waistHip": "高腰腰头遮住腰侧过渡，胯部的牛仔面料向外留有余量。"
+        },
+        "visible": {
+          "bust": "薄针织上衣贴近胸廓，可辨胸前至近侧肋缘的连续过渡。",
+          "muscle": "垂下的近侧上臂裸露，肩头到肘上有连续起伏。",
+          "skin": "日光下的近侧上臂清楚，皮肤与外轮廓的贴合可辨。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Samantha_Ruth_Prabhu_attends_Critics_Choice_Awards_2022_(3).jpg",
@@ -469,15 +555,22 @@
         "title": "Samantha Ruth Prabhu attends Critics Choice Awards 2022 (3).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/samantha-ruth-prabhu/2.jpg",
-        "caption": "影评人奖红毯上，她的腰线可见，宽裙摆和拖尾遮住实际胯宽与腿部起点。",
-        "formNote": "上半身正面可见胸廓外缘，也能看清自然垂下的上臂轮廓；长裙遮住侧面臀线。",
+        "caption": "影评人奖红毯，黑色吊带上身接绿色长裙和拖尾。",
+        "formNote": "上身由两片独立的三角形织物及胸下横带固定，双臂放下。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "bust": "三角形胸片带有明显接缝和下方固定带，服装塑出的边缘盖住胸部至肋侧的自然过渡。"
+        },
+        "visible": {
+          "muscle": "垂在身侧的左上臂从肩下到肘部的轮廓清楚。",
+          "skin": "放松垂下的上臂有连续可辨的皮肤边缘和明暗过渡。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Samantha_at_10_Enradhukulla_Teaser_Launch.jpg",
@@ -487,15 +580,18 @@
         "date": "2015-08-13",
         "title": "Samantha at 10 Enradhukulla Teaser Launch.jpg",
         "src": "images/samantha-ruth-prabhu/3.jpg",
-        "caption": "《10 Enradhukulla》预告发布会上，她穿短上衣入镜，画面止于腰上。",
-        "formNote": "针织面料勾出胸部向两侧的缓和过渡；外套与画面裁切遮住上臂和下身。",
+        "caption": "《10 Enradhukulla》预告发布会的近照，白色短上衣外披红色衣物。",
+        "formNote": "披肩、辫发及多股项链占据胸前和两侧，镜头未收入下身。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "两侧胸缘被红色外搭和长发挡住，中央数股项链也横过胸前。"
+        }
       }
     ],
     "measurements": [
@@ -561,15 +657,18 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "edit": "从署名摄影者的原图裁出左侧人物，保持原有比例。",
         "src": "images/kathryn-bernardo/1.jpg",
-        "caption": "GMMSF 电影与电视颁奖典礼，她穿粉色长裙，双手持奖杯站立。",
-        "formNote": "可辨上身胸廓到胸前衣身的过渡。袖料、腰前奖杯和裙身使肌肉及真实腰胯线难以分辨。",
+        "caption": "GMMSF 电影与电视颁奖典礼，她穿粉色长裙，双手持奖杯。",
+        "formNote": "礼服上身有明显定型胸片和胸下接缝，饰带沿胸前垂下。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "固定胸片、胸下接缝和胸前饰带共同决定可见的外形。"
+        }
       },
       {
         "title": "Kathryn Bernardo at the Celebrate Mega in Iceland, 2016.jpg",
@@ -579,15 +678,19 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "src": "images/kathryn-bernardo/2.jpg",
-        "caption": "Celebrate Mega in Iceland 活动，香槟色单肩礼服的个人近照。",
-        "formNote": "裸露的肩臂自然垂下，局部肌肉与皮肤外观可辨；衣身带有支撑结构，没有把胸前衣料的形状计作身体轮廓。",
+        "caption": "Celebrate Mega in Iceland 活动，单肩礼服近照，画面止于上身。",
+        "formNote": "近侧肩臂裸露，衣身前方有固定裁片。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "muscle": "裸露一侧肩头、三角肌及上臂上段自然垂下，局部边缘可辨。",
+          "skin": "近处裸露的上臂中段受光较柔，原图中皮肤与肌肉外形的贴合可辨。"
+        }
       },
       {
         "title": "kathryn bernardo for oracare",
@@ -599,15 +702,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
         "edit": "从摄影者的活动原片中保留正中人物，裁去左右两位与会者，保持原有比例。",
         "src": "images/kathryn-bernardo/3.jpg",
-        "caption": "OraCare 发布会，她穿白色露肩裙坐在台上。",
-        "formNote": "上衣贴合胸廓，两侧上臂裸露。坐姿和交叉的双腿改变腰胯的外形，双腿的长度也受透视影响。",
+        "caption": "OraCare 发布会的坐姿照，穿白色露肩裙，双手放在膝上。",
+        "formNote": "蓝色屏幕光和较小的原图限制了肩臂与上身细节。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": 3
+        "skin": null,
+        "exclusions": {
+          "bust": "露肩领口、长发和手臂挡住侧胸；原图宽 143 像素，浅色衣身的过渡模糊。",
+          "skin": "原图宽 143 像素，蓝色舞台光下的上臂只剩模糊色块。"
+        }
       }
     ],
     "measurements": [],
@@ -661,15 +768,24 @@
         "title": "Kim Chiu 06-19-16.jpg",
         "authorUrl": "https://www.flickr.com/photos/enriqueg1/",
         "src": "images/kim-chiu/1.jpg",
-        "caption": "伦敦的菲律宾社区演出中，白色连衣裤显出肩胯宽度相近，腰部向胯部逐渐展开。双脚在画外。",
-        "formNote": "胸廓到腰部衔接平顺；未拿麦克风的一臂自然垂下，可见肩头至肘上的起伏与外缘。",
+        "caption": "伦敦的菲律宾社区演出中，她穿白色连体装，双腿分开，一手持麦。",
+        "formNote": "持麦手臂抬起，身体转向一侧，另一侧上臂基本垂直。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "shoulderHip": "双腿明显分开，躯干向持麦一侧旋转，肩与胯不在同一正面。",
+          "waistHip": "腰间有横向叠褶，双腿分开使连体裤上胯面料向外拉开。",
+          "bust": "持麦的前臂横过胸前，斜向叠布在胸口形成固定衣褶。"
+        },
+        "visible": {
+          "muscle": "未持麦一侧的上臂沿体侧下垂，肩头到肘上的肌腹外缘可辨。",
+          "skin": "未持麦一侧的裸露上臂受光均匀，皮肤贴合局部外缘可辨。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Kim_Chiu_on_stage.jpg",
@@ -680,15 +796,18 @@
         "title": "Kim Chiu on stage.jpg",
         "authorUrl": "https://www.flickr.com/photos/enriqueg1/",
         "src": "images/kim-chiu/2.jpg",
-        "caption": "白裙演出照从斜侧拍摄，可见胸廓和腰部前缘，裙摆撑开，画面没有双脚。",
-        "formNote": "贴合的上衣呈现胸部往腰部的过渡；拿麦的手臂用力，头发和裙褶遮住背臀曲线。",
+        "caption": "白裙演出照从斜侧拍摄，持麦的上臂横在胸侧。",
+        "formNote": "侧面可见礼服腰带和外展的裙摆。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "上臂和麦克风挡住侧胸上缘，礼服侧片与胸下固定接缝盖住实际过渡。"
+        }
       },
       {
         "source": "https://www.flickr.com/photos/132761748@N06/18190860254/",
@@ -699,15 +818,20 @@
         "date": "2015",
         "title": "Saw Kim Chiu on April 10, 2015 in Manila, Philippines.",
         "src": "images/kim-chiu/3.jpg",
-        "caption": "在摄影者拍摄的马尼拉照片中，她正面微侧，短袖贴合躯干，画面只到腰部，双腿没有入镜。",
-        "formNote": "可见近侧胸部到躯干的外缘和上臂下段，自然垂下的手臂从袖口向肘部平缓收束；无法判断腰胯和侧面全貌。",
+        "caption": "马尼拉的半身照，穿豹纹短袖，头发垂到胸前。",
+        "formNote": "衣物图案、长发与较柔的对焦限制了局部观察。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "bust": "长发挡住胸廓两侧，宽大的豹纹图案也使胸前立体边缘不清。",
+          "muscle": "短袖遮住肩头与部分上臂，近侧手臂向身前弯折，无法确认放松肌腹。",
+          "skin": "近侧上臂和肘部的细节在原图中模糊，轮廓边缘与背景相混。"
+        }
       }
     ],
     "measurements": [
@@ -771,15 +895,20 @@
         "title": "Sara Ali Khan snapped during Simmba interviews at Sun N Sand in Juhu (02).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sara-ali-khan/1.jpg",
-        "caption": "《Simmba》采访时，她穿蓝色条纹裙站立，腰部略收；竖条纹与流苏遮挡实际胯线。",
-        "formNote": "上衣贴近胸廓，侧边过渡较平缓；手臂包在长袖中，正面角度也看不到自然的侧身线。",
-        "vertical": 3,
+        "caption": "《Simmba》采访时穿蓝色条纹长袖裙，流苏垂到小腿。",
+        "formNote": "两臂交叠在腰前，宽流苏遮住躯干与大腿的交界。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "裙身与长流苏越过大腿根部，只在下方露出局部小腿和鞋。",
+          "waistHip": "双手和长袖流苏遮住一侧腰线，裙身竖条与实际胯外沿难以区分。",
+          "bust": "胸前交叠的斜纹织物和一侧长发盖住胸廓到肋侧的过渡。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sara_Ali_Khan_at_Zee_Studio_for_Christmas_special_Simmba_promotions_(02).jpg",
@@ -790,15 +919,20 @@
         "title": "Sara Ali Khan at Zee Studio for Christmas special Simmba promotions (02).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sara-ali-khan/2.jpg",
-        "caption": "在影片的圣诞宣传活动上，她的肩端与上半身正面可见；直身裙遮住腰胯，画面止于膝上。",
-        "formNote": "上胸与躯干比例适中，自然下垂一侧的上臂有较缓的肌腹过渡，皮肤沿上臂外缘贴合。",
+        "caption": "影片圣诞宣传活动中穿绿色直筒裙，双手在身前相合。",
+        "formNote": "厚花纹衣身从胸前直落，两只前臂均向腰前弯曲。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "bust": "较厚的花纹直筒裙与身体之间留有余量，衣身从胸前垂到腰上。",
+          "muscle": "双手在身前相扣、双肘弯曲，露出的两臂都未自然垂下。",
+          "skin": "两臂都在身前弯曲握合，下肢也未完整入镜，缺少清楚放松的观察段。"
+        }
       },
       {
         "src": "images/sara-ali-khan/3.jpg",
@@ -809,15 +943,25 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2019-03-11",
-        "caption": "健身房外，她穿背心、短裤迎面走来。肩、胯外缘可辨，腰部温和内收，腰线以下的腿部较长。",
-        "formNote": "背心贴近胸廓，垂下的一臂可见柔和的肌腹起伏和皮肤贴合。她正在迈步挥手，不能用作自然站定的侧面轮廓。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
+        "caption": "健身房外，她穿印花背心和运动短裤迈步挥手。",
+        "formNote": "一脚正向镜头迈出，一手高举、一手提物，上身轻微侧倾。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": 3,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "一脚抬起跨向前方，骨盆和膝关节处于行走姿态。",
+          "shoulderHip": "挥手时一肩抬起，胯部同时随迈步转动。",
+          "waistHip": "躯干侧倾和裤脚留量改变两侧边界，胯部随迈步前送。",
+          "muscle": "挥手、提物及迈步使原先参考的手臂和腿部都在动作中。",
+          "skin": "两臂分别挥手、握物，双腿在迈步，缺少清晰放松的局部。"
+        },
+        "visible": {
+          "bust": "贴身背心在近侧腋下至肋侧贴合，胸前外缘及与上身的相对轮廓可见。"
+        }
       }
     ],
     "measurements": [],
@@ -869,15 +1013,23 @@
         "title": "Kriti Sanon snapped at the private airport in Kalina.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/kriti-sanon/1.jpg",
-        "caption": "卡利纳机场外，她正面入镜，双腿较修长，肩胯接近，腰部平顺内收。短裙前方的打结遮住部分胯线。",
-        "formNote": "吊带上衣沿胸廓下方收束；小腿从肌腹向踝部逐渐变细，裸露部位外缘平顺。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "caption": "卡利纳机场外的短裙全身照，裙身有斜向褶皱和前方打结，双手拿着手机。",
+        "formNote": "一条腿交叉迈向前方，衣料在腰胯前堆叠，胸前也有垂褶。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "短裙及前侧衣结遮住腿根，双腿交叉迈步，一只脚跟抬起。",
+          "shoulderHip": "衣结和斜向围裙遮住实际胯缘，两手又位于胯前。",
+          "waistHip": "腰前打结的织物覆盖腰至上胯，外层裙片向一侧垂下。",
+          "bust": "胸前为松垂叠布，领口和衣褶的弧度难以与胸廓分开。",
+          "muscle": "双腿处于交叉迈步，两手都举在身前拿手机，原参考的小腿正在承重或屈膝。",
+          "skin": "户外亮部的小腿处于迈步状态，两手又同时持物，缺少清楚放松的观察部位。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Kriti_Sanon_at_the_success_party_of_Teri_Baaton_Mein_Aisa_Uljha_Jiya.jpg",
@@ -888,15 +1040,23 @@
         "title": "Kriti Sanon at the success party of Teri Baaton Mein Aisa Uljha Jiya.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/kriti-sanon/2.jpg",
-        "caption": "在影片庆功会上，她正面穿红裙站立。肩与胯宽度接近，裙侧轮廓在腰际收窄，脚踝相互交叉。",
-        "formNote": "方领裙上身可见胸廓与躯干的正面过渡；上臂没有明显发力，肩到肘的起伏较缓。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "caption": "影片庆功会上穿方领红裙，双手交叠在腰前，脚踝交叉。",
+        "formNote": "裙身由横向束带状布片紧密叠合，两侧从胸下收紧至胯部。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "红色贴身裙完整盖住胯与腿根，交叉站姿和高跟鞋改变下肢姿态。",
+          "shoulderHip": "束带式裙身紧裹上胯，其宽度受压缩衣料和交叉站姿影响。",
+          "waistHip": "横向束带层从腰际延续到胯部，腰的收窄与裙身塑形无法分开。",
+          "bust": "方领上身有连贯的横向束带和定型边缘，不能分辨胸廓自身过渡。",
+          "muscle": "两手弯到前腰交叠，双脚交叉用高跟鞋支撑，缺少自然放松的一段肢体。",
+          "skin": "肘部弯起且双腿交叉支撑，裸露部位缺少可确认放松的局部。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Kriti_Sanon_promotes_her_film_%27Bachchhan_Paandey%27_in_Delhi_(3).jpg",
@@ -907,15 +1067,19 @@
         "title": "Kriti Sanon promotes her film 'Bachchhan Paandey' in Delhi (3).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/kriti-sanon/3.jpg",
-        "caption": "在德里宣传影片时，她侧向靠墙屈起一腿。宽松上衣遮住腰胸，能直接观察到大腿和小腿的外侧轮廓。",
-        "formNote": "下垂腿从膝下到踝上有连贯过渡，皮肤贴合轮廓；抵墙屈腿使本图无法用于自然站姿侧线。",
+        "caption": "德里宣传活动的靠墙侧身照，屈起一条腿，鞋跟抵在墙沿。",
+        "formNote": "另一腿穿高跟鞋踩在台阶上；长袖盖住两臂。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "muscle": "一膝屈起抵墙，另一腿穿高跟鞋支撑身体，两侧小腿都在发力。",
+          "skin": "露出的大小腿正在屈膝或承重，肩臂又被长袖盖住，无法确认放松外观。"
+        }
       }
     ],
     "measurements": [],
@@ -1017,15 +1181,20 @@
         "date": "2025-02-24",
         "title": "20250224 KISS OF LIFE Utrecht concert 12 Natty.jpg",
         "src": "images/natty/1.jpg",
-        "caption": "乌得勒支演出中，她朝向镜头，肩和胯的外缘较接近，露出的腰部稍内收。下腿被画面裁切。",
-        "formNote": "上衣贴合胸廓两侧；持麦与叉腰使上臂发力，舞台光限制皮肤外观判断。",
+        "caption": "乌得勒支演出中，她穿迷彩图案的上衣和百褶短裙，一手叉腰，一手持麦。",
+        "formNote": "宽腰带和外展的百褶位于胯侧，麦克风前臂挡在胸前。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "百褶短裙由宽腰带向两侧张开，外缘不能定位实际胯宽。",
+          "waistHip": "叉腰的手、宽腰带和裙褶挡住腰侧接入上胯的位置。",
+          "bust": "胸前有较松的迷彩外层，持麦的前臂和长发也遮住局部胸廓。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Kiss_of_Life_at_the_Moore_Theatre_in_Seattle_-_54203854531.jpg",
@@ -1035,15 +1204,19 @@
         "date": "2024-12-12",
         "title": "Kiss of Life at the Moore Theatre in Seattle - 54203854531.jpg",
         "src": "images/natty/2.jpg",
-        "caption": "在西雅图演出的一张斜侧照里，短上衣与短裤之间可见腰侧内收。抬臂唱歌时躯干向侧方转动。",
-        "formNote": "胸廓与腰前部的过渡可见，舞台光反差大；手臂前伸和转体妨碍自然侧线判断。",
+        "caption": "西雅图演出时穿黑色短装，躯干转向一侧，一臂持麦，另一臂向前伸。",
+        "formNote": "短上衣有侧面镂空，但手臂、头发和身体旋转影响腰胸轮廓。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "waistHip": "抬臂、前伸与转体拉扯侧腰，镂空边缘和短裤斜腰头盖住上胯过渡。",
+          "bust": "前伸的上臂横在胸前，长发垂过胸侧，胸廓与肋侧衔接不完整。"
+        }
       },
       {
         "title": "16102026 KISS OF LIFE DAUSPICE NATTY 2.jpg",
@@ -1054,15 +1227,20 @@
         "date": "2026-10-16",
         "edit": "来源为摄影方公开授权的现场实拍视频单帧，保留该文件的原有构图。",
         "src": "images/natty/3.jpg",
-        "caption": "2026 年 DAUSPICE 摄影活动，白色背心和红腰头裤装，现场视频实拍画面。",
-        "formNote": "身体稍偏侧，双臂垂下，肩臂的肌肉过渡、上臂皮肤贴合和胸廓轮廓可见。裤装较厚，身体也未完全侧向，不据此评侧面曲线。",
+        "caption": "2026 年 DAUSPICE 摄影活动的实拍帧，白色背心配红腰头裤装。",
+        "formNote": "身体微侧，双臂沿体侧下垂，宽松裤装盖住胯缘。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "bust": "贴身背心在画面左侧从胸前连续贴到肋侧，外缘和相对上身的量感可辨。",
+          "muscle": "放下的近侧上臂从肩头到肘上均无遮挡，肌肉起伏可辨。",
+          "skin": "放下的上臂在均匀光线中有清楚的皮肤外缘和明暗过渡。"
+        }
       }
     ],
     "measurements": [],
@@ -1104,15 +1282,20 @@
         "title": "Sharvari Wagh snapped at the grand celebration of Maddock Films’ remarkable journey in cinema.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sharvari/1.jpg",
-        "caption": "她在 Maddock Films 活动红毯上全身站立，短裙下方的大腿、膝和踝完整可见；衣身较直，手包挡在胯前。",
-        "formNote": "白色裙身不能反映自然胸腰轮廓；小腿从膝下到脚踝有连续起伏，裸露部位外缘平顺。",
-        "vertical": 4,
+        "caption": "Maddock Films 红毯全身照，穿白色短裙，双手在裙前提着小包。",
+        "formNote": "裙摆和手包遮住腿根，脚踝相交，两脚穿高跟鞋。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "裙身、裙摆和手包覆盖腿根，交叉双踝和高跟鞋改变站立高度。",
+          "muscle": "两脚交叉并穿高跟鞋，两手共同提包；原参考的小腿正承重。",
+          "skin": "交叉承重的小腿和系紧鞋带的脚踝是主要裸露处，两手提包，缺少可确认放松的局部。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sharvari_Wagh_snapped_at_the_launch_of_Jio_World_Plaza.jpg",
@@ -1123,15 +1306,25 @@
         "title": "Sharvari Wagh snapped at the launch of Jio World Plaza.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sharvari/2.jpg",
-        "caption": "在 Jio World Plaza 开幕活动中，贴身红裙勾出腰部和两侧胯缘，开衩可见一条长腿。",
-        "formNote": "上衣沿胸廓向腰部收窄，两臂自然垂下，肩部和上臂之间的轮廓连续；这是正面角度。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "caption": "Jio World Plaza 开幕活动的红裙全身照，裙身斜向开衩，双臂放在身侧。",
+        "formNote": "斜披衣片沿一侧肩膀垂下，腰侧有斜褶，裙衩露出前腿。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "vertical": "开衩只显出前腿的一段，大腿根部仍在裙下；高跟鞋改变落脚高度。",
+          "shoulderHip": "一侧披片与裙身相连且盖过上胯，两侧真实胯缘难以同时辨认。",
+          "waistHip": "近腰部斜向绷紧的衣褶接向侧边披片，实际胯侧过渡被覆盖。",
+          "bust": "斜切的单肩前片、胸前开口与固定接缝共同塑出可见轮廓。"
+        },
+        "visible": {
+          "muscle": "体侧自然下垂的上臂清楚，肩下至肘上肌腹的外缘连续。",
+          "skin": "裸露上臂有均匀的受光过渡，皮肤沿外缘贴合。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sharvari_Wagh_attending_the_Hello_Hall_of_Fame_Awards.jpg",
@@ -1142,15 +1335,23 @@
         "title": "Sharvari Wagh attending the Hello Hall of Fame Awards.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sharvari/3.jpg",
-        "caption": "在 HELLO! 颁奖活动中，她斜向镜头，黑衣上身贴合，腰线向近侧胯部展开。照片没有下腿。",
-        "formNote": "胸廓外缘和自然垂下的上臂可辨；身体仍以正面为主，无法同时判断前胸与后臀的侧面过渡。",
+        "caption": "HELLO! 活动的斜前方半身照，黑色上衣连接宽腰封，下方叠穿斜开口裙身。",
+        "formNote": "近侧上臂下垂，腰封及交叠裙片遮住腰胯连接处。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "waistHip": "宽腰封覆盖腰侧，与胯部斜向交叠的裙片相接，无法分开人体与衣缘。",
+          "bust": "胸前独立裁片和胸下固定的宽腰封勾出明确衣缘，不能确认自然胸廓轮廓。"
+        },
+        "visible": {
+          "muscle": "近侧肩头到自然下垂的上臂清楚，肌肉轮廓从肩下向肘上过渡。",
+          "skin": "同侧上臂裸露且轮廓连贯，局部皮肤受光过渡可辨。"
+        }
       }
     ],
     "measurements": [],
@@ -1203,15 +1404,21 @@
         "title": "Rakul Preet Singh turns showstopper for Lakme Fashion Week 2024 (2).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/rakul-preet-singh/1.jpg",
-        "caption": "时装活动上的步行照收进双脚。短上衣和裙子的开衩显出腰线与腿部，肩宽和胯宽大致接近。",
-        "formNote": "上衣呈现胸部与胸廓衔接；迈步、灯光和衣料遮挡都限制放松肌肉及皮肤判断。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "caption": "时装活动的步行照，短上衣带刺绣装饰，长裙前侧开衩。",
+        "formNote": "前后脚处于不同步幅，裙侧有悬垂的亮片衣料。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "正在走台，两腿前后交错，裙衩及高跟鞋妨碍真实腿根和自然落脚位置判断。",
+          "shoulderHip": "上胯被整片亮片裙料覆盖，迈步时胯部转动。",
+          "waistHip": "高腰裙带和走动中偏斜的裙缘接在露出的腹部下方，未显出连续上胯外缘。",
+          "bust": "上身由厚刺绣装饰勾出胸前轮廓，胸侧曲线与装饰外缘难以区分。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sidharth-Malhotra-Tara-Sutaria-Nora-Fatehi-and-Rakul-Preet-Singh-snapped-at-the-wrap-up-party-of-Marjaavaan-4.jpg",
@@ -1222,15 +1429,24 @@
         "title": "Sidharth-Malhotra-Tara-Sutaria-Nora-Fatehi-and-Rakul-Preet-Singh-snapped-at-the-wrap-up-party-of-Marjaavaan-4.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/rakul-preet-singh/2.jpg",
-        "caption": "电影杀青聚会上，她穿短上衣与牛仔裤，肩胯接近，腰际内收后平顺过渡至胯部。照片未拍到脚。",
-        "formNote": "上衣侧边贴合胸廓，放松的一臂从肩到肘逐渐收窄；本图正面偏斜，后臀轮廓不可见。",
+        "caption": "电影杀青聚会的斜前方半身照，黑色挂脖上衣配牛仔裤，夹着黑色手包。",
+        "formNote": "裸露一侧可见从肩下到肘部的放松轮廓，手包紧贴另一侧腰胯。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 4,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "shoulderHip": "身体偏转，手包挡在远侧胯外缘，上臂沿另一侧胯旁垂下。",
+          "waistHip": "手包遮住腰至上胯外侧，倾斜的腰带和牛仔裤余量也妨碍辨认。"
+        },
+        "visible": {
+          "bust": "近侧贴身上衣沿胸廓向肋侧收束，外缘在上衣下摆以上可辨。",
+          "muscle": "画面右侧上臂放松垂下，肩下到肘上的肌腹轮廓清楚。",
+          "skin": "同侧裸露上臂在原图中受光连续，皮肤外缘可辨。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Rakul_Preet_Singh_at_the_success_bash_of_film_Animal.jpg",
@@ -1241,15 +1457,19 @@
         "title": "Rakul Preet Singh at the success bash of film Animal.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/rakul-preet-singh/3.jpg",
-        "caption": "她在《Animal》庆功活动前站立，白裙贴着腰胯向下延伸，膝下和脚踝露出。短袖外缘使实际肩宽难以定位。",
-        "formNote": "上身的翻领和交叠面料挡住胸廓，手臂收在身前；不能从斜前方量出背臀的自然侧面。",
-        "vertical": 3,
+        "caption": "《Animal》庆功活动的白裙全身照，裙身交叠，双手收在身前。",
+        "formNote": "双脚交叠并穿高跟鞋，上半身的宽翻领和交叠布片垂至腰际。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "及小腿的裙身盖过腿根，双脚前后交叠且脚跟抬高。",
+          "waistHip": "宽翻领与斜向交叠的衣片一直垂到腰前，一侧胯线又被手腕挡住。"
+        }
       }
     ],
     "measurements": [
@@ -1321,15 +1541,22 @@
         "title": "Nushrratt Bharuccha grace the premiere of Kill.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/nushrratt-bharuccha/1.jpg",
-        "caption": "《Kill》首映礼的全身照中，她正面穿短裙站立，腰部内收可见，裸露的双腿延伸至踝部。",
-        "formNote": "胸前的白色装饰妨碍胸廓判断；小腿从较饱满处向踝部渐收，皮肤外缘与腿部轮廓贴合。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
+        "caption": "《Kill》首映礼的红裙全身照，长袖盖到手腕，双脚穿厚底高跟鞋。",
+        "formNote": "裙摆与袖口在胯旁放宽。她一脚在另一脚前方站立。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "裙摆遮住实际腿根，厚底高跟鞋明显抬高足部，两脚前后摆放。",
+          "shoulderHip": "外放的裙体与宽袖在胯旁重叠，实际胯缘不清。",
+          "waistHip": "直落的裙身离开上胯，腰以下的衣缘不能定位胯部。",
+          "muscle": "两脚前后交叉，脚跟由高跟鞋抬高；两臂被袖子覆盖，原参考的小腿正承重。",
+          "skin": "小腿在前后交叉的高跟鞋站姿中承重，双臂又被长袖覆盖，缺少可确认放松的部位。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Nushrratt_Bharuccha_snapped-at-Mizu-in-Bandra-1.jpg",
@@ -1340,15 +1567,21 @@
         "title": "Nushrratt Bharuccha snapped-at-Mizu-in-Bandra-1.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/nushrratt-bharuccha/2.jpg",
-        "caption": "在班德拉 Mizu 门外，她身体略侧转，浅色上衣与长裤之间可辨腰部收拢；近侧手插袋遮住部分胯部。",
-        "formNote": "胸廓往腹部过渡平滑；上臂外缘可见自然起伏。宽裤与手部遮住臀部后缘，不能判断完整侧线。",
+        "caption": "班德拉 Mizu 门前的斜侧照，白色露肩上衣配宽松长裤，一手插在裤袋里。",
+        "formNote": "衣身有水平翻折的上缘和纵向接缝，双臂弯曲。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "waistHip": "插袋的手将裤面向外撑开，另一手紧贴腰侧，腰到上胯的过渡被盖住。",
+          "bust": "上胸的水平翻折和衣身纵向定型接缝主导可见边缘，真实胸侧被上臂遮住。",
+          "muscle": "双臂均弯向身前或插袋，肩肘间的起伏带有用力姿态。",
+          "skin": "双肘弯起接近腰前，露出的上臂有外侧高光，缺少清楚自然放松的局部。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Nushrratt_Bharuccha_snapped_during_the_promotions_of_%27Janhit_Mein_Jaari%27_(3).jpg",
@@ -1359,15 +1592,24 @@
         "title": "Nushrratt Bharuccha snapped during the promotions of 'Janhit Mein Jaari' (3).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/nushrratt-bharuccha/3.jpg",
-        "caption": "在《Janhit Mein Jaari》宣传活动中，她正面垂手，肩胯外缘相近，两侧腰线清楚向腰头内收。",
-        "formNote": "贴合上衣显出胸部与躯干比例。两臂放松，肩头至肘上逐渐变窄，皮肤沿上臂自然贴合。",
+        "caption": "《Janhit Mein Jaari》宣传照，正面穿花纹两件套，双手放下。",
+        "formNote": "顶部尖角覆盖腰前，裤腰向下有布褶；两侧上臂裸露。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 4,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "裤腰以下有明显余量和衣褶，无法确认两侧骨盆最宽边界。",
+          "waistHip": "腰部两侧虽然露出，上胯被腰头及印花裤料的衣褶盖住。",
+          "bust": "厚印花上衣由横向领缘和正面裁片塑形，贴合胸廓的外缘不明。",
+          "skin": "原图宽 250 像素，上臂皮肤只占较窄一条，局部纹理与亮度变化不足以辨认贴合。"
+        },
+        "visible": {
+          "muscle": "手放在身侧，露出的肩头至肘上有可辨的连续宽窄变化。"
+        }
       }
     ],
     "measurements": [],
@@ -1426,15 +1668,19 @@
         "title": "Sanya Malhotra snapped attending 16 years of Hello event.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sanya-malhotra/1.jpg",
-        "caption": "她在 HELLO! 活动现场正面走来，上衣与裙子的腰头之间略收，膝下和脚踝清楚；袖子撑高了肩部外缘。",
-        "formNote": "装饰与袖形妨碍胸廓和上臂判断；正在迈步，且画面并非侧面站姿。",
-        "vertical": 3,
+        "caption": "HELLO! 活动现场的步行全身照，米色上衣配有褶裥的长裙。",
+        "formNote": "袖子撑起，裙腰横向堆褶，一脚向前迈出。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "长裙覆盖腿根，行走中的前后脚和高跟鞋也改变落脚位置。",
+          "waistHip": "宽腰头与斜向褶裥沿胯部堆起，裙料盖住腰到胯的连续边缘。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sanya_Malhotra_snapped_during_the_promotions_of_her_film_%27Hit_%E2%80%93_The_First_Case%27.jpg",
@@ -1445,15 +1691,22 @@
         "title": "Sanya Malhotra snapped during the promotions of her film 'Hit – The First Case'.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sanya-malhotra/2.jpg",
-        "caption": "影片《Hit: The First Case》宣传照拍到她的上半身。橙色上衣下摆盖过腰线，牛仔裤也未完整入镜。",
-        "formNote": "上胸到胸廓两侧可见，放松的上臂从肩头起伏后向肘部渐收，皮肤沿着肌腹外缘。",
+        "caption": "《Hit: The First Case》宣传半身照，橙色上衣配牛仔裤。",
+        "formNote": "橙色上衣前片有纵向裁线；双臂放松，近侧肩头与上臂可见。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "bust": "有弧形下摆和纵向裁线的前片盖过胸廓，实际侧胸和肋侧衔接难分辨。"
+        },
+        "visible": {
+          "muscle": "近侧裸露上臂自然垂下，从肩头到肘上的肌肉起伏清楚。",
+          "skin": "近侧上臂在散射光下清晰，皮肤顺着中段外缘的状态可辨。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Sanya_Malhotra_at_the_red_carpet_of_Netflix_Networking_Party.jpg",
@@ -1464,15 +1717,25 @@
         "title": "Sanya Malhotra at the red carpet of Netflix Networking Party.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/sanya-malhotra/3.jpg",
-        "caption": "流媒体活动红毯上，她正面站立，黑裙的侧缘收腰再向下展开，肩胯宽度约略接近。",
-        "formNote": "无袖上衣贴合胸部，左右上臂自然下垂，可观察近肩处缓和的肌肉起伏，照片没有侧面轮廓。",
-        "vertical": 3,
+        "caption": "流媒体活动的正面照，黑裙贴近腰胯，裙摆流苏盖过膝部。",
+        "formNote": "双臂沿体侧下垂，肩端和腰侧可辨；流苏和裙身遮住腿根。",
+        "vertical": null,
         "shoulderHip": 3,
         "waistHip": 3,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "vertical": "连衣裙和流苏盖住胯下及大腿根部，前后脚也穿有高跟鞋。",
+          "bust": "胸前深色织物和阴影连成一片，胸前至肋侧的轮廓没有清楚显现。"
+        },
+        "visible": {
+          "shoulderHip": "正面双肩裸露，两侧上胯贴身裙体与手臂之间的边界均可辨。",
+          "waistHip": "贴合的裙身从两侧腰部收窄到上胯外展，过渡连续可见。",
+          "muscle": "双臂放松下垂，肩下至肘上的肌肉外形均可辨。",
+          "skin": "裸露上臂可见连续明暗层次，皮肤边缘清楚。"
+        }
       }
     ],
     "measurements": [],
@@ -1524,15 +1787,23 @@
         "title": "Janhvi Kapoor spotted at the Pilates gym 2-1.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/janhvi-kapoor/1.jpg",
-        "caption": "普拉提场馆外，她穿短上衣和短裤，腰际内收、胯侧展开，双膝和脚踝都在画面内。",
-        "formNote": "贴合上衣显示胸部和胸廓的比例；没有拿包的一侧大腿外缘由上向下收束，皮肤与轮廓贴合。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 4,
-        "bust": 3,
+        "caption": "普拉提场馆门口的行进照，一手提包、另一手挥起，一脚跨过门槛。",
+        "formNote": "身体在转向，腰头和短裤裤脚随迈步移动。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "一脚着地，另一脚抬起跨门槛，骨盆和落脚位置都在变化。",
+          "shoulderHip": "挥手侧肩部抬起，背包侧上胯被手臂及包遮挡，身体转向一侧。",
+          "waistHip": "腰际和胯侧随横跨门槛而转动，短裤的外侧不在自然站立位置。",
+          "bust": "运动上衣的固定包边和胸前定型裁片盖住自然胸廓过渡。",
+          "muscle": "一手提包一手挥起，一腿悬空一腿支撑，原参考的大腿外侧在迈步发力。",
+          "skin": "双臂分别提包和挥起，两腿正在迈步，现场反光强，缺少清晰放松的皮肤观察区。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Janhvi_Kapoor_attend_the_premiere_of_Bhediya.jpg",
@@ -1543,15 +1814,25 @@
         "title": "Janhvi Kapoor attend the premiere of Bhediya.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/janhvi-kapoor/2.jpg",
-        "caption": "《Bhediya》首映礼上，条纹两件套贴合身形，腰际明显内收后平顺向胯侧展开，双脚可见。",
-        "formNote": "上胸与躯干的宽度衔接较平顺；下垂上臂可以观察到肩头至肘上的起伏，无法看清身体后侧。",
-        "vertical": 3,
-        "shoulderHip": 3,
+        "caption": "《Bhediya》首映礼的全身照，黑白条纹上衣与贴身长裙相接。",
+        "formNote": "裙身贴近上胯，一侧手垂下，另一手撩起长发。",
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": 4,
         "bust": 3,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "vertical": "长裙盖住腿根，仅下方露出小腿与高跟鞋。",
+          "shoulderHip": "远侧肩端被长发和抬起的手遮住，无法和两侧胯宽一起比较。"
+        },
+        "visible": {
+          "waistHip": "贴身上衣和裙身与侧腰相接，两侧腰到上胯外扩的连续轮廓可辨。",
+          "bust": "贴身上衣在近侧胸前至腋下、肋侧的外缘连续可见。",
+          "muscle": "垂下的上臂从肩下至肘上的肌肉起伏可辨。",
+          "skin": "画面左侧的前臂和上臂放松垂下，皮肤外缘在原图中清楚。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Janhvi_Kapoor_grace-the-Hindustan-Times-India-Most-Stylish-Awards-2023-21.jpg",
@@ -1562,15 +1843,19 @@
         "title": "Janhvi Kapoor grace-the-Hindustan-Times-India-Most-Stylish-Awards-2023-21.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/janhvi-kapoor/3.jpg",
-        "caption": "在《印度斯坦时报》颁奖活动中，她侧向站立。黑裙采用带支撑的胸衣结构，躯干处有褶裥；服装外缘不能作为自然胸腰或侧面曲线的依据。",
-        "formNote": "近侧上臂在体侧自然下垂，肩头沿上臂到肘上有连续外缘，皮肤贴合；这张照片仅用于观察放松的上臂。",
+        "caption": "《印度斯坦时报》活动的侧前照，穿带有支撑结构的黑色礼服。",
+        "formNote": "镜头拍到靠近相机的裸露上臂，胸衣和裙身可见固定裁片与褶裥。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "muscle": "近侧上臂在体侧自然垂下，肩头至肘上的肌肉外形完整。",
+          "skin": "同侧上臂无遮挡，外侧轮廓的亮暗过渡与皮肤贴合清楚。"
+        }
       }
     ],
     "measurements": [],
@@ -1637,15 +1922,21 @@
         "title": "Bhumi Pednekar graces special screening of Lust Stories (18).jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/bhumi-pednekar/1.jpg",
-        "caption": "《Lust Stories》放映活动中，她正面穿短西装站立，双腿完整可见；衣摆和扣合方式影响腰线定位。",
-        "formNote": "西装盖住胸廓，裸露小腿从肌腹到踝部逐渐收细，两脚贴近。",
-        "vertical": 3,
-        "shoulderHip": 3,
+        "caption": "《Lust Stories》放映活动的全身照，穿条纹短西装，一手叉腰，一手搭在身前。",
+        "formNote": "西装衣摆盖住胯部，双腿相交，两脚穿高跟鞋。",
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "长西装下摆盖住腿根，交叉双腿与高跟鞋改变自然落脚姿态。",
+          "shoulderHip": "西装有成形肩袖和宽衣摆，两侧实际肩端与上胯外缘被盖住。",
+          "muscle": "两腿在交叉的高跟鞋站姿中承重，两臂被西装覆盖且弯曲。",
+          "skin": "两腿交叉并用高跟鞋支撑身体，原参考的小腿未自然放松。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Photos-Bhumi-Pednekar-glams-up-for-an-event-in-Delhi-4.jpg",
@@ -1656,15 +1947,23 @@
         "title": "Photos-Bhumi-Pednekar-glams-up-for-an-event-in-Delhi-4.jpg",
         "authorUrl": "https://www.bollywoodhungama.com/",
         "src": "images/bhumi-pednekar/2.jpg",
-        "caption": "德里一场活动中，她正面站立，缎面裙的腰头和胯侧可辨，下腿和双脚完整入镜。",
-        "formNote": "背心上衣显示胸廓到腰部的衔接，一侧上臂自然垂下；正面角度不显示后臀线。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "caption": "德里活动的全身照，缎面裙在身前堆褶，一侧手放在腰上。",
+        "formNote": "人物在原图中较小，裙身反光、中央水印和侧边手部影响局部观察。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "vertical": "裙身和缎面垂褶遮住大腿根部，两脚穿高跟鞋。",
+          "shoulderHip": "上胯的实际边缘被斜褶和叉腰的手挡住。",
+          "waistHip": "缎面前片在腰胯间堆折，横跨腰际的水印进一步遮住衔接。",
+          "bust": "胸前有多层水平垂褶，衣物反光和较小画幅掩盖真实胸廓外缘。",
+          "muscle": "原图仅 250×375 像素，放下的上臂宽度很小，肌肉起伏难以区分。",
+          "skin": "原图中上臂只有窄条像素，皮肤细节与压缩痕迹无法区分。"
+        }
       },
       {
         "title": "Bhumi Pednekar snapped during media interactions for her film Sonchiriya.jpg",
@@ -1674,15 +1973,19 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
         "src": "images/bhumi-pednekar/3.jpg",
-        "caption": "《Sonchiriya》宣传采访，她穿绿色短袖连衣裙，独自站在电影海报前。",
-        "formNote": "肩袖和裙摆都有松量，裙下可见脚踝；近侧前臂轮廓温和，局部皮肤贴合可见。",
+        "caption": "《Sonchiriya》宣传采访，绿色短袖连衣裙配高跟鞋，双手收在身前。",
+        "formNote": "双肘弯曲，近侧前臂向腰前抬起，肩袖和裙摆较宽松。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3
+        "muscle": null,
+        "skin": null,
+        "exclusions": {
+          "muscle": "双手相扣在腰前，近侧肘部弯曲，原参考的前臂处于抬起姿态。",
+          "skin": "近侧前臂正在抬起合手，肩袖与较暗光线盖住上臂，缺少清楚放松的观察段。"
+        }
       }
     ],
     "measurements": [],
@@ -1735,15 +2038,21 @@
         "date": "2018-11-01",
         "title": "Pooja Hegde snapped at Bastian.jpg",
         "src": "images/pooja-hegde/1.jpg",
-        "caption": "在 Bastian 餐厅外，她正面站立，贴身长裤清楚显出两侧胯缘和腿的长度。肩部稍向前收，肩胯外缘大致相近。",
-        "formNote": "宽松斜肩上衣遮住胸部与腰线，一只手抬至对侧肩部。长裤不能作为腿部皮肤或放松肌肉的证据。",
+        "caption": "Bastian 餐厅外的街拍，穿贴身深色牛仔裤和平底运动鞋，正面站立。",
+        "formNote": "双脚着地，裤腿贴身、分叉位置可辨，宽松斜肩上衣和抬起的手挡住一侧肩端。",
         "vertical": 4,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "宽松斜肩衣袖与抬到肩头的手遮住一侧实际肩端。"
+        },
+        "visible": {
+          "vertical": "头顶、平底运动鞋底和同一地面完整入镜；直立的髋腿在贴身牛仔裤中分界清楚，未用裤腰定位。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Pooja_Hegde_on_Day_5_of_Lakme_Fashion_Week_2017.jpg",
@@ -1754,15 +2063,20 @@
         "date": "2017-08-21",
         "title": "Pooja Hegde on Day 5 of Lakme Fashion Week 2017.jpg",
         "src": "images/pooja-hegde/2.jpg",
-        "caption": "在 Lakmé 活动摄影区，她面对镜头，金色连身长裤贴合，外侧披裙张开后，肩端和两侧胯缘都可辨，宽度大致接近。",
-        "formNote": "刺绣和胸前装饰遮住胸廓，手臂展开扶住衣摆。裤装足以观察身段和腰胯衔接，无法据此判断肌肉或皮肤。",
-        "vertical": 4,
-        "shoulderHip": 3,
-        "waistHip": 3,
+        "caption": "Lakmé 活动摄影区的金色连身裤全身照，她双臂展开披裙。",
+        "formNote": "披裙系在腰胯两侧，刺绣布和披裙接缝在侧边重叠，双脚穿高跟鞋。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "裤腿遮住脚跟与踝部，露出的高跟凉鞋抬高足部，无法确认自然落脚高度。",
+          "shoulderHip": "腰两侧披裙从上胯张开，厚刺绣和连接处与实际胯缘重叠。",
+          "waistHip": "披裙连接腰间后向外展开，腰侧至上胯的连续边缘被重叠的衣料挡住。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Pooja_Hegde_graces_Manish_Malhotra%27s_bash_(33).jpg",
@@ -1773,15 +2087,23 @@
         "date": "2018-08-15",
         "title": "Pooja Hegde graces Manish Malhotra's bash (33).jpg",
         "src": "images/pooja-hegde/3.jpg",
-        "caption": "在 Manish Malhotra 的聚会上，她双手自然垂下，全身入镜。浅紫色裙子的上半部贴合胸廓，短裙下方的膝与脚踝均可见。",
-        "formNote": "胸部与躯干的正面过渡平缓；垂下的一侧上臂从肩头向肘上逐渐收窄，皮肤贴合局部轮廓。外展的裙摆遮住自然臀线。",
-        "vertical": 4,
+        "caption": "Manish Malhotra 聚会的紫色连衣裙全身照，双手垂下，两脚穿高跟鞋。",
+        "formNote": "裙身在腰下外放，胸前有亮面纹理和垂落的长发；近侧上臂裸露。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3
+        "skin": 3,
+        "exclusions": {
+          "vertical": "外放的短裙盖住大腿根部，两脚前后分开且穿细高跟鞋。",
+          "bust": "领口两侧长发遮住胸廓，带亮面纹理的衣身在胸侧的边界不清。"
+        },
+        "visible": {
+          "muscle": "近侧手臂自然垂下，肩下至肘上的肌肉外形连贯。",
+          "skin": "近侧上臂无遮挡，原图上皮肤与外缘的贴合及明暗过渡可辨。"
+        }
       }
     ],
     "measurements": [

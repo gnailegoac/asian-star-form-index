@@ -17,16 +17,23 @@
         "license": "台北市政府网站资料开放宣告",
         "licenseUrl": "https://www.gov.taipei/News_Content.aspx?n=10FDEA7683714512&s=3B6C92FD22C01611&sms=AA987E1C50412097",
         "date": "2025-12-19",
-        "caption": "记者会全身照中，短上衣的腰部收束处、裙下的小腿与踝靴均可定位，下身略长。腰部下方的荷叶边覆盖上胯。",
-        "vertical": 3,
+        "caption": "记者会上的蓝绿套装配及膝裙和白色踝靴。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "正面站立时一条手臂自然垂下，肩下至上臂的肌肉外形略有起伏，表面贴合。上衣前片有束身裁片。",
-        "edit": "经原许可裁去两侧背景，保留本人从头到脚的完整构图。"
+        "formNote": "腰下的荷叶边和直裙盖住髋部与腿根，一侧上臂垂在身旁。",
+        "edit": "经原许可裁去两侧背景，保留本人从头到脚的完整构图。",
+        "visible": {
+          "muscle": "画面左侧的上臂自然下垂，从肩到肘的两侧轮廓可辨。",
+          "skin": "下垂的裸露上臂受光均匀，可看清肘上表面和侧缘。"
+        },
+        "exclusions": {
+          "vertical": "及膝裙和腰下荷叶边盖住胯部和腿根，无法确定腿部实际起点。"
+        }
       },
       {
         "date": "2025-12-13",
@@ -35,17 +42,21 @@
         "author": "新北市政府观光旅游局",
         "license": "政府资料开放授权条款第 1 版",
         "licenseUrl": "https://www.ntpc.gov.tw/ch/home.jsp?id=a1e9c949d23835d7",
-        "caption": "新北欢乐耶诞城演唱会，安心亚身穿红色短裙与黑色短靴。",
-        "formNote": "头、腰际、膝盖和双脚可辨，下身相对躯干略长。上身衣料贴合胸廓，裙摆展开遮住上胯，抬臂动作未用于评价肌肉或姿态。",
+        "caption": "新北欢乐耶诞城演唱会，安心亚身穿红裙，手持麦克风。",
+        "formNote": "放射状裙摆遮住胯部。上衣前胸另外覆着一片外层衣料。",
         "edit": "从市府现场照片裁出中央歌手的完整身影，去除两侧舞者，保留原比例。",
         "src": "images/amber-an/2.jpg",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "张开的红裙遮住腿根，分腿屈膝也改变了站立高度。",
+          "bust": "前胸有垂下的叠层衣片，两侧银边勾出的形状来自外层裁片。"
+        }
       },
       {
         "title": "P1010725 · 安心亞首張個人專輯《惡女》活動現場",
@@ -54,17 +65,22 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
         "date": "2011-09-03",
-        "caption": "安心亚在个人专辑活动中站在背板前，肩、裆线、膝和靴子均可定位，下身相对略长。牛仔连身短裤上部宽松，未显出胸腰的实际转折。",
-        "formNote": "垂下的手臂略有肌腹起伏，光线柔和的一侧，上臂到肘上、膝上大腿的皮肤沿轮廓贴合。身体接近正面，臀后没有入镜。",
-        "vertical": 3,
+        "caption": "安心亚在专辑活动中穿牛仔连身短裤和高帮鞋，一手叉腰。",
+        "formNote": "连身裤在腰胯处放量，双膝靠拢而一腿弯曲。原图仅 278 像素宽。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
+        "muscle": null,
+        "skin": null,
         "src": "images/amber-an/3.jpg",
-        "edit": "经原许可裁去两侧背景，保留本人从头到脚的完整构图。"
+        "edit": "经原许可裁去两侧背景，保留本人从头到脚的完整构图。",
+        "exclusions": {
+          "vertical": "腰带下的短裤有余量，裤裆与真实腿根的偏差无法判断，两腿也未伸直并列。",
+          "muscle": "一手叉腰，另一侧上臂狭窄又与衣身靠近，难分辨放松肌腹的起伏。",
+          "skin": "远景中的手臂很窄，大腿又处在不均匀阴影中，皮肤细节不足。"
+        }
       }
     ],
     "measurements": [
@@ -182,15 +198,19 @@
         "license": "CC BY 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
         "date": "2018-09-22",
-        "caption": "上身、膝盖和脚踝均入镜，下身与躯干衔接大致均衡。宽松黑衣的下摆遮住胯部两侧。",
-        "vertical": 3,
+        "caption": "演唱会全身照，黑色宽松舞台衣配红色短靴。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 2,
+        "muscle": null,
         "skin": null,
-        "formNote": "黑色上衣宽松，胸部外缘隐在衣服里。垂下的一侧上臂外形起伏较小，彩灯影响皮肤判断。"
+        "formNote": "衣摆覆盖胯部，人物正迈步，一脚离地。垂手一侧只有肘以下露出较多。",
+        "exclusions": {
+          "vertical": "黑色下摆覆盖腿根，迈步时两靴分处前后位置。",
+          "muscle": "宽袖遮住上臂，垂手一侧肘下的轮廓在这张远景中太小。"
+        }
       },
       {
         "src": "images/gem-tang/2.jpg",
@@ -200,15 +220,23 @@
         "license": "CC BY 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
         "date": "2018-04-30",
-        "caption": "红色吊带裤装勾勒出双肩与两侧上胯，二者宽度相近。腰身比胯部略窄，向下平缓展开。足部没有入镜。",
+        "caption": "邓紫棋在舞台上穿红色缎面吊带连身裤，一手握麦克风。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": null,
-        "formNote": "红色吊带衫贴近胸廓，胸部外缘向躯干自然过渡。上臂外形平缓，蓝色舞台光照到两臂。"
+        "formNote": "缎面上衣在胸前起褶，腰间有裹带。仅取没有持麦那一侧上臂的轮廓。",
+        "visible": {
+          "muscle": "画面右侧上臂顺肩向下，空手搭在腰前，上臂至肘的外缘可辨。"
+        },
+        "exclusions": {
+          "shoulderHip": "腰下缎带垂在一侧胯部，另一侧胯缘与持麦手重叠，无法同时确定两侧胯宽。",
+          "waistHip": "裹带和手指横在腰侧，缎带下垂盖住一侧腰向上胯的转折。",
+          "bust": "缎面前片悬垂并明显起褶，布面反光和边缘不足以定位胸廓外形。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Gem_Tang_Singing.jpg",
@@ -218,16 +246,19 @@
         "author": "茂木木",
         "date": "2014-05-24",
         "src": "images/gem-tang/3.jpg",
-        "caption": "武汉演唱会，银色短马甲搭配黑色上衣。",
-        "formNote": "上衣的贴身部分清楚呈现胸廓与胸前轮廓，麦克风遮住一侧。画面止于裤腰下方，胯宽和双腿未完整入镜。",
+        "caption": "武汉演唱会上，银色短马甲敞开在黑色上衣外。",
+        "formNote": "亮色马甲和交叉滚边勾出造型线条，麦克风手臂挡在另一侧。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "exclusions": {
+          "bust": "马甲、胸前交叉滚边与举起的手臂共同遮住胸廓两侧，无法分开裁片边缘与胸部轮廓。"
+        }
       }
     ],
     "careerSource": "https://www.wmg.com/news/chinese-superstar-g-e-m-partners-with-warner-music-china-to-release-album-exclusively",
@@ -290,16 +321,25 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-11-28",
         "src": "images/momo-hirai/1.jpg",
-        "caption": "2018 亚洲明星盛典红毯，平井桃穿黑色露肩短礼服和细带高跟鞋，正面全身入镜。",
-        "formNote": "裙腰、裙摆、大腿、小腿与鞋底完整可见，腿身分界可辨；高跟鞋使下身在画面中显长。轮廓贴合的礼服呈现肩端、胸廓和两侧腰胯，脚踝交叠。",
+        "caption": "亚洲明星盛典红毯，平井桃穿黑色贴身短礼服，脚踝交叠。",
+        "formNote": "正面可对照肩端与窄裙的胯部外缘；镶亮片的横带绕过胸前，裙摆遮住腿根。",
         "edit": "由三人合影裁出平井桃，保留头顶、肩臂与双脚。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": 3,
         "waistHip": 3,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": 3
+        "skin": 3,
+        "visible": {
+          "shoulderHip": "近正面可见裸露肩端，贴身黑裙在两侧胯部的外缘均可定位。",
+          "waistHip": "黑裙贴着腰侧向上胯展开，一侧连续边缘可见。",
+          "skin": "裸露小腿从膝下至脚踝清晰，肌肤表面和边缘可分辨。"
+        },
+        "exclusions": {
+          "vertical": "短裙看不到腿根，交叠双脚与细带高跟鞋改变画面中的下身长度。",
+          "bust": "宽亮片横带盖住胸廓，上身礼服前片的支撑与外形不可分开。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:180717_%EC%97%B4%EB%A6%B0%EC%9D%8C%EC%95%85%ED%9A%8C_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_(3).jpg",
@@ -309,16 +349,21 @@
         "author": "월아조운",
         "date": "2018-07-17",
         "src": "images/momo-hirai/2.jpg",
-        "caption": "《开放音乐会》舞台，平井桃身穿蓝色牛仔连衣裙。",
-        "formNote": "正面可辨两侧肩端，牛仔裙的上胯段与肩宽大致接近，腰部向内收束。手部靠近衣领，裙边下方截在大腿。",
+        "caption": "《开放音乐会》舞台上的蓝色牛仔连衣裙，两手靠近衣领。",
+        "formNote": "牛仔裙带有纵向裁片和前排纽扣，腰旁可见布料折叠。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "exclusions": {
+          "shoulderHip": "长发和抬手挡住肩端，牛仔裙的硬挺侧缝向外撑开。",
+          "waistHip": "腰侧明显起褶，向外张开的牛仔裙边不能用来定位上胯。",
+          "bust": "胸前由多道牛仔裁片拼合，两手又挡住领缘，无法独立判断。"
+        }
       },
       {
         "src": "images/momo-hirai/3.jpg",
@@ -328,15 +373,23 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2015-10-20",
-        "caption": "出道展示会的侧面近照中，网眼内搭与低腰裤之间露出侧腰。镜头止于大腿，并未同时呈现双肩与双胯。",
+        "caption": "出道展示会近侧面照，白色短上衣配网眼内搭和迷彩裤。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": 3,
-        "sCurve": 3,
+        "sCurve": null,
         "muscle": 3,
-        "skin": 3,
-        "formNote": "直立时，前胸、收进的腰部和向后展开的上臀形成连续侧线，胸廓与前胸相称。近侧手臂自然下垂，上臂外形柔和，表面平顺。"
+        "skin": null,
+        "formNote": "白色上衣前缘可见；近侧手臂、裤腰和身后另一人切断腰背至上臀的轮廓。",
+        "visible": {
+          "bust": "近侧面可见白色软质上衣前缘相对下胸廓的过渡，外缘未被手臂挡住。",
+          "muscle": "未持麦一侧的上臂自然垂于身旁，肩下至肘的外形连续可见。"
+        },
+        "exclusions": {
+          "sCurve": "手臂横过腰侧，裤腰有余量，身后还有另一人；从腰到臀后的外缘无法连续追踪。",
+          "skin": "舞台强光使近侧手臂大片发亮，难以分辨局部表面细节。"
+        }
       }
     ],
     "measurements": [
@@ -422,15 +475,23 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2026-01-13",
         "src": "images/chou-tzuyu/1.jpg",
-        "caption": "西雅图演唱会的正面照里，短裤下缘、双膝和靴面的位置清楚，腿部相对躯干显长。肩和上胯的宽度相近，腰侧到胯部的轮廓有手臂与衣片遮挡。",
-        "vertical": 4,
-        "shoulderHip": 3,
+        "caption": "西雅图演唱会上，周子瑜身穿带扣舞台装和白色高靴，双手在身前持麦。",
+        "vertical": null,
+        "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": null,
-        "formNote": "白色短上衣贴近胸部，正面外缘与胸廓衔接平缓。站立时双臂下垂，轮廓柔和，舞台灯在皮肤上形成明显亮区。"
+        "formNote": "手、前裙片和外侧长衣摆叠在短裤上，脚底也被画面底缘截断。",
+        "visible": {
+          "muscle": "近正面可见两侧上臂从肩至肘自然垂下，持麦主要在手腕和前臂。"
+        },
+        "exclusions": {
+          "vertical": "短裤裆口在手和衣片后，靴底未完整入镜。",
+          "shoulderHip": "手臂和两侧白色衣片遮住上胯外缘，无法同时定位两侧肩胯。",
+          "bust": "带扣前片和横向带子固定在胸前，难以区分服装塑形与胸廓轮廓。"
+        }
       },
       {
         "title": "170629 김포공항 출국 트와이스 사나 모모 쯔위 4.jpg",
@@ -440,16 +501,23 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-06-29",
         "src": "images/chou-tzuyu/2.jpg",
-        "caption": "金浦机场的照片拍到头顶和鞋面。结合大腿露出的位置、膝与踝观察，下身相对躯干略长。人物侧向镜头，宽袖、背包和隔离带挡住肩与胯的边界。",
-        "vertical": 3,
+        "caption": "金浦机场侧前方照片，她身旁有隔离带，背包遮住腰侧。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 2,
+        "muscle": null,
         "skin": 3,
-        "formNote": "背包和宽袖挡住胸腰臀的侧面。隔离带下方到膝上有一段自然光下的大腿，皮肤沿外缘贴合，小腿的肌腹起伏较浅。",
-        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。"
+        "formNote": "隔离带下方露出的膝上大腿可见，镜面反射和隔离设施遮住部分小腿。",
+        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。",
+        "visible": {
+          "skin": "隔离带下、前景反光上方的近侧膝上大腿自然垂直，表面及侧缘可辨。"
+        },
+        "exclusions": {
+          "vertical": "宽松衬衫、背包和隔离带挡住腿根，脚部又隔着反光物。",
+          "muscle": "小腿下部隔着玻璃反光，另一侧被前景设施切断，无法稳定观察肌腹起伏。"
+        }
       },
       {
         "title": "180717 열린음악회 트와이스 (17).jpg",
@@ -459,15 +527,21 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-07-17",
         "src": "images/chou-tzuyu/3.jpg",
-        "caption": "条纹上衣与牛仔裤之间可以看到腰侧内收、再向上胯展开的弧线。画面裁在髋部，身体转向一侧，上下身长度与肩胯宽度均留空。",
+        "caption": "舞台近照，条纹短上衣配牛仔裤，她举手并向后倾身。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
+        "waistHip": null,
         "bust": 3,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "条纹短上衣勾勒出前胸弧度，整体与上身协调。手臂向前或向侧方抬起，躯干在舞蹈中倾斜。"
+        "formNote": "条纹上衣的侧面和大段腰腹外露，后仰伸展明显改变了腰侧的位置。",
+        "visible": {
+          "bust": "侧前方可见贴身条纹上衣从前胸到下胸廓的外缘，手臂在其上方。"
+        },
+        "exclusions": {
+          "waistHip": "舞蹈中躯干明显后仰并侧倾，画面又只到上胯，腰侧过渡受姿势影响。"
+        }
       }
     ],
     "measurements": [
@@ -538,16 +612,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "src": "images/song-yuqi/1.jpg",
         "date": "2022-06-25",
-        "caption": "街头全身照里，短上衣下缘露出腰部，裤裆和双脚位置可辨，上下身长度相对均衡，下身略长。黑色外套、宽裤和头发影响横向轮廓判断。",
-        "vertical": 3,
+        "caption": "街头全身照里，宋雨琦穿黑色外套和宽腿裤，双脚前后错开。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "黑色长袖上衣被头发遮住一侧前胸，长裤盖过腿部。画面中舞步前后交错。",
-        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。"
+        "formNote": "长裤从胯部垂至厚底鞋边；裤腰、宽裤裆及鞋面均不能代表真实腿长。",
+        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。",
+        "exclusions": {
+          "vertical": "宽裆和放量裤腿遮住胯点，厚底鞋及错步进一步改变画面比例。"
+        }
       },
       {
         "title": "20230911 (G)I-dle Amsterdam concert 055 Yuqi.jpg",
@@ -557,15 +634,20 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "src": "images/song-yuqi/2.jpg",
         "date": "2023-09-11",
-        "caption": "阿姆斯特丹演出照里，两肩外缘与牛仔裙贴近上胯处的宽度相近。腰侧较窄，到上胯时渐宽。裙摆以下的腿部未完整入镜。",
+        "caption": "阿姆斯特丹舞台上，宋雨琦穿牛仔连衣裙，一手叉腰、一手持麦。",
         "vertical": null,
-        "shoulderHip": 4,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "牛仔上衣包覆胸廓，前胸外缘与躯干的过渡可辨。两臂分别持麦克风和扶腰，肩臂均处在动作中。"
+        "formNote": "牛仔裙在腰下展开，头发垂在一侧肩胸前，话筒架位于身前。",
+        "exclusions": {
+          "shoulderHip": "头发挡住一侧肩，扬开的裙侧在上胯处不能确定实际宽度。",
+          "waistHip": "叉腰手覆盖一侧腰部，牛仔裙向外展开，另一侧又临近话筒架。",
+          "bust": "硬挺牛仔前片与胸前纵缝明显，长发和话筒遮住两侧边界。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:06072026_YUQI_I-DLE_SHOWCASE_2.png",
@@ -575,17 +657,21 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2026-07-06",
         "src": "images/song-yuqi/3.jpg",
-        "caption": "《We Made》展示会，黑色短上衣配亮粉色背景的单人留影。",
-        "formNote": "近正面可见胸前衣料与胸廓接合处，腰腹露出。画面只到上胯，完整的胯宽和上下身长度难以判读。",
+        "caption": "《We Made》展示会，单人近照中可见黑色短上衣和亮粉色背景。",
+        "formNote": "上衣前片有厚实纹样和挂饰，一手指向面部，另一手叉腰。",
         "kind": "公开活动录像中的实拍画面。",
         "edit": "以共享资源提供的完整画幅等比缩小并转存 JPEG。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": 3
+        "skin": null,
+        "exclusions": {
+          "bust": "平直胸前裁片和挂饰覆盖胸廓，一侧又被长发遮住。",
+          "skin": "一臂抬手指脸，另一臂叉腰；画面里没有可清楚观察的自然放松肢段。"
+        }
       }
     ],
     "measurements": [
@@ -670,15 +756,18 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2025-01-11",
-        "caption": "迷彩短上衣与低腰下装之间，腰侧向内收束后向髋部展开。画面在髋下截断。",
+        "caption": "迷彩上衣与下装之间露出腰腹，正面可见宽腰带。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "右上臂藏在袖内，左上臂又被长发遮住；胸前上衣有褶，未取胸廓或局部肌肤分。"
+        "formNote": "双前臂压在腰胯两侧，侧袋和宽腰带增加了外沿宽度。",
+        "exclusions": {
+          "waistHip": "两臂与宽腰带遮住腰侧到上胯的转折，侧袋又向外突出。"
+        }
       },
       {
         "src": "images/ning-yizhuo/2.jpg",
@@ -688,15 +777,23 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2025-03",
-        "caption": "无袖表演服贴着两侧腰线，肩和上胯的横向宽度相近。照片只拍到髋部。",
+        "caption": "舞台上的无袖上衣配金属饰链，取景至腰带附近。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
+        "shoulderHip": null,
+        "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "两臂自然垂下，上臂的肌腹起伏适中，外侧皮肤顺着轮廓延伸；胸前银饰叠层盖住边界。"
+        "formNote": "画面能看清自然下垂的上臂；金属饰物和腰带覆盖了大部分躯干与上胯。",
+        "visible": {
+          "muscle": "两臂自然下垂，画面右侧能看清肩端到肘上肌腹的过渡。",
+          "skin": "裸露上臂在暗背景前边缘清楚，能分辨肘上的肤面与光影。"
+        },
+        "exclusions": {
+          "shoulderHip": "取景止于腰带附近，两侧胯部最宽处没有完整入镜。",
+          "waistHip": "垂下的金属链、前片和宽腰带隔断从腰侧向上胯的外缘。"
+        }
       },
       {
         "src": "images/ning-yizhuo/3.jpg",
@@ -706,15 +803,24 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2025-03-16",
-        "caption": "白色连衣裙腰部合身，胸廓到上臂之间的外侧线条和腰向胯的过渡可以分别辨认。",
+        "caption": "宁艺卓身穿白色缀饰连衣裙，一手持麦，另一臂垂下。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "持话筒的手臂抬起，另一臂垂着，垂下的一侧上臂有缓和起伏，皮肤贴合；身体接近正面。"
+        "formNote": "腰胯处布料有横褶和垂片。垂下的裸露上臂与蓝色背景分开。",
+        "visible": {
+          "muscle": "画面右侧未持麦的上臂自然垂放，从肩下至肘上的轮廓可见。",
+          "skin": "画面右侧上臂有一段未被发辫遮住，可辨认裸露肤面和局部侧缘。"
+        },
+        "exclusions": {
+          "shoulderHip": "头发与举起的手臂影响肩线，一侧腰下有垂褶，胯部最宽处没有完整入镜。",
+          "waistHip": "腰下束褶和一侧外垂的布片改变了上胯外边界。",
+          "bust": "胸前装饰密集并堆出多层褶，麦克风手臂及发辫挡住两侧。"
+        }
       }
     ],
     "praise": [
@@ -798,15 +904,21 @@
         "license": "CC BY 2.0 kr",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
         "date": "2010-12-29",
-        "caption": "黑色长袖和贴身长裤从肩部一直拍到鞋，腿较上身略长，腰到胯部逐渐展开。",
-        "vertical": 3,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "caption": "黑色西装外套、短装与贴腿长袜的舞台照，宋茜向一侧倾身。",
+        "vertical": null,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "上衣贴着胸廓过渡到侧面，有些反光。袖和裤包住四肢，不能观察放松肌腹或皮肤。"
+        "formNote": "一手抬起，斜裁外套下缘落到腿根，靴头被原图下沿截断。",
+        "exclusions": {
+          "vertical": "外套和裙装遮住腿根，靴底又被画面下沿截断。",
+          "shoulderHip": "身体侧倾，头发遮肩，西装前片向下延伸至一侧胯部。",
+          "waistHip": "西装在腰部扣合、下摆斜向外侧，不能沿衣边确定上胯。",
+          "bust": "西装翻领、长发和举起的手遮住胸部外形。"
+        }
       },
       {
         "src": "images/victoria-song/2.jpg",
@@ -816,15 +928,22 @@
         "license": "CC BY 2.0 kr",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0/kr/deed.en",
         "date": "2010-12-30",
-        "caption": "浅色紧身上衣与绿色短裤之间的腰带标出自然腰身，向下过渡到髋侧；脚部在画面外。",
+        "caption": "彩色紧身上衣与绿色短裤的舞台照，宋茜双臂举过头顶。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": 4,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "近正面能看出胸廓到上身的衔接，两臂举起、腿部承重，未按用力的肌肉形态计分。"
+        "formNote": "腰侧与短裤上胯局部外形可见。举臂和侧转使肩胯的横向距离发生变化。",
+        "visible": {
+          "waistHip": "近侧从紧身上衣的腰侧到短裤上胯的外缘连续可见，未取蝴蝶结作端点。"
+        },
+        "exclusions": {
+          "shoulderHip": "双臂举高，肩带着上身侧转，肩端与胯部宽度未在同一正面平面。",
+          "bust": "双臂举高牵动上衣，胸前又被发束、胸饰及领口叠层打断。"
+        }
       },
       {
         "src": "images/victoria-song/3.jpg",
@@ -834,15 +953,21 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2013-01-31",
-        "caption": "黑色连衣裙近侧腰线内收，向上胯打开；构图止于髋部，远侧和双腿看不全。",
+        "caption": "宋茜身穿黑色连衣裙，侧向镜头举手示意，画面截在胯部附近。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "胸侧到肋缘的线条平顺。挥手一侧的上臂靠近身侧，可见肌腹的起伏和皮肤外缘。"
+        "muscle": null,
+        "skin": null,
+        "formNote": "头发遮住前胸，近侧手臂屈肘举起，另一侧几乎不可见。",
+        "exclusions": {
+          "waistHip": "深色裙装在腰腹处离身，近侧手臂和画面下缘截断腰到胯侧的轮廓。",
+          "bust": "发束和举起的手盖住胸前边缘，黑色礼服的廓形无法单独判断。",
+          "muscle": "近侧手臂屈肘举起，远侧臂未清晰入镜。",
+          "skin": "近侧臂正在挥手，手肘屈曲且受正面闪光，远侧臂不可见。"
+        }
       }
     ],
     "praise": [
@@ -931,15 +1056,20 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "date": "2015-05-31",
-        "caption": "2015 年 hito 流行音乐奖现场，黄色连体裤两侧开口露出腰部，裤裆和鞋尖均可见，下身相对略长。",
-        "vertical": 4,
+        "caption": "2015 年 hito 流行音乐奖上，杨丞琳穿黄色阔腿连体裤，双臂举起。",
+        "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "衣身贴合胸廓到侧腰，胸前与躯干的相对量感可辨；肩头有荷叶饰，两臂抬高，未评肩胯或放松的肌肉。"
+        "formNote": "连体裤侧面的开口露出一小块腰部；高腰剪裁、大幅裤料及盖住鞋的裤脚，使真实腿根和双脚落地位置都无法可靠定位。",
+        "exclusions": {
+          "vertical": "阔腿裤遮住真实腿根和大部分鞋，无法定位胯点与实际落脚面；衣服的高腰线、裤裆线和鞋尖不能用作测量端点。",
+          "waistHip": "侧腰开口下即是外张的裤料，腰侧到上胯的身体外缘无法追踪。",
+          "bust": "胸前有大片悬垂荷叶裁片，双臂举高牵动衣身，无法定位真实胸廓。"
+        }
       },
       {
         "src": "images/rainie-yang/2.jpg",
@@ -949,7 +1079,7 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2009-10-03",
-        "caption": "在台北的掌机活动上，杨丞琳身穿黑色无袖上衣，双手与话筒挡住部分胸前，腰胯没有入镜。",
+        "caption": "台北掌机活动近照，杨丞琳穿黑色无袖上衣，双手及话筒在胸前。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
@@ -957,7 +1087,11 @@
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "双前臂靠拢，未佩臂带的一侧上臂自然靠近身体，肩到肘的肌腹较平缓，裸露皮肤的轮廓清楚。"
+        "formNote": "腰胯没有入镜；未戴臂带的一侧上臂靠近躯干，可见肩到肘的轮廓。",
+        "visible": {
+          "muscle": "未戴臂带一侧的上臂自然靠近躯干，肩下到肘上的两侧边缘均可辨认。",
+          "skin": "未戴臂带的肩下至肘上有一段裸露上臂，光线中仍可看清表面和轮廓。"
+        }
       },
       {
         "src": "images/rainie-yang/3.jpg",
@@ -967,15 +1101,19 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "date": "2013-03-26",
-        "caption": "演唱会近景中，杨丞琳侧身坐着，弯起的膝盖与白色演出服挡住躯干，腰臀与全身比例留空。",
+        "caption": "演唱会侧面近照，杨丞琳一手持麦克风，另一手托着下巴。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "近侧裸露上臂靠在身旁，肌腹轮廓较柔和，局部皮肤贴合可见；没有用持麦的前臂判断。"
+        "muscle": null,
+        "skin": null,
+        "formNote": "膝盖弯起并被演出服覆盖，近侧上臂略向前伸，手部正握麦克风。",
+        "exclusions": {
+          "muscle": "近侧手臂正持麦克风，另一臂支撑下巴，不能确认放松的肌腹形态。",
+          "skin": "两臂分别握麦、托腮，近侧肘部又有前景遮挡，没有清楚的放松肢段。"
+        }
       }
     ],
     "praise": [
@@ -1046,16 +1184,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-07",
-        "caption": "蓝色七号上衣与短裙的腰位、双膝与鞋都在画面内，下身略长。百褶裙向外展开，盖住了胯宽。",
-        "vertical": 3,
+        "caption": "程潇身穿蓝色号码上衣和白色百褶裙，分腿屈膝表演。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "上衣前襟贴身，胸廓宽度与躯干衔接自然；屈膝和手臂动作使肌肉外形随动作改变。",
-        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。"
+        "formNote": "裙腰和双鞋都在画面里，裙摆下看不到真实腿根；前臂和双手抬在胸前。",
+        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。",
+        "exclusions": {
+          "vertical": "百褶裙盖住腿根，分腿屈膝使躯干与双脚高度无法直接对照。",
+          "bust": "举在胸前的手、前臂与号码布重叠，上身侧倾，难以分辨两侧胸廓。"
+        }
       },
       {
         "src": "images/cheng-xiao/2.jpg",
@@ -1065,15 +1207,24 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-09-10",
-        "caption": "新村街头演出中，程潇的粉色合身马甲贴到上胯，腰部向外展开。肩部外缘与马甲下方贴身的髋部宽度接近，百褶裙下摆没有用于比较。",
+        "caption": "新村街头演出照，白衬衫、粉色马甲和白色百褶裙层叠在一起。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": 3,
-        "formNote": "马甲上半部顺着胸部外缘收回腰侧。双臂置于身后，腿在裙摆下自然站立，露出的大腿呈轻缓肌腹，皮肤边缘可辨。"
+        "formNote": "马甲用纽扣收腰、下摆放宽，不能把造型的轮廓当作腰胯。画面下缘仅露出一小段大腿。",
+        "visible": {
+          "skin": "裙摆以下至画面底部，近侧大腿外缘和裸露肌肤在自然光里可以分开。"
+        },
+        "exclusions": {
+          "shoulderHip": "马甲下摆和百褶裙在胯部向外张开，肩端也有头发遮挡。",
+          "waistHip": "马甲收腰裁片在胯部张开，不能追踪衣料下的腰胯转折。",
+          "bust": "上身为衬衫加有裁片的马甲，头发与衣料褶皱遮住胸廓外缘。",
+          "muscle": "画面只到大腿中段，裙摆挡住肌腹近端，下端又被裁掉，不能辨认完整肌腹过渡。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:170607_%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80_HAPPY_%EC%87%BC%EC%BC%80%EC%9D%B4%EC%8A%A4_(3).jpg",
@@ -1083,16 +1234,19 @@
         "author": "미의 기준",
         "date": "2017-06-07",
         "src": "images/cheng-xiao/3.jpg",
-        "caption": "《HAPPY》展示会，红色短上衣与白色系带裙装。",
-        "formNote": "短上衣的胸前至腰际有可辨的轮廓；双臂举过头顶，系带、话筒线和裙装都影响腰胯与放松肌肉的判断。",
+        "caption": "《HAPPY》展示会上的红色短上衣和白色系带裙装，双手在头上合拢。",
+        "formNote": "两臂举高，头发及号码贴布遮住部分衣身，不能据此判断自然胸型。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "exclusions": {
+          "bust": "双臂举过头顶明显牵拉胸前衣料，头发、号码贴布与外缘重叠。"
+        }
       }
     ],
     "praise": [
@@ -1167,16 +1321,25 @@
         "license": "CC BY-SA 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
         "date": "2016-09-09",
-        "caption": "慈善活动的正面全身照中，绿色上衣和贴髋长裙形成连续的肩、腰、胯外沿。裙摆遮住脚与腿的分界。",
+        "caption": "慈善活动照，刘亦菲身穿绿色上衣配及地粉裙，手包放在身前。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3,
-        "formNote": "上衣顺着胸廓到侧腰展开，两侧上臂自然向下，肌腹和皮肤外缘可辨；手包挡在身前。",
-        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。"
+        "skin": null,
+        "formNote": "腰部褶饰、高腰裁片和手包遮住身体转折。上臂露出，但远景细节有限。",
+        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。",
+        "visible": {
+          "muscle": "画面一侧上臂轻贴身体，从肩下至肘上的轮廓可以分辨。"
+        },
+        "exclusions": {
+          "shoulderHip": "腰前的褶饰和手包遮胯，上身也由成形领片勾勒，无法定位两侧真实边界。",
+          "waistHip": "腰部花饰、手臂和手包遮住腰侧至上胯，两件衣物在此叠合。",
+          "bust": "绿色上身在胸前有交叠裁片，接缝改变外观，无法独立判读胸廓。",
+          "skin": "原图人物在全身远景中，手臂窄，亮部细节不足以判断皮肤表面。"
+        }
       },
       {
         "src": "images/liu-yifei/2.jpg",
@@ -1186,15 +1349,22 @@
         "license": "CC BY-SA 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
         "date": "2017-04-12",
-        "caption": "白色斜肩上衣贴在胸廓两侧，手包所在处正好切断腰到胯的观察。",
+        "caption": "白色斜肩连衣裙的近照，刘亦菲双手在腰前托着手包。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 4,
-        "formNote": "双手握包时，上臂仍贴近身侧，可见肌肉由肩向肘的平缓过渡和贴合的皮肤轮廓。"
+        "formNote": "上臂自然靠在身旁。斜向拉链和面料剪裁勾出的胸前亮暗变化，不能还原胸廓。",
+        "visible": {
+          "muscle": "近正面可见上臂自然垂于身侧，肩下向肘收窄的连续轮廓清楚。",
+          "skin": "裸露上臂和肘上段近距离入镜，能辨认局部皮肤的外缘及明暗变化。"
+        },
+        "exclusions": {
+          "bust": "白色上身沿斜拉链形成平整的结构面，无法将裁片所撑起的体积与胸部外形分开。"
+        }
       },
       {
         "src": "images/liu-yifei/3.jpg",
@@ -1204,15 +1374,20 @@
         "license": "CC BY-SA 2.5",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
         "date": "2017-04-16",
-        "caption": "北京国际电影节的礼服上半段贴身，胸前从领口向外侧平顺展开。裙身蓬起，腰以下比例留空。",
+        "caption": "北京国际电影节现场，粉色珠饰礼服配宽大裙摆，刘亦菲侧前方入镜。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "双手轻合，近侧裸露上臂从肩向肘逐渐收窄，外侧皮肤贴着局部轮廓。"
+        "muscle": null,
+        "skin": null,
+        "formNote": "近侧手臂弯在身前，远侧手正接触裙身，胸前有密集硬质饰片。",
+        "exclusions": {
+          "bust": "交叠领口和密集珠饰覆盖礼服上身，胸廓边界与裁片塑形不可分。",
+          "muscle": "一侧手臂屈肘横在身前，另一侧正提裙，难确认一段自然放松的肢体。",
+          "skin": "一侧屈肘、另一侧提裙，强光下的远侧裸臂太窄，放松位置的细节不足。"
+        }
       }
     ],
     "praise": [
@@ -1281,16 +1456,19 @@
         "author": "Ytalex1000",
         "date": "2014-12-14",
         "src": "images/a-lin/1.jpg",
-        "caption": "台北《罪恶感》专辑签唱会，黄丽玲在户外身穿花纹短外套演唱。",
-        "formNote": "外套敞开，近侧上臂与前臂可以区分；躯干外沿受衣料遮挡。自然光下可见伸向前方的前臂皮肤贴合轮廓，演唱时的手臂发力未计分。",
+        "caption": "台北《罪恶感》专辑签唱会，黄丽玲穿花纹短外套，一手持麦、另一手向前伸出。",
+        "formNote": "袖口以下露出的前臂正在抬举，躯干和上臂大多被外套覆盖。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": 3,
-        "edit": "从原图裁取以本人为中心的画面，等比缩小。"
+        "skin": null,
+        "edit": "从原图裁取以本人为中心的画面，等比缩小。",
+        "exclusions": {
+          "skin": "近侧前臂握麦举起，另一侧伸手外展；袖口遮住上臂，没有可确认自然放松的区域。"
+        }
       },
       {
         "src": "images/a-lin/2.jpg",
@@ -1300,15 +1478,20 @@
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "date": "2015-02-08",
-        "caption": "深色无袖短裙的腰封与上胯外沿清楚，肩胯横向接近，腰部适度收束。画面只到膝下。",
+        "caption": "深色无袖短裙的舞台照，黄丽玲一手持麦，另一手举在胸前。",
         "vertical": null,
-        "shoulderHip": 3,
-        "waistHip": 3,
-        "bust": 3,
+        "shoulderHip": null,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "无袖裙上身贴合胸廓，胸外缘至躯干的过渡可见。抬手唱歌时两臂都在用力。"
+        "formNote": "裙身从腰带下向外放宽，前胸和腰际都被手臂部分遮挡。",
+        "exclusions": {
+          "shoulderHip": "身体侧转，且裙摆明显外展，无法确定正面两侧肩端与上胯宽度。",
+          "waistHip": "宽腰带以下为逐渐展开的 A 字裙，布边不能代表上胯外侧。",
+          "bust": "双手及前臂遮住胸前，裙身胸口另有深色立体结饰。"
+        }
       },
       {
         "src": "images/a-lin/3.jpg",
@@ -1318,15 +1501,19 @@
         "license": "CC BY-SA 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
         "date": "2014-10-24",
-        "caption": "纽约 CMJ 的白色演出服从胸口垂下，低处的荷叶下摆挡住真实胯宽。双脚未完整拍入。",
+        "caption": "纽约 CMJ 演出中的白色连衣裙，裙下有宽荷叶边，取景到膝下。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
+        "muscle": null,
         "skin": null,
-        "formNote": "胸前轮廓在衣料下仍可辨，裸露大腿近膝的肌腹有缓和的起伏；舞台色光使皮肤细节不稳。"
+        "formNote": "直筒上身与身体之间留有余量；舞台色光使裸腿上的边界较模糊。",
+        "exclusions": {
+          "bust": "直筒白衣从胸口向下垂，不能追踪胸部相对胸廓的外缘。",
+          "muscle": "裙边下的膝上大腿处在暗红色舞台光里，肌腹和背景难以区分。"
+        }
       }
     ],
     "praise": [
@@ -1376,15 +1563,22 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-05-20",
-        "caption": "白色短上衣下是窄腰头的深色下装，肩线、腰到上胯的轮廓可见，腿和双脚没有入镜。",
+        "caption": "白色衬衫配领带和深色下装，凑崎纱夏举起双手，身形侧向镜头。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": 3,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "胸廓到上身侧缘较平缓；举话筒与挥手时两臂都有动作，没有取放松状态的肌肉分。"
+        "formNote": "近侧腰部露出，上胯的贴身衣料轮廓可接续观察；衬衫和长发遮住肩胸。",
+        "visible": {
+          "waistHip": "画面左侧能从露出的腰侧连续追踪到深色贴身下装上胯的一段外缘。"
+        },
+        "exclusions": {
+          "shoulderHip": "身体侧转，长发和卷起的衣袖挡住肩端，两侧肩胯无法同时定位。",
+          "bust": "宽松衬衫前片和垂下的领带遮住胸部转折，双手又都举起。"
+        }
       },
       {
         "src": "images/sana-minatozaki/2.jpg",
@@ -1394,15 +1588,18 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-07-17",
-        "caption": "蓝条纹演出服在胸廓处贴合，腰以下为外展的裙摆，裙身的宽度不足以反映胯宽。",
+        "caption": "蓝色条纹不对称演出服，凑崎纱夏举起一臂，另一手向外摊开。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "上装一侧有荷叶边，另一侧胸廓与躯干的过渡可见。扬起的手臂和舞台色光限制了其余观察。"
+        "formNote": "单肩荷叶边和倾斜的衣身拼接线横过胸前。",
+        "exclusions": {
+          "bust": "斜向拼片和单肩荷叶边盖住前胸，举臂又牵动上衣，无法独立判断。"
+        }
       },
       {
         "title": "Minatozaki Sana performing at SAC 2016 01.jpg",
@@ -1412,16 +1609,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2016-02-27",
         "src": "images/sana-minatozaki/3.jpg",
-        "caption": "首尔综合艺术学校演出，凑崎纱夏穿红格纹背心和短裙，面向观众微笑，头顶到短靴均入镜。",
-        "formNote": "裙腰与上衣分界清楚，双腿完整，可观察上下身比例。格纹裙摆向外展，一只手臂举起，未按裙摆宽度和上臂姿势判断肩胯比例。",
+        "caption": "首尔演出中的格纹背心和短裙，取景包含头顶到黑色短靴。",
+        "formNote": "双脚完整入镜，但格纹裙向外展开，盖住腿根。",
         "edit": "整幅等比缩小。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "裙腰和膝盖可见，裙摆遮住实际胯点与腿根，不能以裙腰或裙边代替。"
+        }
       }
     ],
     "praise": [
@@ -1480,15 +1680,20 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-06-18",
-        "caption": "在 TWICELAND 返场时，名井南的牛仔短裤从裤裆到鞋完整入镜，下身在画面中相对略长。白色上衣在腰间堆叠。",
-        "vertical": 4,
+        "caption": "TWICELAND 返场时的短裤全身照，名井南穿厚底短靴，双腿前后迈开。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "大腿外侧到膝上的肌腹较平缓，皮肤顺着轮廓。宽松上衣和手中物品遮住腰胸与一侧肩胯。"
+        "muscle": null,
+        "skin": null,
+        "formNote": "短裤一侧被手中物品遮住，迈步时前后腿的距离和后跟高度不同。",
+        "exclusions": {
+          "vertical": "运动中一腿屈膝、一脚向后抬起，厚底短靴和迈步姿势使上下长度不可比。",
+          "muscle": "两腿在迈步中分别支撑和抬起，不能把此时的大腿肌腹当作放松外形。",
+          "skin": "舞台直光落在正在迈步的大腿，不能确认放松部位的皮肤外观。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:230415_Mina%27s_final_speech_at_%22Ready_to_Be%22_Tour_06.png",
@@ -1498,9 +1703,9 @@
         "author": "On the street",
         "date": "2023-04-15",
         "src": "images/mina-myoui/2.jpg",
-        "caption": "《Ready to Be》巡演谢幕发言，舞台上黑色短裙的单人全身照。",
-        "formNote": "取景包括头、短裙腰线、膝部和鞋跟，腿相对躯干略长；裙摆与袖口较宽，蓝色舞台光下的细部难以判读。",
-        "vertical": 3,
+        "caption": "《Ready to Be》巡演谢幕，名井南身穿深色短裙与高跟鞋。",
+        "formNote": "全身入镜，裙摆向两侧张开，蓝色舞台灯影响局部明暗。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
@@ -1508,7 +1713,10 @@
         "muscle": null,
         "skin": null,
         "kind": "公开活动录像的实拍画面，取自原摄影方以开放许可发布的视频。",
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "exclusions": {
+          "vertical": "短裙遮住腿根，鞋跟抬高身体，无法确定实际腿部起点和足跟高度。"
+        }
       },
       {
         "src": "images/mina-myoui/3.jpg",
@@ -1518,15 +1726,22 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2017-06-17",
-        "caption": "浅蓝色表演服的侧前方近照中，胸前到肋缘有连续的弧度，构图在上胯处截断，腿和完整后臀未入镜。",
+        "caption": "浅蓝色舞台装的侧前方近照，画面在上胯处截断。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "formNote": "贴身衣料显示胸廓的侧面量感；靠在身侧的上臂由袖口往肘收窄，局部皮肤有连续的贴合轮廓。"
+        "formNote": "上衣的宽翻领叠在前胸，近侧上臂则在袖口以下单独可见。",
+        "visible": {
+          "muscle": "近侧臂从袖口下自然垂至肘部，露出的上臂与前臂分界清楚。",
+          "skin": "近侧肘上至前臂上段清晰入镜，袖口下方和肘缘可见局部皮肤明暗。"
+        },
+        "exclusions": {
+          "bust": "宽翻领在胸前向外翘起，不能将衣料边缘当作前胸和胸廓的轮廓。"
+        }
       }
     ],
     "praise": [
@@ -1595,16 +1810,19 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-10-06",
         "src": "images/sakura-miyawaki/1.jpg",
-        "caption": "蚕室棒球场开球活动，宫胁咲良戴棒球帽、穿白球衣和浅色牛仔裤，微微转身面向镜头，头到双脚完整入镜。",
-        "formNote": "球衣下摆遮住腰头，但牛仔裤的裆线和双脚可辨，可大致观察腿身比例。一脚抬起，双臂举起，未以此判断肩宽或肌肉紧致。",
+        "caption": "蚕室棒球场开球活动，宫胁咲良穿球衣和牛仔裤，站在场地上抬起一脚。",
+        "formNote": "头和双鞋都入镜，但球衣遮住胯侧，身体侧转且一腿屈膝。",
         "edit": "整幅等比缩小。",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "vertical": "一脚抬离地面、两膝弯曲，球衣盖住胯部，无法定位自然站立时的腿部起点。"
+        }
       },
       {
         "src": "images/sakura-miyawaki/2.jpg",
@@ -1614,15 +1832,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2025-09-17",
-        "caption": "西雅图场的黑白实拍里，黑色短上衣与短下装之间露出腰腹，近侧腰到上胯的过渡可见。",
+        "caption": "西雅图演出的黑白舞台照，一臂高举，胸前有束带，画面前方有斜线穿过。",
         "vertical": null,
         "shoulderHip": null,
-        "waistHip": 3,
-        "bust": 3,
+        "waistHip": null,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "formNote": "上衣外缘显示胸廓与上身的相对宽度；举臂及侧移使肩线和肌肉形态发生变化，未评肩胯与放松状态。"
+        "formNote": "腰腹裸露，但身体侧移和双臂姿势改变了腰侧外形。",
+        "exclusions": {
+          "waistHip": "倾身举臂拉长一侧腰线，斜向前景物和短裙又遮住上胯侧缘。",
+          "bust": "胸前横跨宽束带和五金扣件，上缘还受头发遮住，难以排除服装塑形。"
+        }
       },
       {
         "src": "images/sakura-miyawaki/3.jpg",
@@ -1632,15 +1854,19 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "date": "2018-05-10",
-        "caption": "在上岩活动现场，宫胁咲良身穿短袖衬衫，近侧胳膊清楚，腰以下没有完整拍入。",
+        "caption": "上岩活动的侧面近照，宫胁咲良一手抬起，身穿宽松短袖衬衫。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
-        "formNote": "近侧上臂在身侧，皮肤与从袖口至肘的肌腹外缘清楚；衬衫宽松，胸部和侧面三段均未取分。"
+        "muscle": null,
+        "skin": null,
+        "formNote": "近侧袖口到肘部清楚，但前臂和手正在抬举；远侧肢体只露出一小段。",
+        "exclusions": {
+          "muscle": "近侧前臂抬起、肘部弯曲，上臂近端还在宽袖里，难判断放松肌腹。",
+          "skin": "近侧臂屈肘举手，袖口又盖住上臂大部，远侧臂被画面下缘截断。"
+        }
       }
     ],
     "praise": [
@@ -1702,16 +1928,19 @@
         "author": "David Lee from Redmond, WA, USA",
         "date": "2025-09-17",
         "src": "images/kazuha-nakamura/1.jpg",
-        "caption": "西雅图巡演，中村一叶在前景，浅色短上衣配紫色袖片和黑色工装裤。",
-        "formNote": "低角度取景，但裤腰、裆线、膝与双鞋均可辨认，下身在画面中略长。宽裤和上举手臂影响横向比例。",
-        "vertical": 3,
+        "caption": "西雅图巡演现场，中村一叶穿宽松黑色工装裤，双臂向上伸出。",
+        "formNote": "舞台下方仰拍，裤腰、宽裤裆和鞋面均入镜。",
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "exclusions": {
+          "vertical": "低机位仰拍放大下身，宽裤的裆线和裤腿不能定位真实胯点。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:20230707_LE_SSERAFIM%27s_Nakamura_Kazuha_airport_departure_07.jpg",
@@ -1722,17 +1951,25 @@
         "authorUrl": "https://www.youtube.com/@tenasia10",
         "date": "2023-07-07",
         "src": "images/kazuha-nakamura/2.jpg",
-        "caption": "仁川机场出发时的单人近照，黑色短上衣搭配低腰下装。",
-        "formNote": "上衣与裤腰之间的收束、下腹向上胯展开的过渡清楚。包和手臂挡住一侧胯宽，画面在上胯处截断，未提供腿长。",
+        "caption": "仁川机场出发时的近照，黑色短上衣与低腰下装之间露出一段腰腹。",
+        "formNote": "画面左侧腰部收束至上胯的边缘和垂下的上臂可见；包带、头发及衣片遮住胸侧。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": 3,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
-        "skin": 3,
+        "skin": null,
         "kind": "公开活动录像的实拍画面，取自原摄影方以开放许可发布的视频。",
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "visible": {
+          "waistHip": "画面左侧能从裸露腰侧连续追踪到裤腰及其下方贴合的上胯外缘。",
+          "muscle": "画面左侧的裸臂自然垂放，从肩峰至肘上轮廓完整。"
+        },
+        "exclusions": {
+          "bust": "黑色短上衣正面平直，长发和包带沿胸侧下垂，胸部外缘不清。",
+          "skin": "明亮背景和均匀照明使垂下的上臂表面层次很少，仅能辨认外形。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:04112026_Kazuha_pop-up_store_VIDIVICI_13.png",
@@ -1742,17 +1979,22 @@
         "author": "K-POPIT 케이팝잇",
         "date": "2026-11-04",
         "src": "images/kazuha-nakamura/3.jpg",
-        "caption": "VIDIVICI 公开活动，浅色无肩带礼服的单人留影。",
-        "formNote": "肩部与胸前接续的轮廓清楚，近侧露出的上臂有平缓过渡；前臂横过身前，衣料和取景遮住髋部。",
+        "caption": "VIDIVICI 活动照，中村一叶穿浅色无肩带礼服，一手举起产品，另一手托住肘部。",
+        "formNote": "领口呈折叠的硬挺结构，双臂都有支撑动作。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
-        "muscle": 3,
-        "skin": 3,
+        "muscle": null,
+        "skin": null,
         "kind": "公开活动录像的实拍画面，取自原摄影方以开放许可发布的视频。",
-        "edit": "保留原始画幅，等比保存为 JPEG。"
+        "edit": "保留原始画幅，等比保存为 JPEG。",
+        "exclusions": {
+          "bust": "硬挺领口和前襟折片构成胸前外形，不能判断衣料下的胸廓。",
+          "muscle": "一手举产品，另一前臂横在腰前托肘，没有可确认放松的肢段。",
+          "skin": "一侧托肘、另一侧举物，局部皮肤处在弯曲或受压状态。"
+        }
       }
     ],
     "praise": [
@@ -1819,16 +2061,23 @@
         "title": "杨幂 ELLE30周年风尚大典 （5）.jpg",
         "author": "Mercury水星記·杨幂",
         "date": "2018-09-06",
-        "caption": "ELLE 周年活动留影，正面取景至大腿。",
-        "formNote": "手臂垂放，可看上臂肌肉与皮肤的过渡及胸廓正面。腰带下的褶裙撑开，胯宽受面料影响。",
+        "caption": "ELLE 周年活动的正面照，杨幂穿珠饰连衣裙，两手自然垂放。",
+        "formNote": "一侧裸露上臂从肩到肘完整入镜。蕾丝、珠饰与交叉装饰覆盖礼服胸前。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "src": "images/yang-mi/1.jpg"
+        "src": "images/yang-mi/1.jpg",
+        "visible": {
+          "muscle": "画面右侧上臂从裸肩自然下垂，肩下至肘的两侧边界清晰。",
+          "skin": "同侧放松的上臂与浅色背板有清楚边界，肤面和肘部局部明暗可辨。"
+        },
+        "exclusions": {
+          "bust": "密集珠饰、交叉带和蕾丝覆盖胸前，头发还遮住一边，无法分出胸部与装饰边缘。"
+        }
       },
       {
         "source": "https://commons.wikimedia.org/wiki/File:Yang_Mi_for_Haagen_Dazs_03.png",
@@ -1839,17 +2088,20 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "date": "2024-06-07",
         "src": "images/yang-mi/2.jpg",
-        "caption": "哈根达斯广告影像中的单人近景，粉色宽肩带礼服，朝侧前方取景。",
-        "formNote": "露出的锁骨和胸廓上部可与衣领处的胸部轮廓对照。领口有褶饰，画面止于上身，棚拍布光下不评价皮肤紧致。",
+        "caption": "哈根达斯广告影像的单人近景，杨幂身穿粉色礼服，向侧前方看。",
+        "formNote": "可见颈肩与部分胸口，宽幅褶饰和取景下缘盖住其余胸廓。",
         "kind": "品牌视频实拍帧；日期据来源所载。",
         "edit": "以维基共享资源发布的整幅视频帧等比缩小并转为 JPEG。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "bust": "粉色礼服领口横向堆褶，画面又截在上身，不能判断胸前至胸廓的完整过渡。"
+        }
       },
       {
         "source": "https://www.flickr.com/photos/69052650@N02/16267764908",
@@ -1860,17 +2112,20 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
         "date": "2015-01-12",
         "src": "images/yang-mi/3.jpg",
-        "caption": "女性传媒大奖颁奖现场，杨幂身穿白色裙装，手持证书和奖杯的单人正面照。",
-        "formNote": "近正面取景，双肩端点与白裙上段两侧的胯线清楚，肩和胯的宽度接近。双臂和证书挡住腰腹及胸前的一部分。",
+        "caption": "女性传媒大奖现场，杨幂穿白色裙装，在身前手持证书和奖杯。",
+        "formNote": "裙腰以下可见垂褶；头发和白色短袖覆盖部分肩部，髋部只拍到上段。",
         "kind": "联合国妇女署亚太区域办公室现场摄影。",
         "edit": "使用摄影方发布的 1024 像素整幅 JPEG。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": null
+        "skin": null,
+        "exclusions": {
+          "shoulderHip": "头发与宽短袖挡住肩端，裙装侧面布褶和画面下缘遮住真实胯宽。"
+        }
       }
     ],
     "measurements": [
@@ -1956,16 +2211,20 @@
         "author": "台南市政府新闻及国际关系处",
         "license": "台南市政府网站资料开放授权",
         "licenseUrl": "https://data.tainan.gov.tw/About?id=e91a821f-f3f2-4ce7-931f-02ca16118579",
-        "caption": "南瀛草地音乐会，牛仔上衣与长裤的舞台近景。",
-        "formNote": "上衣和裤腰之间留有完整腰腹线，胸前轮廓和一侧肩臂清楚。宽裤遮挡臀侧，抬起的手臂未用于判断放松肌肉。",
+        "caption": "南瀛草地音乐会的舞台照，郭书瑶穿牛仔上衣和长裤，双手抬在身前。",
+        "formNote": "人物在横幅远景中，身后还有另一位表演者，舞台背光使肩臂细节较少。",
         "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
-        "skin": 3,
-        "src": "images/kuo-shu-yao/1.jpg"
+        "skin": null,
+        "src": "images/kuo-shu-yao/1.jpg",
+        "exclusions": {
+          "bust": "牛仔上衣前片有明显接缝，远景中举起的双手又遮住部分胸前，难以分开衣料与轮廓。",
+          "skin": "人物在宽幅远景中较小，手臂抬起，强烈背光影响局部皮肤细节。"
+        }
       },
       {
         "source": "https://www.flickr.com/photos/97259196@N07/21111877556",
@@ -1976,16 +2235,23 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-nd/2.0/",
         "date": "2015-09-04",
         "src": "images/kuo-shu-yao/2.jpg",
-        "vertical": 3,
+        "vertical": null,
         "shoulderHip": null,
         "waistHip": null,
         "bust": null,
         "sCurve": null,
         "muscle": 3,
         "skin": 3,
-        "caption": "电视活动红毯，花色短装的侧前方全身照。",
-        "formNote": "短裙露出大腿与小腿，腰部位置可辨，鞋跟使下身显长。垂下的手臂轮廓可见，腰后和髋侧被荷叶边遮住。",
-        "edit": "使用摄影方提供的 1024 像素整幅照片。"
+        "caption": "电视活动红毯的侧前方全身照，花色短装配厚底高跟鞋，双脚前后错开。",
+        "formNote": "近侧手臂向下，另一只手轻搭在它的肘旁；荷叶边和裙摆盖住胯部。",
+        "edit": "使用摄影方提供的 1024 像素整幅照片。",
+        "visible": {
+          "muscle": "近侧上臂顺肩向下，近肘外侧和肩下的轮廓均可见。",
+          "skin": "近侧裸露肩和上臂清楚入镜，手指接触位置以上的放松肤面可辨。"
+        },
+        "exclusions": {
+          "vertical": "短裙和腰间荷叶边遮住腿根，厚底高跟鞋及错步都改变脚与躯干的相对高度。"
+        }
       },
       {
         "date": "2023-12-09",
@@ -1994,17 +2260,24 @@
         "author": "新北市政府观光旅游局",
         "license": "政府资料开放授权条款第 1 版",
         "licenseUrl": "https://www.ntpc.gov.tw/ch/home.jsp?id=a1e9c949d23835d7",
-        "caption": "2023 新北欢乐耶诞城演唱会，粉色短上衣与同色长裤的正面独照。",
-        "formNote": "双臂与躯干分开，肩端和贴身裤装上段的胯线均可辨认，两者宽度接近。身体略有侧倾，照片在膝上截断。",
+        "caption": "新北欢乐耶诞城演唱会，郭书瑶穿粉色短上衣和长裤，双臂与身侧分开。",
+        "formNote": "腰部及贴合的裤装上胯能看到；长发盖住一侧肩，上衣在胸前横向起褶。",
         "vertical": null,
-        "shoulderHip": 3,
+        "shoulderHip": null,
         "waistHip": 3,
-        "bust": 3,
+        "bust": null,
         "sCurve": null,
         "muscle": null,
         "skin": null,
         "src": "images/kuo-shu-yao/3.jpg",
-        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。"
+        "edit": "根据原图许可收紧四周取景，保留本人的原有可见部位。",
+        "visible": {
+          "waistHip": "露出的两侧腰线与粉色长裤贴合的上胯边缘连续可见，双臂未挡住腰胯。"
+        },
+        "exclusions": {
+          "shoulderHip": "长发遮住画面右侧肩端，无法比较双肩的实际宽度与胯宽。",
+          "bust": "上衣在胸前绷出横褶，单肩带和长发遮住一边，无法排除衣料对形状的影响。"
+        }
       }
     ],
     "measurements": [

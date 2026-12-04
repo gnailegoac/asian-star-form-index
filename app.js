@@ -1,4 +1,4 @@
-import { ageOn, selectionDate, batches, dimensions, measurementText, photoContributions, photoTitle, rankPeople } from "./scoring.mjs?v=8";
+import { ageOn, selectionDate, batches, dimensions, measurementText, photoTitle, photoUsage, rankPeople } from "./scoring.mjs?v=9";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
@@ -118,13 +118,17 @@ function photoEvidence(photo, index, person) {
   const credit = external(photo.source, "原始来源", photoTitle(photo));
   const license = external(photo.licenseUrl, photo.license);
   const author = photo.authorUrl ? external(photo.authorUrl, photo.author) : h(photo.author);
-  const contributions = photoContributions(person, photo);
+  const observations = dimensions.map(({ key, label }) => {
+    if (photo.visible?.[key]) return `<p>${h(label)} · ${h(photo.visible[key])}</p>`;
+    if (photo.exclusions?.[key]) return `<p>${h(label)}未采用 · ${h(photo.exclusions[key])}</p>`;
+    return "";
+  }).join("");
   return `<figure>
     <button type="button" class="detail-img" aria-haspopup="dialog" aria-controls="photo-viewer" aria-label="放大${h(person.name)}的照片 ${index + 1}"><img${imageFit(photo)} src="${photoUrl(photo)}" alt="${h(photo.caption)}"></button>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
       <p class="observation">${h(photo.caption)}</p>
       <details class="photo-detail"><summary>逐图观察</summary><p class="observation">${h(photo.formNote)}</p>
-      <p class="photo-score">${contributions ? "本张计入总分 · " + h(contributions) : "本张仅作图录展示。"}</p></details>
+      <p class="photo-score">${h(photoUsage(person,photo))}</p>${observations}</details>
       <div class="credits">摄影 / ${author}<br>${credit} · ${license}${photo.kind ? "<br>" + h(photo.kind) : ""}${photo.edit ? "<br>" + h(photo.edit) : ""}</div>
     </figcaption></figure>`;
 }
@@ -162,7 +166,14 @@ function dimensionBasis(detail, person, key) {
       (related ? reportEvidence(related, person, "相关口碑") : "");
   }
   if (textEstimate) return reportEvidence(textEstimate, person, "按文字估评");
-  if (detail.basis === "photo") return `<small>照片 ${detail.photoNumbers.join("、")}</small>`;
+  if (detail.basis === "photo") {
+    const note = detail.photoCapped ? " · 单场按三档计" : detail.count === 1 ? " · 单图估评" : "";
+    return `<small>照片 ${detail.photoNumbers.join("、")}${note}</small>`;
+  }
+  if (reference?.photoComparisons) {
+    const sample = reference.photoComparisons.map(p => h(p.name) + "（照片 " + p.photoNumbers.join("、") + "，" + p.points.toFixed(1) + " 分）").join("、");
+    return `<details class="text-estimate"><summary>参考值 · ${reference.sampleSize} 人中位数</summary><p>本项缺少个人依据。按${sample}的合格照片分别估分，取中位数。</p></details>`;
+  }
   return `<small>参考值 · ${reference.sampleSize} 人中位数</small>`;
 }
 
@@ -229,13 +240,13 @@ function closeProfile() {
 
 async function start() {
   const sets = await Promise.all(batches.map(async name => {
-    const response = await fetch(`data/${name}.json?v=8`);
+    const response = await fetch(`data/${name}.json?v=9`);
     if (!response.ok) throw new Error("无法载入榜单数据");
     return response.json();
   }));
   people = rankPeople(sets.flat());
-  const withReferences = people.filter(person => person.referenceCount > 0).length;
-  $("issue-summary").textContent = `${people.length} 位按七项综合分排名，其中 ${withReferences} 位有分项采用本期参考值。点击人物可查看评分依据。`;
+  const referenceItems = people.reduce((sum,person) => sum + person.referenceCount,0);
+  $("issue-summary").textContent = `${people.length} 位人物共 ${people.length * dimensions.length} 个分项，其中 ${referenceItems} 项因个人依据不足而采用本期参考值。点击人物可查看每项的依据。`;
   $("criteria").innerHTML = dimensions.map(d => `<div class="criterion"><dt>${h(d.label)}</dt><dd>${d.weight}<span>%</span></dd></div>`).join("");
   for (const [select, key] of [[market,"market"], [field,"field"]]) {
     const values = [...new Set(people.map(p => p[key]))].sort((a,b) => a.localeCompare(b,"zh-CN"));
