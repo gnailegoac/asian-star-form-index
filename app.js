@@ -1,4 +1,4 @@
-import { ageOn, selectionDate, batches, dimensions, measurementText, photoTitle, rankPeople } from "./scoring.mjs?v=7";
+import { ageOn, selectionDate, batches, dimensions, measurementText, photoContributions, photoTitle, rankPeople } from "./scoring.mjs?v=8";
 
 const $ = id => document.getElementById(id);
 const profile = $("profile");
@@ -118,12 +118,13 @@ function photoEvidence(photo, index, person) {
   const credit = external(photo.source, "原始来源", photoTitle(photo));
   const license = external(photo.licenseUrl, photo.license);
   const author = photo.authorUrl ? external(photo.authorUrl, photo.author) : h(photo.author);
+  const contributions = photoContributions(person, photo);
   return `<figure>
     <button type="button" class="detail-img" aria-haspopup="dialog" aria-controls="photo-viewer" aria-label="放大${h(person.name)}的照片 ${index + 1}"><img${imageFit(photo)} src="${photoUrl(photo)}" alt="${h(photo.caption)}"></button>
     <figcaption><span class="photo-index">PHOTO 0${index + 1}${photo.date ? " / " + h(photo.date) : ""}</span>
       <p class="observation">${h(photo.caption)}</p>
-      <details class="photo-detail"><summary>逐图评分</summary><p class="observation">${h(photo.formNote)}</p>
-      <p class="photo-score">${dimensions.map(d => `${d.short} ${photo[d.key] === null ? "无法判断" : photo[d.key] + "/4"}`).join(" · ")}</p></details>
+      <details class="photo-detail"><summary>逐图观察</summary><p class="observation">${h(photo.formNote)}</p>
+      <p class="photo-score">${contributions ? "本张计入总分 · " + h(contributions) : "本张仅作图录展示。"}</p></details>
       <div class="credits">摄影 / ${author}<br>${credit} · ${license}${photo.kind ? "<br>" + h(photo.kind) : ""}${photo.edit ? "<br>" + h(photo.edit) : ""}</div>
     </figcaption></figure>`;
 }
@@ -144,20 +145,24 @@ function publicData(person) {
   return `<section class="public-data"><h3>公开身体数据</h3>${scanRow}${rows ? '<ul>' + rows + '</ul>' : '<p>本期查阅范围内，尚无可核实的公开尺寸。</p>'}<details><summary>资料说明与来源</summary>${notes}<p>${links}</p></details></section>`;
 }
 
-function dimensionBasis(detail, person) {
+function reportEvidence(estimate, person, label) {
+  const links = estimate.sources.map(url => {
+    const report = person.praise.find(item => item.source === url);
+    return external(url, report?.publisher || new URL(url).hostname.replace(/^www\./, ""), report?.date);
+  });
+  return `<details class="text-estimate"><summary>${label}</summary><p>${h(estimate.note)}</p><p>${links.join(" · ")}</p></details>`;
+}
+
+function dimensionBasis(detail, person, key) {
   const { measured, textEstimate, reference } = detail;
   if (measured) {
     const label = measured.method === "bustWaistHip" ? "按三围评估" : measured.method === "scan" ? "按三维体扫评估" : "按公开尺寸评估";
-    return `<small>${external(measured.record.source, label, measured.record.label)}</small>`;
+    const related = person.textEstimates?.[key];
+    return `<small>${external(measured.record.source, label, measured.record.label)}</small>` +
+      (related ? reportEvidence(related, person, "相关口碑") : "");
   }
-  if (detail.count) return `<small>照片 ${detail.photoNumbers.join("、")}</small>`;
-  if (textEstimate) {
-    const links = textEstimate.sources.map(url => {
-      const report = person.praise.find(item => item.source === url);
-      return external(url, report?.publisher || new URL(url).hostname.replace(/^www\./, ""), report?.date);
-    });
-    return `<details class="text-estimate"><summary>按文字估评</summary><p>${h(textEstimate.note)}</p><p>${links.join(" · ")}</p></details>`;
-  }
+  if (textEstimate) return reportEvidence(textEstimate, person, "按文字估评");
+  if (detail.basis === "photo") return `<small>照片 ${detail.photoNumbers.join("、")}</small>`;
   return `<small>参考值 · ${reference.sampleSize} 人中位数</small>`;
 }
 
@@ -168,7 +173,7 @@ function openProfile(person) {
     </div><div class="profile-total"><b>${scoreText(person)}</b><span>综合分 / 100</span><small class="score-note">${evidenceSummary(person)}</small></div></div>
     <div class="breakdown">${dimensions.map(d => {
       const detail = person.breakdown[d.key];
-      return `<div><span>${h(d.label)}</span><b>${detail.points.toFixed(1)} / ${d.weight}</b>${dimensionBasis(detail, person)}</div>`;
+      return `<div><span>${h(d.label)}</span><b>${detail.points.toFixed(1)} / ${d.weight}</b>${dimensionBasis(detail, person, d.key)}</div>`;
     }).join("")}</div>
     ${praiseEvidence(person)}
     ${publicData(person)}
@@ -224,7 +229,7 @@ function closeProfile() {
 
 async function start() {
   const sets = await Promise.all(batches.map(async name => {
-    const response = await fetch(`data/${name}.json?v=7`);
+    const response = await fetch(`data/${name}.json?v=8`);
     if (!response.ok) throw new Error("无法载入榜单数据");
     return response.json();
   }));

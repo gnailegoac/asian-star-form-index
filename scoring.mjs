@@ -10,7 +10,7 @@ export const dimensions = [
   { key: "shoulderHip", label: "肩胯比例", short: "肩胯", weight: 15, description: "以肩宽与胯宽接近为参照。采用同口径的横向宽度，或在接近正面的实拍中观察。" },
   { key: "waistHip", label: "腰胯轮廓", short: "腰胯", weight: 15, description: "以腰侧适度内收、向胯部平顺展开为参照。有同次可比的腰围和臀围时优先用腰臀比评定，实拍补充局部形状。" },
   { key: "bust", label: "胸部比例与轮廓", short: "胸部", weight: 15, description: "观察胸部相对于胸廓和上身的量感与轮廓过渡。同期胸围与下胸围可辅助描述量感，各种胸型都可以得到高分。" },
-  { key: "sCurve", label: "S 型曲线", short: "S 型", weight: 20, description: "在自然站立的侧面或接近侧面实拍中，观察胸前、腰侧与臀后三段起伏能否连贯过渡。可追溯的自然站立三维体扫可直接观察侧面。缺少直接轮廓时，以同次公开的胸、腰、臀围评估腰部相对收束，标注“按三围评估”。" },
+  { key: "sCurve", label: "S 型曲线", short: "S 型", weight: 20, description: "自然站姿三维体扫可直接观察侧面。同次公开的胸、腰、臀围可评估腰部相对收束，标为“按三围评估”。缺少这两类数据时先看描述整体曲线的具体口碑，其次才观察自然站立的侧面实拍。" },
   { key: "muscle", label: "肌肉线条紧致感", short: "肌肉", weight: 10, description: "观察放松部位的肌腹起伏与两端过渡。注明日期与方法的身体成分测量可作背景；肌力或训练频率不换算为分数。" },
   { key: "skin", label: "皮肤外观紧致感", short: "皮肤", weight: 5, description: "在适宜光线下看放松部位的皮肤与局部轮廓是否贴合。肤色、毛孔、正常关节折纹均不计分，明显修图或无法分辨时留空。" }
 ];
@@ -50,7 +50,7 @@ export function measuredRatings(person) {
       if (method === "bustWaistHip") {
         const { bust, waist, hip } = record.values;
         if (![bust,waist,hip].every(n => Number.isFinite(n) && n > 0)) throw new Error(person.id + " 缺少同次胸腰臀围");
-        if (person.contourScan || person.photos?.some(photo => Number.isInteger(photo.sCurve))) continue;
+        if (person.contourScan) continue;
         if (results.sCurve) throw new Error(person.id + " 重复使用三围");
         const a = waist / bust, b = waist / hip;
         const ga = ratioGrade(a,ratioRules.bustWaistHip), gb = ratioGrade(b,ratioRules.bustWaistHip);
@@ -91,9 +91,14 @@ export function scoreBasis(detail) {
     return label + " · " + formula + " → " + grade + "/4";
   }
   if (detail.textEstimate) return "按文字估评 · " + detail.textEstimate.grade + "/4 · " + detail.textEstimate.note;
-  if (detail.reference) return "本期参考值 · " + detail.reference.sampleSize + " 位有尺寸或实拍依据者的该项中位数";
+  if (detail.reference) return "本期参考值 · " + detail.reference.sampleSize + " 位按尺寸或照片计分者的该项中位数";
   if (!detail.count) return "待补证据";
   return "仅据照片 " + detail.photoNumbers.join("、") + " · (" + detail.photoValues.join(" + ") + ") ÷ " + detail.count;
+}
+
+export function photoContributions(person, photo) {
+  return dimensions.filter(d => person.breakdown[d.key].basis === "photo" && Number.isInteger(photo[d.key]))
+    .map(d => d.short + " " + photo[d.key] + "/4").join(" · ");
 }
 
 export function issueSummary(ranking) {
@@ -103,14 +108,14 @@ export function issueSummary(ranking) {
   const measuredAxes = [...new Set(fromMeasurements)].join("、");
   const measuredSummary = fromMeasurements.length ? `其中 ${fromMeasurements.length} 笔分项得分直接由成组尺寸算出，涉及${measuredAxes}。` : "目前可核实的尺寸均作背景资料。";
   const fromThree = ranking.filter(p => p.breakdown.sCurve.measured?.method === "bustWaistHip").length;
-  const fromSide = ranking.filter(p => !p.breakdown.sCurve.measured && p.breakdown.sCurve.count).length;
+  const fromSide = ranking.filter(p => p.breakdown.sCurve.basis === "photo").length;
   const fromScan = ranking.filter(p => p.breakdown.sCurve.measured?.method === "scan").length;
   const shapeText = ranking.filter(p => p.breakdown.sCurve.textEstimate).length;
   const shapeReference = ranking.filter(p => p.breakdown.sCurve.reference).length;
   const shapeSummary = `S 型曲线有 ${fromSide} 位依据侧面实拍、${fromThree} 位按三围评估${fromScan ? "、" + fromScan + " 位依据三维体扫" : ""}、${shapeText} 位按文字估评、${shapeReference} 位采用参考值。`;
-  const withReference = ranking.filter(p => p.referenceCount > 0).length;
-  const fromText = ranking.reduce((n,p) => n + p.textCount, 0);
-  return `本期 ${ranking.length} 位均参与综合排名。公开身体数据共 ${records} 条，涉及 ${withData} 位。${measuredSummary}${shapeSummary}共 ${fromText} 个分项按文字估评，${withReference} 位的总分含本期参考值。`;
+  const cells = ranking.flatMap(p => Object.values(p.breakdown));
+  const count = basis => cells.filter(d => d.basis === basis).length;
+  return `本期 ${ranking.length} 位均参与综合排名。共 ${cells.length} 个计分项，${count("measurement")} 项按公开数据换算，${count("text")} 项按具体口碑估评，${count("photo")} 项依据照片，${count("reference")} 项采用参考值。公开身体数据共 ${records} 条，涉及 ${withData} 位。${measuredSummary}${shapeSummary}`;
 }
 
 export const batches = ["east", "korea", "south"];
@@ -131,36 +136,44 @@ export function rankPeople(people) {
   const records = people.map(person => {
     const measured = measuredRatings(person);
     const breakdown = {};
+    let textCount = 0;
     for (const { key, weight } of dimensions) {
       const values = person.photos.map(photo => photo[key]).filter(Number.isInteger);
       const photoNumbers = person.photos.flatMap((photo, i) => Number.isInteger(photo[key]) ? [i + 1] : []);
       // Units of 1/48 represent each three-photo average and each even-sample median exactly.
-      let units = null;
-      if (measured[key]) units = weight * measured[key].grade * 12;
-      else if (values.length) units = weight * values.reduce((a,b) => a+b,0) * (12 / values.length);
-      breakdown[key] = { count: values.length, photoNumbers, photoValues: values, measured: measured[key], units };
+      const detail = { count: values.length, photoNumbers, photoValues: values, measured: measured[key], basis: null, units: null };
+      const estimate = person.textEstimates?.[key];
+      if (measured[key]) {
+        detail.basis = "measurement";
+        detail.units = weight * measured[key].grade * 12;
+      } else if (estimate) {
+        if (!Number.isInteger(estimate.grade) || estimate.grade < 0 || estimate.grade > 4) throw new Error(person.id + " 文字估评档位无效");
+        detail.basis = "text";
+        detail.textEstimate = estimate;
+        detail.units = weight * estimate.grade * 12;
+        textCount++;
+      } else if (values.length) {
+        detail.basis = "photo";
+        detail.units = weight * values.reduce((a,b) => a+b,0) * (12 / values.length);
+      }
+      breakdown[key] = detail;
     }
-    return { ...person, breakdown, textCount: 0, referenceCount: 0 };
+    return { ...person, breakdown, textCount, referenceCount: 0 };
   });
 
-  for (const { key, weight } of dimensions) {
-    const observed = records.map(p => p.breakdown[key].units).filter(Number.isInteger).sort((a,b) => a-b);
+  for (const { key } of dimensions) {
+    const observed = records.map(p => p.breakdown[key])
+      .filter(d => d.basis === "measurement" || d.basis === "photo")
+      .map(d => d.units).sort((a,b) => a-b);
     const middle = Math.floor(observed.length / 2);
     const median = observed.length ? (observed[middle] + observed[Math.floor((observed.length-1)/2)]) / 2 : null;
     for (const person of records) {
       const detail = person.breakdown[key];
-      if (detail.units === null) {
-        const estimate = person.textEstimates?.[key];
-        if (estimate) {
-          if (!Number.isInteger(estimate.grade) || estimate.grade < 0 || estimate.grade > 4) throw new Error(person.id + " 文字估评档位无效");
-          detail.textEstimate = estimate;
-          detail.units = weight * estimate.grade * 12;
-          person.textCount++;
-        } else if (median !== null) {
-          detail.reference = { sampleSize: observed.length, points: median / 48 };
-          detail.units = median;
-          person.referenceCount++;
-        }
+      if (detail.units === null && median !== null) {
+        detail.basis = "reference";
+        detail.reference = { sampleSize: observed.length, points: median / 48 };
+        detail.units = median;
+        person.referenceCount++;
       }
       detail.points = detail.units === null ? null : detail.units / 48;
     }

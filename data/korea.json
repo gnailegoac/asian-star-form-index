@@ -93,7 +93,24 @@
         "publisher": "TenAsia",
         "summary": "TenAsia 点评泰妍新发的一组生活照，特别指出运动装自拍中躯干呈现的饱满曲线。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 3,
+        "note": "FashionN 在 2025 年针织上衣造型中点出腰侧明显收窄；报道未具体描述胯部展开。",
+        "sources": [
+          "https://m.fashionn.com/board/read.php?number=57412&table=style"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "2024 年 1 月的音乐节目造型报道专门称赞腹肌；FashionN 在 2025 年 8 月另一组针织上衣照片中，再次点名紧实清楚的腹肌线条。",
+        "sources": [
+          "https://www.chosun.com/entertainments/broadcast/2024/01/14/WYOX5QCAS3OOI4NHT2NA5GFMVE/",
+          "https://m.fashionn.com/board/read.php?number=57412&table=style"
+        ]
+      }
+    }
   },
   {
     "id": "im-yoon-ah",
@@ -189,7 +206,25 @@
         "publisher": "NEWSIS",
         "summary": "NEWSIS 点评允儿在城市露台拍摄的一组近照，称她的腰线和手臂线条格外引人注目。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 4,
+        "note": "《每日经济》用长四肢与全身轮廓说明黑礼服里的身材比例；《自由时报》在 2026 年另一组短裙造型中再次点名修长双腿和全身比例。",
+        "sources": [
+          "https://www.mk.co.kr/news/entertain/11228664",
+          "https://istyle.ltn.com.tw/article/40744"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "《每日经济》点评黑礼服的腰线，NEWSIS 也在另一组日常照中指出腰侧收束。两篇着重腰部，没有比较上下胯幅度。",
+        "sources": [
+          "https://www.mk.co.kr/news/entertain/11228664",
+          "https://www.newsis.com/view/NISX20261113_0003866705"
+        ]
+      }
+    }
   },
   {
     "id": "kim-hyoyeon",
@@ -285,7 +320,24 @@
         "publisher": "NEWSIS",
         "summary": "NEWSIS 点评孝渊穿黑色短上衣的新照，称她紧实的腹肌与利落的腰线令人赞叹。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "TenAsia 在巴厘岛度假照中特别指出平坦腹部上的清楚肌肉线条；NEWSIS 在次年另一组短上衣近照里也称赞了紧实腹肌。",
+        "sources": [
+          "https://www.tenasia.co.kr/article/2024092324824",
+          "https://www.newsis.com/view/NISX20250221_0003073720"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "NEWSIS 在黑色短上衣照片中点出清晰利落的腰线，报道对胯部展开着墨有限。",
+        "sources": [
+          "https://www.newsis.com/view/NISX20250221_0003073720"
+        ]
+      }
+    }
   },
   {
     "id": "sunmi",
@@ -297,6 +349,28 @@
         "sources": [
           "https://biz.chosun.com/entertainment/tv/2024/05/26/SCHLT3HFVKIPMKJ5US5RODVB6U/",
           "https://www.newsis.com/view/NISX20241118_0002962525"
+        ]
+      },
+      "vertical": {
+        "grade": 4,
+        "note": "udnSTYLE 在 2024 年单曲宣传时记录了长腿和突出比例的口碑；Xports News 在 2026 年首尔 Waterbomb 报道中也专门写到修长的腿部线条。",
+        "sources": [
+          "https://style.udn.com/style/story/8065/8009134",
+          "https://www.xportsnews.com/article/2176820"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "udnSTYLE 在《Balloon in Love》宣传照中明确点出了上胸部的饱满轮廓；报道讨论的是该组照片呈现的外观。",
+        "sources": [
+          "https://style.udn.com/style/story/8065/8009134"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "《朝鲜 Biz》刊载的排练前日常照报道点出腰侧明显收束，能支持腰线这一部分的判断。",
+        "sources": [
+          "https://biz.chosun.com/entertainment/tv/2024/05/26/SCHLT3HFVKIPMKJ5US5RODVB6U/"
         ]
       }
     },
@@ -516,7 +590,24 @@
         "publisher": "News1（《Financial News》刊载）",
         "summary": "News1 摄影记者在首尔圣水洞的品牌活动报道里称赞秀智的全身比例，称其轮廓与秋日光线相衬。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 4,
+        "note": "TV Report 在 2026 年 6 月的近照中特别点名修长的腿和上下比例；Newsen 在 12 月另一组长裙、长靴造型中也指出她下身仍显修长、全身比例协调。",
+        "sources": [
+          "https://news.nate.com/view/20260617n18743",
+          "https://www.newsen.com/news_view.php?uid=202612010924575710"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "Newsen 点出长裙造型呈现的腰侧收束；报道没有进一步比较腰与胯部的宽度。",
+        "sources": [
+          "https://www.newsen.com/news_view.php?uid=202612010924575710"
+        ]
+      }
+    }
   },
   {
     "id": "iu",
@@ -625,7 +716,16 @@
         "publisher": "Pickcon（朝鲜 Biz 刊载）",
         "summary": "Pickcon 点评 IU 参加首尔国际电视节的红毯照片，称赞露肩礼服展现的肩部线条和修长的双腿。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "Xports News 记录巡演后台可辨的上臂肌肉外形，并转述在场人员的评论。这里采用对肌肉轮廓的具体观察。",
+        "sources": [
+          "https://www.xportsnews.com/article/1886847"
+        ]
+      }
+    }
   },
   {
     "id": "hwasa",
@@ -721,7 +821,40 @@
         "publisher": "首尔新闻",
         "summary": "《首尔新闻》在华莎的高雄日常照片中，称赞她清楚的肩线、腰线以及上身的饱满曲线。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 4,
+        "note": "Insight 的珠宝活动报道点出腰侧收窄与上下曲线的对比；MyDaily 在另一组巡演日常照中具体描述腰线与胯部向外展开、臀部弧线饱满。",
+        "sources": [
+          "https://www.insight.co.kr/news/539960",
+          "https://news.nate.com/view/20260816n00911"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "《首尔新闻》在高雄日常照中点评短上衣呈现的上身量感以及收束的腰身，作为上身比例的定性依据。",
+        "sources": [
+          "https://m.go.seoul.co.kr/news/2026/07/07/20260707500126?cp=go"
+        ]
+      },
+      "sCurve": {
+        "grade": 4,
+        "note": "Insight 在黑礼服报道中明确形容整体呈沙漏轮廓、腰侧收窄；MyDaily 在另一场合记录纤细躯干、立体量感和向后隆起的臀线，均强调上下与腰间的起伏。",
+        "sources": [
+          "https://www.insight.co.kr/news/539960",
+          "https://news.nate.com/view/20260816n00911"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "Sports World 在 2025 年音乐节报道中点名清晰的腹肌；ELLE 在 2026 年 MAMA 现场报道里特别称赞背部肌肉的可见线条。",
+        "sources": [
+          "https://www.sportsworldi.com/newsView/20250824506783",
+          "https://www.elle.com/tw/beauty/health/g45402819/hwasa-hot-body-training-tips/"
+        ]
+      }
+    }
   },
   {
     "id": "seulgi",
@@ -828,7 +961,32 @@
         "publisher": "TenAsia",
         "summary": "TenAsia 在涩琪的普拉提练习室照片中称赞她腿部修长、全身线条均衡，并记录歌迷对腹肌的称赞。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "TenAsia 在普拉提练习室发布的全身照中写到，修长的腿部线条与整体比例协调。",
+        "sources": [
+          "https://www.tenasia.co.kr/article/2025090667814"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "News1 的音乐节目后记与 TenAsia 的练习室报道都点出腰线收窄；对胯部外缘展开程度的描述有限。",
+        "sources": [
+          "https://www.fnnews.com/news/202503180759316851",
+          "https://www.tenasia.co.kr/article/2025090667814"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "News1 在个人专辑宣传后的近照中点名紧实腹肌；TenAsia 在另一次练习室报道里记录了读者对清楚腹部肌肉的具体赞赏。",
+        "sources": [
+          "https://www.fnnews.com/news/202503180759316851",
+          "https://www.tenasia.co.kr/article/2025090667814"
+        ]
+      }
+    }
   },
   {
     "id": "kwon-yuri",
@@ -924,17 +1082,59 @@
         "publisher": "Allure Korea",
         "summary": "《Allure》韩国版编辑在介绍 2026 年 CassCool 音乐节时，专门称赞俞利穿连体衣时显出的紧实身体线条。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "sCurve": {
+        "grade": 3,
+        "note": "《体育朝鲜》在 2024 年度假泳装报道中明确形容整体身形呈 S 型；对各段起伏的程度没有进一步细分。",
+        "sources": [
+          "https://www.sportschosun.com/entertainment/2024-08-10/202408100100082570011101"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "《每日经济》在泳池度假照片中特别点名腹肌；Allure 在另一次音乐节报道中记录了腹肌引起的关注，并单独称赞俞利的紧实身形。",
+        "sources": [
+          "https://www.mk.co.kr/news/entertain/11089807",
+          "https://www.allurekorea.com/2026/08/28/%EB%8D%B0%EB%B7%94-%EC%9D%B4%EB%9E%98-%EA%B0%80%EC%9E%A5-%EC%84%A0%EB%AA%85%ED%95%9C-%ED%9A%A8%EB%A6%AC%EC%88%98%EC%9D%98-%EB%B3%B5%EA%B7%BC-%EB%B9%84%EA%B2%B0/"
+        ]
+      }
+    }
   },
   {
     "id": "park-jihyo",
     "name": "朴志效",
     "textEstimates": {
       "sCurve": {
-        "grade": 3,
-        "note": "《体育朝鲜》在 2024 年 2 月派对主题拍摄花絮中描述了她上身到腹部的起伏，并明确称其呈 S 型。TenAsia 在 2026 年 8 月另一场活动中，描述了贴身黑裙呈现的上身体量、腰线收束和自然延伸至胯部的轮廓。报道没有量出侧面深度。",
+        "grade": 4,
+        "note": "《体育朝鲜》在 2024 年活动花絮中明确形容明显的 S 型起伏，OSEN 在 2025 年夏威夷泳装报道中独立作出同样描述。TenAsia 在 2026 年另一次活动中具体写到上身量感与从腰侧延伸至胯部的曲线。",
         "sources": [
           "https://www.sportschosun.com/amp/2024-02-15/202402150100100240013994",
+          "https://www.osen.co.kr/article/G1112490933",
+          "https://www.tenasia.co.kr/article/2026082893444"
+        ]
+      },
+      "bust": {
+        "grade": 4,
+        "note": "Newsen 在 2024 年 1 月的黑色背心造型中突出上胸部量感；《朝鲜 Biz》刊载的舞台报道在同年 8 月点评另一组造型时，也明确写到胸部轮廓与上身体量。",
+        "sources": [
+          "https://v.daum.net/v/20240103174121372?t=m",
+          "https://biz.chosun.com/entertainment/enter_general/2024/08/02/RASQQ2JNOEDHVO3DWRO54MMY7Y/"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "TenAsia 在长裙活动造型中明确形容腰部收窄、往骨盆自然延伸；《体育东亚》在另一组街头照中点出腰线，未进一步描述胯部。",
+        "sources": [
+          "https://www.tenasia.co.kr/article/2026082893444",
+          "https://sports.donga.com/ent/article/all/20250729/132091533/1"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "《体育东亚》在街头造型中点出清楚紧实的腹肌；TenAsia 在另一次活动的黑色礼服造型中写到上身结实、肩臂肌肉轮廓可见。",
+        "sources": [
+          "https://sports.donga.com/ent/article/all/20250729/132091533/1",
           "https://www.tenasia.co.kr/article/2026082893444"
         ]
       }
@@ -1130,7 +1330,23 @@
         "publisher": "TenAsia",
         "summary": "TenAsia 点评金智秀发布的白色短款羽绒服照片，称其腰部收束明显，身形修长。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 3,
+        "note": "TenAsia 在白色短款羽绒服的造型报道中明确点出腰侧收束，胯部外缘未获具体描述。",
+        "sources": [
+          "https://www.tenasia.co.kr/article/2024110511854"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "《日刊体育》在运动服花絮报道中点出可辨的腹部肌肉分界。",
+        "sources": [
+          "https://isplus.com/article/view/isp202402030037"
+        ]
+      }
+    }
   },
   {
     "id": "kim-tae-ri",
@@ -1225,7 +1441,17 @@
         "publisher": "NEWSIS",
         "summary": "NEWSIS 报道金泰梨在山中单杠区留下的照片，称她的手臂肌肉结实，与纤长的全身轮廓相衬。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "《体育东亚》在早春的运动装报道中具体称赞背肌轮廓；NEWSIS 在六月的户外照片中又点出结实的上臂肌肉，来自两个不同的场合。",
+        "sources": [
+          "https://sports.donga.com/ent/article/all/20260328/133627739/1",
+          "https://www.newsis.com/view/NISX20260611_0003666005"
+        ]
+      }
+    }
   },
   {
     "id": "uee",
@@ -1299,7 +1525,7 @@
         "label": "《日刊体育》核对 Uie 发布的体成分检测结果单",
         "type": "本人披露",
         "values": {
-          "bodyFatPct": 19.0,
+          "bodyFatPct": 19,
           "muscleKg": 23.9
         },
         "note": "11 月 3 日公布的体成分仪记录，肌肉量指骨骼肌量。文中未说明仪器型号。仅用于说明检测背景。"
@@ -1324,7 +1550,17 @@
         "publisher": "NEWSIS",
         "summary": "NEWSIS 报道 Uie 在悉尼旅行时发布的跑步照片，称她腹肌紧实，整体身体线条匀称。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "《体育京乡》在高阳赛事前的照片中点出清晰的腹肌；NEWSIS 报道悉尼旅行时，同样具体指出紧实的腹部肌肉线条。",
+        "sources": [
+          "https://sports.khan.co.kr/article/202611131627003",
+          "https://www.newsis.com/view/NISX20261120_0003876970"
+        ]
+      }
+    }
   },
   {
     "id": "lisa",
@@ -1421,7 +1657,32 @@
         "publisher": "东亚日报（News1 供稿）",
         "summary": "Lisa 发布一组球衣造型照片后，《东亚日报》刊载的报道以她的腰部收束和修长双腿为亮点。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 4,
+        "note": "TVBS 在 2025 年艾美奖红毯报道中特别点名她的修长双腿；次年 News1 在另一组球衣造型里也把长腿列为全身比例的亮点。",
+        "sources": [
+          "https://news.tvbs.com.tw/entertainment/2989100",
+          "https://www.donga.com/news/Entertainment/article/all/20260523/133980898/1"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "NEWSIS 在黑色短上衣图中描述清晰腰线；News1 在另一组球衣造型中也写到腰侧收束。两篇较少谈到胯部展开程度。",
+        "sources": [
+          "https://www.newsis.com/view/NISX20250418_0003144987",
+          "https://www.donga.com/news/Entertainment/article/all/20260523/133980898/1"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "NEWSIS 在 2026 年黑色泳装近照的报道里明确指出肌肉线条清晰，与修长轮廓相衬。",
+        "sources": [
+          "https://www.newsis.com/view/NISX20260820_0003756152"
+        ]
+      }
+    }
   },
   {
     "id": "solar",
@@ -1529,7 +1790,17 @@
         "publisher": "Kormedi",
         "summary": "Kormedi 点评颂乐为 2027 年日历公开的照片，特别称赞腹部两侧清晰可辨的纵向肌肉线条。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "Newsen 在练习室近照中点出紧实的腹部肌肉；Kormedi 在另一组日历照片里特别称赞两条清楚的纵向腹肌线。",
+        "sources": [
+          "https://www.newsen.com/news_view.php?uid=202503211415480310",
+          "https://kormedi.com/2904156/"
+        ]
+      }
+    }
   },
   {
     "id": "boa",
@@ -1625,6 +1896,16 @@
         "publisher": "体育首尔",
         "summary": "《体育首尔》记者在宝儿澳门歌迷演唱会结束后，点评她分享的现场照片，称她的身形一如既往地紧实。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "OSEN 在 2025 年报道中明确点名上臂肌肉；《体育首尔》在次年澳门歌迷演唱会的报道中称赞整体紧实身形，未细分具体肌肉的线条。",
+        "sources": [
+          "https://www.osen.co.kr/article/G1112670125",
+          "https://v.daum.net/v/20260831134858144"
+        ]
+      }
+    }
   }
 ]

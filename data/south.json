@@ -97,9 +97,24 @@
         "date": "2025-12-14",
         "source": "https://www.hindustantimes.com/entertainment/bollywood/deepika-padukones-youthful-holiday-look-brings-back-finding-fanny-memories-fans-love-the-mommy-glow-see-pics-101765688999149.html",
         "publisher": "Hindustan Times",
-        "summary": "她另一次分享假日照片时，《印度斯坦时报》记录粉丝对她紧实身形的称赞，有人留言说她看起来越发健美。"
+        "summary": "《印度斯坦时报》报道她发布的假日照片，并记录粉丝认为她看起来越发健美的留言。"
+      },
+      {
+        "date": "2026-01-05",
+        "source": "https://www.freepressjournal.in/amp/lifestyle/deepika-padukone-at-40-how-balanced-diet-exercise-regime-keeps-this-actor-mom-healthy-glowing",
+        "publisher": "The Free Press Journal",
+        "summary": "四十岁生日专题中，作者专门提及她身体轮廓紧实。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "《Free Press Journal》在 2026 年生日专题中形容她的身体轮廓紧实。报道对各部位的肌肉线条未作细分。",
+        "sources": [
+          "https://www.freepressjournal.in/amp/lifestyle/deepika-padukone-at-40-how-balanced-diet-exercise-regime-keeps-this-actor-mom-healthy-glowing"
+        ]
+      }
+    }
   },
   {
     "id": "alia-bhatt",
@@ -200,7 +215,16 @@
         "publisher": "Hindustan Times",
         "summary": "戛纳电影节期间，记者指出她在红毯上展现的紧实轮廓受到粉丝称赞，并介绍训练师分享的准备过程。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "《今日印度》记录了观众对她上背部肌肉轮廓的具体赞赏。画面摄于训练发力时，放松状态的起伏幅度仍难确定。",
+        "sources": [
+          "https://www.indiatoday.in/movies/celebrities/story/alia-bhatt-workout-for-alpha-fans-cannot-stop-raving-about-her-back-muscles-2593341-2024-09-04"
+        ]
+      }
+    }
   },
   {
     "id": "tamannaah-bhatia",
@@ -289,7 +313,25 @@
         "publisher": "IndiaGlitz",
         "summary": "ELLE 颁奖活动后，IndiaGlitz 点名赞赏她在红毯上显出的身材曲线，并形容那道轮廓优雅动人。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 4,
+        "note": "Urban Asian 记录了观众对《Aaj Ki Raat》中沙漏形身材的赞赏。IANS 又在另一组试衣照中点名她突出的沙漏形轮廓，两次报道均将腰部相对胯部的收束当作身形特点。",
+        "sources": [
+          "https://urbanasian.com/entertainment/bollywood/2024/08/what-makes-tamannaah-bhatia-the-new-it-girl-and-the-new-hit-girl/",
+          "https://ianslive.in/tamannaah-bhatia-flaunts-hour-glass-figure-in-fit-check-pictures--20241115123605"
+        ]
+      },
+      "sCurve": {
+        "grade": 3,
+        "note": "IANS 在镂空装试衣照中、Moneycontrol 在不同的礼服造型中都以沙漏形概括她的身材，可推测腰部在胸臀之间收束。两篇没有具体交代侧面的胸前和臀后轮廓。",
+        "sources": [
+          "https://ianslive.in/tamannaah-bhatia-flaunts-hour-glass-figure-in-fit-check-pictures--20241115123605",
+          "https://www.moneycontrol.com/lifestyle/10-times-tamannaah-bhatia-rocked-gowns-with-her-hourglass-figure-visual-story-3314505.html"
+        ]
+      }
+    }
   },
   {
     "id": "sunidhi-chauhan",
@@ -376,7 +418,17 @@
         "publisher": "Moneycontrol",
         "summary": "她穿工装长裤拍摄的新照发布后，Moneycontrol 记录了听众专门赞叹她的腹肌，以及对她腹部线条的讨论。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "NDTV 点评健身房镜前自拍中的紧实腹肌；次年 Moneycontrol 报道工装裤写真时，编辑与听众再次具体称赞腹部肌肉的清晰分界。",
+        "sources": [
+          "https://www.ndtv.com/entertainment/try-not-to-look-at-sunidhi-chauhan-s-well-toned-abs-in-her-mirror-selfies-5244021",
+          "https://www.moneycontrol.com/health-and-fitness/sunidhi-chauhan-flaunts-abs-in-new-pics-how-she-lost-weight-with-intermittent-fasting-benefits-of-lifting-weights-in-gym-article-13283951.html"
+        ]
+      }
+    }
   },
   {
     "id": "samantha-ruth-prabhu",
@@ -446,10 +498,23 @@
         "skin": null
       }
     ],
-    "measurements": [],
+    "measurements": [
+      {
+        "date": "2024-02-22",
+        "source": "https://ianslive.in/samantha-ruth-prabhu-reveals-she-is-50-kgs-shows-glimpse-of-intense-workout--20240222135406",
+        "label": "IANS 通讯社转录本人公开的身体成分分析单",
+        "type": "本人披露",
+        "values": {
+          "bodyFatPct": 24,
+          "muscleKg": 35.9
+        },
+        "note": "2024 年 2 月 22 日的报道逐项转录本人分享的报告。肌肉量为报告所列 muscle mass，未标注测量日期、仪器与条件；身体成分仅作背景。"
+      }
+    ],
     "researchSources": [
       "https://www.vogue.in/content/samantha-ruth-prabhu-im-a-much-better-person-because-of-the-relationship-im-in-cover-story",
-      "https://indianexpress.com/about/samantha/"
+      "https://indianexpress.com/about/samantha/",
+      "https://ianslive.in/samantha-ruth-prabhu-reveals-she-is-50-kgs-shows-glimpse-of-intense-workout--20240222135406"
     ],
     "praise": [
       {
@@ -464,7 +529,17 @@
         "publisher": "Vogue India",
         "summary": "Vogue 作者看过新的杂志封面后，特别称赞她立体的肩峰和有线条的肱三头肌，并写到这些照片带来的鼓舞。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "《今日印度》在活动和日常照片中专门点评她清晰的腹肌。Vogue 的作者在另一次封面拍摄中又点出了肩峰和肱三头肌的明显轮廓。",
+        "sources": [
+          "https://www.indiatoday.in/visualstories/entertainment/just-samantha-flaunting-her-abs-139175-28-05-2024",
+          "https://www.vogue.in/content/ive-made-peace-with-my-muscles-thanks-to-samantha-ruth-prabhu"
+        ]
+      }
+    }
   },
   {
     "id": "kathryn-bernardo",
@@ -554,7 +629,17 @@
         "publisher": "GMA News",
         "summary": "GMA 在她另外拍摄的生日写真中，特别写到短上衣显出的紧实腹肌。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "菲律宾娱乐门户 PEP 在 2024 年时装周后专门报道她清晰的腹肌；GMA 次年在另一组生日写真中再次明确称赞其腹肌紧实。",
+        "sources": [
+          "https://www.pep.ph/lifestyle/health-and-fitness/179735/kathryn-bernardo-abs-a721-20240326",
+          "https://www.gmanetwork.com/news/showbiz/chikaminute/940555/kathryn-bernardo-goes-daring-for-29th-birthday-shoot/story/"
+        ]
+      }
+    }
   },
   {
     "id": "kim-chiu",
@@ -625,10 +710,22 @@
         "skin": 3
       }
     ],
-    "measurements": [],
+    "measurements": [
+      {
+        "date": "2018-03-10",
+        "source": "https://www.pep.ph/lifestyle/health-and-fitness/37055/how-kim-chiu-maintains-her-26-inch-waistline",
+        "label": "菲律宾娱乐门户 PEP · 金·邱活动现场采访",
+        "type": "机构资料",
+        "values": {
+          "waist": 66.04
+        },
+        "note": "2018 年 3 月 10 日刊出的采访中，记者记录其腰围为 26 英寸。未给测量日及同次臀围。"
+      }
+    ],
     "researchSources": [
       "https://corporate.abs-cbn.com/newsroom/news-releases/2025/3/24/abscbn-38thpmpcstarawardsfortv-2025?lang=en",
-      "https://en.wikipedia.org/wiki/Kim_Chiu"
+      "https://en.wikipedia.org/wiki/Kim_Chiu",
+      "https://www.pep.ph/lifestyle/health-and-fitness/37055/how-kim-chiu-maintains-her-26-inch-waistline"
     ],
     "praise": [
       {
@@ -643,7 +740,16 @@
         "publisher": "GMA Entertainment",
         "summary": "她另一次发布海边绿色泳装照片后，GMA 娱乐版点名赞赏她紧实的身形。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "GMA 娱乐版在 2025 年绿色泳装出游照中形容她的身形紧实，足以估评整体线条，未具体比较各部位肌肉。",
+        "sources": [
+          "https://www.gmanetwork.com/entertainment/photos/kim-chiu-channels-tropical-goddess-in-green-bikini/23960/"
+        ]
+      }
+    }
   },
   {
     "id": "sara-ali-khan",
@@ -731,7 +837,17 @@
         "publisher": "ABP Live Hindi",
         "summary": "她和朋友另一次出游时，ABP 的印地语图集特意点出她在海边照片中展现的腹肌，并称赞她的海滩形象。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "Vogue India 专题点名清晰分明的腹肌；ABP Live 后来在她与朋友度假的海边照片中也专门强调腹肌显现。",
+        "sources": [
+          "https://www.vogue.in/content/sara-ali-khan-shows-us-the-workout-behind-her-sculpted-abs",
+          "https://www.abplive.com/photo-gallery/entertainment/bollywood-sara-ali-khan-enjoying-vacation-looks-stunning-and-stylish-see-in-latest-photos-3157513/amp"
+        ]
+      }
+    }
   },
   {
     "id": "kriti-sanon",
@@ -821,34 +937,67 @@
         "publisher": "India Today",
         "summary": "《Cocktail 2》预告发布后，报道指出她紧实的泳装身形引起关注，并引用训练师对镜头中腹肌线条的说明。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "Gulte 在 IIFA 活动中称她身形紧实。《今日印度》在电影预告发布后也写到她的紧实轮廓，涉及腹肌的更具体说法是拍摄目标。",
+        "sources": [
+          "https://www.gulte.com/photos/343162/pics-kriti-slays-in-white-a-vision-of-elegance",
+          "https://www.indiatoday.in/movies/celebrities/story/kriti-sanons-trainer-on-how-she-achieved-her-toned-look-for-cocktail-2-bikini-scene-2921931-2026-06-04"
+        ]
+      },
+      "vertical": {
+        "grade": 3,
+        "note": "Tupaki 在 2024 年颁奖礼的粉色长裙报道中直接称赞她的长腿，文字支持下身修长的判断；未披露腿身比例。",
+        "sources": [
+          "https://english.tupaki.com/entertainment/actresskritisanon-1348604"
+        ]
+      }
+    }
   },
   {
     "id": "natty",
     "name": "纳蒂",
     "textEstimates": {
-      "muscle": {
-        "grade": 3,
-        "note": "MHN 在 2025 年 12 月的练习室与室内镜前自拍报道中指出，她穿短上衣时腹部线条清晰。Pickcon 在 2026 年 7 月音乐节场外车前拍照的报道中也点出紧实的腹肌。该估评依据可见的腹部线条，原文未说明是否刻意收腹。",
-        "sources": [
-          "https://www.mhnse.com/news/articleView.html?idxno=489292",
-          "https://pickcon.co.kr/site/data/html_dir/2026/07/25/2026072580004.html"
-        ]
-      },
       "vertical": {
-        "grade": 3,
-        "note": "allkpop 在 2024 年 6 月记录了机场抓拍引发的长腿与全身比例讨论。2026 年 3 月首尔快闪店照片的 Nate Pann 原帖中，读者也具体提到四肢修长、腿部衬托全身比例。两次观感支持下身偏修长的估评，腿身比未经测量。",
+        "grade": 4,
+        "note": "allkpop 记录机场抓拍中观众对长腿与全身比例的赞赏。Koreaboo 报道首尔快闪店照片时，另一批评论也特别指出腿部修长、整体比例突出。",
         "sources": [
           "https://www.allkpop.com/article/2024/06/kiss-of-life-nattys-epic-body-proportions-go-viral",
-          "https://m.pann.nate.com/talk/375278031?currMenu=talker&order=PRO&page=2"
+          "https://www.koreaboo.com/news/kiss-life-julie-natty/"
+        ]
+      },
+      "waistHip": {
+        "grade": 4,
+        "note": "Pickcon 在 2026 年 2 月的海边照片中具体指出腰身收窄、臀线饱满。4 月《Herald Muse》在另一组运动装照片中也突出纤腰与胯部轮廓的反差。",
+        "sources": [
+          "https://www.pickcon.co.kr/site/data/html_dir/2026/02/19/2026021980007.html",
+          "https://m.news.nate.com/view/20260424n20065"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "KpopStarz 在机场抓拍报道中描述她胸部饱满、腰身收束的上身轮廓。首尔快闪店的观众也把胸部列为欣赏的特征，没有进一步描述外缘。",
+        "sources": [
+          "https://www.kpopstarz.com/articles/319829/20240604/kiss-of-life-natty-draws-praise-physique-fashion-garners-mixed-reactions.htm",
+          "https://www.koreaboo.com/news/kiss-life-julie-natty/"
         ]
       },
       "sCurve": {
-        "grade": 3,
-        "note": "Pickcon 在 2026 年 2 月描述了海边站立侧影中腰线收束、臀线向外展开的 S 型。Star News 同年 10 月在另一组街头咖啡日常照中，也指出腰身收束与饱满轮廓呈 S 型。前一篇明确交代了侧面角度，后一篇未说明角度。",
+        "grade": 4,
+        "note": "Pickcon 指出海边站立侧影的腰部收束与臀后起伏，明确称为 S 型。Star News 在另一组街头咖啡照中再次以 S 型描述窄腰和饱满轮廓。",
         "sources": [
           "https://www.pickcon.co.kr/site/data/html_dir/2026/02/19/2026021980007.html",
           "https://www.starnewskorea.com/star/2026/10/30/2026103000093787893"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "MHN 点评练习室和室内自拍中清晰的腹部肌肉线条。Pickcon 在另一次音乐节车前留影中也特意称赞腹肌紧实。",
+        "sources": [
+          "https://www.mhnse.com/news/articleView.html?idxno=489292",
+          "https://pickcon.co.kr/site/data/html_dir/2026/07/25/2026072580004.html"
         ]
       }
     },
@@ -931,7 +1080,7 @@
         "date": "2026-03-09",
         "source": "https://www.koreaboo.com/news/kiss-life-julie-natty/",
         "publisher": "Koreaboo",
-        "summary": "她与队友 Julie 在首尔快闪店所摄的新照发布后，报道记录了观众对 Natty 肩、腰和胯部比例及修长四肢的具体赞美。"
+        "summary": "她与队友 Julie 在首尔快闪店所摄的新照发布后，观众赞赏 Natty 的整体比例及修长四肢，也点名欣赏她的肩、腰和胯部。"
       }
     ]
   },
@@ -1022,7 +1171,17 @@
         "publisher": "Filmibeat",
         "summary": "在另一组为动作电影做准备的海滩翻轮胎训练照片中，编辑明确赞赏她紧实的身形和分明的腹肌。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "Bollywood Hungama 在电影首映礼的现场摄影中专门赞叹她的腹肌。Filmibeat 在另一场海滩集训中也明确称赞腹肌轮廓分明。",
+        "sources": [
+          "https://www.bollywoodhungama.com/news/parties-and-events/photos-celebs-grace-the-premiere-of-sharmajee-ki-beti/those-abs-sharvari-wagh-smiles-as-she-gets-clicked-by-paps/",
+          "https://www.filmibeat.com/bollywood/news/2025/sharvari-flips-tyres-on-a-beach-prepares-for-another-intense-alpha-action-schedule-443057.html"
+        ]
+      }
+    }
   },
   {
     "id": "rakul-preet-singh",
@@ -1130,7 +1289,17 @@
         "publisher": "ABP Live",
         "summary": "她另一次分享黑色礼服照片后，ABP 图集点名赞赏照片中她紧实匀称的身形。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "Gulte 在橙色上衣写真中专门称赞她的紧实腹肌。ABP Live 在之后的黑色裙装造型中也称她身形紧实，具体的腹部点评来自前一场。",
+        "sources": [
+          "https://www.gulte.com/photos/actress/296628/rakul-flaunts-toned-abs-in-playful-orange-crop-top",
+          "https://news.abplive.com/photo-gallery/entertainment/celebrities-rakul-preet-stuns-in-a-black-bodycon-dress-check-out-pics-1730881"
+        ]
+      }
+    }
   },
   {
     "id": "nushrratt-bharuccha",
@@ -1218,7 +1387,24 @@
         "publisher": "The Times of India",
         "summary": "在另一次红色裙装造型中，《印度时报》图集专门赞赏腰线与身材曲线展现的优雅轮廓。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 4,
+        "note": "《印度时报》指出红裙下细腰与整体曲线相衬；ABP Live 在另一组全黑造型中专门称赞腰部收束的沙漏形轮廓。",
+        "sources": [
+          "https://timesofindia.indiatimes.com/entertainment/hindi/web-stories/nushrratt-bharuccha-sets-internet-ablaze-in-a-fiery-red-dress/photostory/111775965.cms",
+          "https://news.abplive.com/web-stories/entertainment/check-out-nushrratt-bharuccha-s-edgy-all-black-look-1720378"
+        ]
+      },
+      "sCurve": {
+        "grade": 3,
+        "note": "ABP Live 在全黑裙装报道中明确指出她的沙漏形轮廓，支持胸腰臀间相对收束的文字推估；报道未描述侧面曲线。",
+        "sources": [
+          "https://news.abplive.com/web-stories/entertainment/check-out-nushrratt-bharuccha-s-edgy-all-black-look-1720378"
+        ]
+      }
+    }
   },
   {
     "id": "sanya-malhotra",
@@ -1306,7 +1492,17 @@
         "publisher": "NDTV",
         "summary": "她在年终回顾中发布穿黄上衣和黑短裤的镜前自拍；NDTV 单独赞赏她腹肌的清晰轮廓。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 3,
+        "note": "NDTV 在年终自拍中具体称赞她的腹肌轮廓，此前 Gulte 在橙色泳装照片中也称她身形紧实。后者未细分腹肌或其他部位的线条。",
+        "sources": [
+          "https://www.ndtv.com/lifestyle/sanya-malhotra-makes-living-in-a-time-loop-look-stylish-in-a-swim-top-and-shorts-7410890",
+          "https://www.gulte.com/news/286617/sanyas-bikini-break-is-a-breath-of-fresh-air"
+        ]
+      }
+    }
   },
   {
     "id": "janhvi-kapoor",
@@ -1395,7 +1591,31 @@
         "publisher": "NDTV",
         "summary": "NDTV 报道她为电影歌曲拍摄进行的普拉提训练，赞赏她有力量且紧实的整体身形。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 4,
+        "note": "Filmibeat 赞赏花卉露肩礼服中明显的沙漏轮廓，Vogue India 又在 IIFA 金色礼服报道中点出她收窄的沙漏形腰线。",
+        "sources": [
+          "https://www.filmibeat.com/bollywood/fashion-style/2024/janhvi-kapoor-oozes-elegance-in-off-shoulder-gown-from-naeem-khan-check-the-price-here-390591.html",
+          "https://www.vogue.in/content/janhvi-kapoors-mesh-and-metallic-cinched-gown-is-a-custom-piece-by-gaurav-gupta"
+        ]
+      },
+      "sCurve": {
+        "grade": 3,
+        "note": "Filmibeat 在花卉礼服现场明确用沙漏形描述她的整体曲线，可推估胸腰臀之间的收束，未交代侧面的起伏。",
+        "sources": [
+          "https://www.filmibeat.com/bollywood/fashion-style/2024/janhvi-kapoor-oozes-elegance-in-off-shoulder-gown-from-naeem-khan-check-the-price-here-390591.html"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "《印度斯坦时报》在《Bheegi Saree》拍摄报道中点出她的腹肌紧实。报道同时介绍了训练过程，估评仅取其中的腹肌外观。",
+        "sources": [
+          "https://www.hindustantimes.com/lifestyle/health/janhvi-kapoor-trained-hard-even-on-the-day-of-bheegi-saree-song-shoot-to-get-those-toned-abs-watch-param-sundari-101755061784675.html"
+        ]
+      }
+    }
   },
   {
     "id": "bhumi-pednekar",
@@ -1475,15 +1695,25 @@
         "date": "2024-12-25",
         "source": "https://www.hindustantimes.com/lifestyle/fashion/bhumi-pednekar-christmas-eve-2024-look-pics-strapless-burgundy-dress-pure-glamour-cost-price-101735093749136.html",
         "publisher": "Hindustan Times",
-        "summary": "在圣诞前夕的一次生日会上，记者特别赞赏她从腰部向臀部过渡的曲线。"
+        "summary": "在圣诞前夕的一次生日会上，记者赞赏贴身礼服衬出的身体曲线，也说明上身造型有裁片支撑。"
       },
       {
         "date": "2025-02-05",
         "source": "https://news.abplive.com/web-stories/celebrities/bhumi-pednekar-raises-heat-in-green-lehenga-for-mere-husband-ki-biwi-promotions-1749322",
         "publisher": "ABP Live",
-        "summary": "为《Mere Husband Ki Biwi》宣传拍摄绿色礼服照片时，ABP 在图集中称赞她身形紧实及腰臀曲线。"
+        "summary": "电影宣传的绿色礼服图集中，作者点评她整体身形紧实，裙装突显身体曲线。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "BollywoodShaadis 在 2024 年 GQ 活动报道中提到她轮廓分明的腹肌。Moneycontrol 在另一组黑色短衫裙装中也专门称赞腰带衬出的紧实腹部。",
+        "sources": [
+          "https://www.bollywoodshaadis.com/amp-articles/bhumi-pednekar-gq-2024-awards-look-and-butt-shaped-sling-bag-51606",
+          "https://www.moneycontrol.com/lifestyle/bhumi-pednekar-oozes-oomph-in-black-with-stylish-cuts-and-fits-visual-story-2744559.html"
+        ]
+      }
+    }
   },
   {
     "id": "pooja-hegde",
@@ -1591,6 +1821,23 @@
         "publisher": "ABP Live",
         "summary": "她另一次身穿贴身裙拍照时，ABP 娱乐版专门点出其匀称紧实的身体轮廓和曲线。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "TeluguBulletin 在点评 2024 年的个人照片时专门提到她腿部修长，可以推估下身偏长，未给出腿长与身高的同次数据。",
+        "sources": [
+          "https://www.telugubulletin.com/pic-talk-the-thunder-curves-of-pooja-hegde-210593"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "TeluguBulletin 在 2024 年的个人照片中点名大腿肌肉紧实。ABP Live 后来在贴身裙造型中又称赞了整体紧实的身形。",
+        "sources": [
+          "https://www.telugubulletin.com/pic-talk-the-thunder-curves-of-pooja-hegde-210593",
+          "https://news.abplive.com/web-stories/south-cinema/pooja-hegde-looks-elegant-in-bodycon-dress-see-pics-1746442"
+        ]
+      }
+    }
   }
 ]

@@ -78,7 +78,10 @@
           "waist": 63.5,
           "hip": 91.44
         },
-        "note": "2013年3月31日刊出的资料框同列身高172厘米、腰围25英寸、臀围36英寸。记者未说明由谁量取或何时量取，作为历史背景。"
+        "note": "《TVBS 周刊》同一份 2013 年人物档案列出三围为 34D、25、36。腰围和臀围采用原栏的 25 与 36 英寸，可算历史腰臀比；首项带罩杯标记，未据此计算 S 型。档案没有实际量体日或方法。",
+        "use": [
+          "waistHip"
+        ]
       },
       {
         "date": "2014",
@@ -120,7 +123,47 @@
         "publisher": "NOWnews 今日新闻",
         "summary": "桃园全民运动会开幕演出的后台照中，记者称赞安心亚的腰线、笔直的长腿，以及镜中所见背部至腰臀的曲线。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 4,
+        "note": "新竹跨年现场与桃园开幕演出后台是不同场合；两位记者都在全身造型中突出她修长的腿，并具体提到腿身的观感。穿靴或短裤会影响视觉长度。",
+        "sources": [
+          "https://www.mirrormedia.mg/story/20231231ent019",
+          "https://www.nownews.com/news/6885040"
+        ]
+      },
+      "waistHip": {
+        "grade": 4,
+        "note": "《镜周刊》在新竹演出具体写到收腰与转身时的臀部曲线；NOWnews 在桃园幕后照又指出腰身与镜中突出的背面曲线，两个场合都能辨认腰至臀的转折。",
+        "sources": [
+          "https://www.mirrormedia.mg/story/20231231ent019",
+          "https://www.nownews.com/news/6885040"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "民视报道苗栗演出后台的正、侧面造型，明确提到上围在短上衣下的饱满感。运动内衣改变胸前外形，资料仅支持定性估评。",
+        "sources": [
+          "https://health.ftvnews.com.tw/news/detail/2026524W0379"
+        ]
+      },
+      "sCurve": {
+        "grade": 3,
+        "note": "民视明确以 S 形描述苗栗后台造型，报道同时提及上围、腰和转身后的背部；桃园报道只具体谈到腰和背面的曲线，不能单独确认完整侧面起伏。",
+        "sources": [
+          "https://health.ftvnews.com.tw/news/detail/2026524W0379",
+          "https://www.nownews.com/news/6885040"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "民视在苗栗演出前的后台照中，具体点评她腹部可见的马甲线，估评依据是线条的外观。",
+        "sources": [
+          "https://health.ftvnews.com.tw/news/detail/2026524W0379"
+        ]
+      }
+    }
   },
   {
     "id": "gem-tang",
@@ -217,7 +260,17 @@
         "publisher": "ELLE Taiwan",
         "summary": "台北大巨蛋演出期间，编辑在专题中称她的腰身抢眼，并点出卷腹训练后更明显的纵向腹肌线条。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "香港 Madame Figaro 在启德场演唱会前称赞她持续可见的马甲线；ELLE 在次年台北演出专题中也指出纵向腹肌清晰。以两个时期的线条表现估分，训练次数不计分。",
+        "sources": [
+          "https://www.madamefigaro.hk/wellness/gem-diet-tips-223326/",
+          "https://www.elle.com/tw/beauty/skin/g70982606/gem-diet/"
+        ]
+      }
+    }
   },
   {
     "id": "momo-hirai",
@@ -315,7 +368,40 @@
         "publisher": "WEBザテレビジョン",
         "summary": "MISAMO 东京新作试听会的幕后照公开后，报道赞赏她从背部过渡到腰侧的曲线，也记录了歌迷对她腰线和背部的留言。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 3,
+        "note": "《WEB ザテレビジョン》在试听会侧开礼服的幕后照片中，指出后背到腰的连续弧线。NEWSIS 在另一套贴身连衣裙上也点出收束的腰线与有起伏的轮廓，两篇均无腰臀尺寸。",
+        "sources": [
+          "https://thetv.jp/news/detail/1325746/",
+          "https://www.newsis.com/view/NISX20261010_0003820476"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "《体育东亚》在 MISAMO 拍摄幕后报道中，具体描述合身上衣下显著的胸前量感。开口皮衣会强调上身外观，未据此推算围度。",
+        "sources": [
+          "https://m.news.nate.com/view/20260203n10300"
+        ]
+      },
+      "sCurve": {
+        "grade": 4,
+        "note": "2025 年 10 月《朝鲜Biz》刊载的报道直接点评她贴身礼服的 S 型起伏；2026 年 4 月 FashionN 在另一套红色鱼尾裙上也明确形容 S 形轮廓。这是穿衣观感。",
+        "sources": [
+          "https://biz.chosun.com/entertainment/enter_general/2025/10/14/54ZUNI4YMQLR2LJ74N3XOATYHM/",
+          "https://m.fashionn.com/board/read.php?number=60764&table=style"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "ORICON 点评 2024 年秋冬系列时指出上衣下腹部线条清晰；《日刊体育》在 2026 年牛仔系列的另一组拍摄中，也记录了腹肌轮廓和观众对腹肌的赞赏。",
+        "sources": [
+          "https://www.oricon.co.jp/news/2332650/full/",
+          "https://www.nikkansports.com/entertainment/news/202602040000177.html"
+        ]
+      }
+    }
   },
   {
     "id": "chou-tzuyu",
@@ -414,7 +500,25 @@
         "publisher": "联合新闻网 udnSTYLE",
         "summary": "在新加坡一级方程式赛车排位赛场边，编辑赞赏她短裙和长靴造型中突出的上下身比例。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 4,
+        "note": "《自由时报》报道台北街拍时，特别指出腿长相对全身的突出比例；联合报在新加坡赛车场边也明确称赞长腿比例。两场合不同，均属视觉观感。",
+        "sources": [
+          "https://istyle.ltn.com.tw/article/39538",
+          "https://style.udn.com/style/story/8065/9807143"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "《自由时报》在 2025 年 7 月专辑宣传期间明确点评胸腰比例；该报在 10 月的维密活动中又提到舞台胸衣下的胸部轮廓，报道未给围度或下胸围。",
+        "sources": [
+          "https://istyle.ltn.com.tw/article/36796",
+          "https://istyle.ltn.com.tw/article/37976"
+        ]
+      }
+    }
   },
   {
     "id": "song-yuqi",
@@ -513,7 +617,24 @@
         "publisher": "FTNN 新闻网",
         "summary": "i-dle 官方发布十二秒跳舞片段后，报道赞她腹部马甲线结实，并记录了粉丝对腰线的赞叹。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 3,
+        "note": "JUKSY 评论练习室造型时用沙漏形容腰部的收束，并记录对整身体态比例的反响；宽松低腰裤使胯宽难以精确判断。",
+        "sources": [
+          "https://www.juksy.com/article/142926"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "搜狐娱乐在 2024 年短上衣造型中点出腹肌与马甲线；FTNN 在 2026 年品牌片段中再次明确称赞腹部结实、纵向线条明显。以肌肉外观计分。",
+        "sources": [
+          "https://www.sohu.com/picture/771408554",
+          "https://www.ftnn.com.tw/news/531261"
+        ]
+      }
+    }
   },
   {
     "id": "ning-yizhuo",
@@ -618,6 +739,28 @@
           "https://www.mksports.co.kr/news/entertain/11205268",
           "https://v.daum.net/v/20250716230205884"
         ]
+      },
+      "waistHip": {
+        "grade": 4,
+        "note": "OSEN 刊于《朝鲜Biz》的 5 月报道同时写到收窄的腹部和裙边衬出的腰胯弧线；TenAsia 在 11 月的另一组侧面照中具体描述腰与臀之间的轮廓。",
+        "sources": [
+          "https://biz.chosun.com/entertainment/enter_general/2026/05/09/MI4DQNBTGA2WCODBMIYTOZLGG4/",
+          "https://www.tenasia.co.kr/article/2026112113644"
+        ]
+      },
+      "sCurve": {
+        "grade": 3,
+        "note": "《体育京乡》明确用 S 型形容比佛利山庄泳装照，说明腰部和身体外轮廓的起伏。另一组杂志照更多描述腰臀，未给出三段侧面测量。",
+        "sources": [
+          "https://sports.khan.co.kr/article/202611080947003"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "TenAsia 在 11 月的运动服造型报道中具体指出腹部紧实。报道同时说明站姿和贴身服装会强调线条。",
+        "sources": [
+          "https://www.tenasia.co.kr/article/2026112113644"
+        ]
       }
     }
   },
@@ -721,7 +864,25 @@
         "publisher": "JUKSY 街星",
         "summary": "报道她发布《向上》单曲期间的背心短裤近照，特别提到粉丝对收紧的腰腹和纵向腹肌线条的赞赏。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "bust": {
+        "grade": 3,
+        "note": "联合报在上海电视节造型中具体点出上衣下的胸部轮廓，同时交代深 U 形剪裁的影响，仅用于定性描述。",
+        "sources": [
+          "https://style.udn.com/style/amp/story/8065/8061184"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "联合报在 2024 年电视节的报道中称赞她手臂肌肉有力量感；2026 年健身照评论具体写到腹肌清楚，JUKSY 的另一组近照报道也点出腹肌纵线。",
+        "sources": [
+          "https://style.udn.com/style/amp/story/8065/8061184",
+          "https://yule.360.com/detail/5202889",
+          "https://www.juksy.com/article/153255/"
+        ]
+      }
+    }
   },
   {
     "id": "rainie-yang",
@@ -830,7 +991,17 @@
         "publisher": "自由时报 iStyle",
         "summary": "《房间里的大象》巡演期间发布的杂志照片中，记者称赞她明显的纵向腹肌线条与紧实曲线。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "TVBS 在节目录制前的影像中指出她背部紧实，并记录观众对肌肉线条的赞赏；《自由时报》在巡演期间的另一组照片中具体指出纵向腹肌清晰。",
+        "sources": [
+          "https://news.tvbs.com.tw/entertainment/2460505",
+          "https://istyle.ltn.com.tw/amp/article/39687"
+        ]
+      }
+    }
   },
   {
     "id": "cheng-xiao",
@@ -937,7 +1108,30 @@
         "publisher": "360 娱乐作者专栏",
         "summary": "一篇评论讨论她穿黑色短款皮衣跳舞的现场照片，称她长年跳舞练出的肌肉轮廓紧实流畅，具有力量感。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 3,
+        "note": "udnSTYLE 在 2026 年微博之夜的礼服报道中特别称赞腰臀比例和连续的腰臀线条。这个分项另有同次公开腰臀围可供计算。",
+        "sources": [
+          "https://style.udn.com/style/story/8065/9310757"
+        ]
+      },
+      "bust": {
+        "grade": 3,
+        "note": "微博之夜报道直接描述了上身礼服下胸部外缘的圆润轮廓，也交代了上衣珠饰及剪裁的影响。该项只有这一场合的具体外观评价。",
+        "sources": [
+          "https://style.udn.com/style/story/8065/9310757"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "360 娱乐对舞台原图的评论指出她的手臂线条紧实、肌肉轮廓流畅，并记录了对同一造型的不同观感。只采用文章对肌肉的具体描述。",
+        "sources": [
+          "https://yule.360.com/detail/5169211"
+        ]
+      }
+    }
   },
   {
     "id": "liu-yifei",
@@ -1034,7 +1228,24 @@
         "publisher": "Bella 侬侬（联合新闻网刊载）",
         "summary": "运动习惯专题在回顾她近年的银幕作品时，赞赏其较丰盈的大腿和向内收束的腰线形成的身体轮廓。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "waistHip": {
+        "grade": 4,
+        "note": "TVBS 讨论镜前照片时，区分了受到修图质疑的正面照和镜中倒影，肯定后者自然、柔和的腰臀转折；Bella 另在银幕作品专题里点评腰部收束与较丰盈下身的对比。",
+        "sources": [
+          "https://news.tvbs.com.tw/entertainment/2929889",
+          "https://style.udn.com/style/story/8090/9237953"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "Bella 回顾她的银幕造型时，写到观众对较紧实的身形和清楚肌肉线条的观察。未将体重或日常训练换算成分数。",
+        "sources": [
+          "https://style.udn.com/style/story/8090/9237953"
+        ]
+      }
+    }
   },
   {
     "id": "a-lin",
@@ -1131,7 +1342,17 @@
         "publisher": "TVBS 女人我最大",
         "summary": "第37届金曲奖红毯报道特别提到她腰际轮廓从礼服圆环间显现，称赞她的身体曲线和整体体态。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "TVBS 台北小巨蛋演出的报道及《自由时报》后来的封面报道均指出长腿；开衩裙、包臀高腰裙都会拉长画面中的下身，两篇没有直接比较腿长与躯干。",
+        "sources": [
+          "https://news.tvbs.com.tw/entertainment/2753933",
+          "https://istyle.ltn.com.tw/amp/article/40359"
+        ]
+      }
+    }
   },
   {
     "id": "sana-minatozaki",
@@ -1219,19 +1440,20 @@
     ],
     "textEstimates": {
       "vertical": {
-        "grade": 3,
-        "note": "THE FIRST TIMES（2025-10-24）点评秋冬短裙造型，点出膝以下修长并引述对腿长占比的评价；NEWSIS（2026-10-02）报道米兰街头的另一组短裙照片，也称长腿令整体比例突出。坐姿、裙长和鞋型都会影响观感，报道没有测量腿长。",
+        "grade": 4,
+        "note": "THE FIRST TIMES 在秋冬短裙造型中具体指出膝下修长，并记录观众对腿身比例的称赞；NEWSIS 在另一组米兰街头照片中也突出长腿。以两个场合的视觉比例估分。",
         "sources": [
           "https://www.thefirsttimes.jp/news/0000709038/",
           "https://www.newsis.com/view/NISX20261002_0003812001"
         ]
       },
       "muscle": {
-        "grade": 3,
-        "note": "Kstyle（2024-05-06）点评纱夏公开的拍摄花絮，指出她腹部肌肉紧实；韩国《每日经济》Star Today（2026-07-07）报道《Harper’s Bazaar》夏季拍摄，具体点出腹部两道纵向肌肉线条。两次均只涉及腹部，拍摄时是否收紧腹部没有记录。",
+        "grade": 4,
+        "note": "Kstyle 在 2024 年拍摄花絮中点出腹肌紧实；2026 年夏季杂志拍摄中，Star Today 也具体指出两道清楚的纵向腹肌，THE FIRST TIMES 对同一次拍摄另有记录。",
         "sources": [
           "https://kstyle.com/article.ksn?articleNo=2239357",
-          "https://www.mk.co.kr/news/hot-issues/12091968"
+          "https://www.mk.co.kr/news/hot-issues/12091968",
+          "https://www.thefirsttimes.jp/news/0000843481/"
         ]
       }
     }
@@ -1320,7 +1542,24 @@
         "publisher": "WEB ザテレビジョン",
         "summary": "她两年后分享短连衣裙造型时，报道点出腿部的修长轮廓，也赞赏锁骨到胸口的线条。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 3,
+        "note": "All About 的黑色短裙报道和《WEB ザテレビジョン》的短连衣裙报道都写到腿部线条，后者特别称赞修长感。报道没有直接量取腿长，也未定量比较躯干。",
+        "sources": [
+          "https://news.allabout.co.jp/articles/o/74576/",
+          "https://thetv.jp/news/detail/1320834/"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "THE FIRST TIMES 在两人短片报道中区分了名井南和朴志效，单独描述名井南在短上衣下腹肌线条紧实，并收录相应观众评价。",
+        "sources": [
+          "https://www.thefirsttimes.jp/news/0000461754/"
+        ]
+      }
+    }
   },
   {
     "id": "sakura-miyawaki",
@@ -1417,7 +1656,17 @@
         "publisher": "Kstyle",
         "summary": "她在 iHeartRadio 音乐节后发布纪念照，报道特别点出收窄的腰线和清晰的腹肌。"
       }
-    ]
+    ],
+    "textEstimates": {
+      "muscle": {
+        "grade": 4,
+        "note": "Kstyle 在 iHeartRadio 音乐节后发布的照片中具体写到她的腹肌；《朝鲜日报》在稍后另一组巡演后生活照中，也明确描述腹部纵向分明的两道线。",
+        "sources": [
+          "https://kstyle.com/article.ksn?articleNo=2284319",
+          "https://ekr.chosunonline.com/m/svc/article.html?contid=2026101480178"
+        ]
+      }
+    }
   },
   {
     "id": "kazuha-nakamura",
@@ -1522,11 +1771,19 @@
     ],
     "textEstimates": {
       "vertical": {
-        "grade": 3,
-        "note": "ABEMA TIMES（2025-11-25）报道东京巨蛋演出时，记录观众对一叶腿长的评论；《体育首尔》日本版（2026-06-18）在红色短裤造型中也记录了对腿长和整体比例的称赞。只取对腿长的描述，表演动作与造型会改变观感，两篇均未提供同口径测量。",
+        "grade": 4,
+        "note": "ABEMA TIMES 在东京巨蛋演出中记录观众专门赞赏腿长；《体育首尔》日本版在另一场合的红色短裤造型中同样记录了长腿及全身比例的评价，只计身体观感。",
         "sources": [
           "https://times.abema.tv/articles/-/10210521",
           "https://sportsseoulweb.jp/star_topic/id=151999"
+        ]
+      },
+      "muscle": {
+        "grade": 4,
+        "note": "THE FIRST TIMES 在 2025 年镜前近照中明确指出肚脐两侧的纵向腹肌；《日刊体育》在 2026 年另一组公开照片中，也指出腹肌起伏突出并记录观众回应。",
+        "sources": [
+          "https://www.thefirsttimes.jp/news/0000615755/",
+          "https://www.nikkansports.com/entertainment/news/202605280001610.html"
         ]
       }
     }
@@ -1631,7 +1888,41 @@
     "researchSources": [
       "https://www.iq.com/actor-info/%E6%9D%A8%E5%B9%82-yang-mi-200072305?lang=zh_cn",
       "https://ent.sina.com.cn/z/v/2016-10-22/doc-ifxwztru6883312.shtml"
-    ]
+    ],
+    "textEstimates": {
+      "vertical": {
+        "grade": 4,
+        "note": "2024 年民视在高跟鞋品牌活动中点评了她修长的腿部；联合报在 2026 年另一组迷你裤日常造型中也特别指出她的长腿。高跟鞋与服装会影响观感，报道未给腿长实测。",
+        "sources": [
+          "https://www.ftvnews.com.tw/news/detail/2024424W0092",
+          "https://style.udn.com/style/story/8065/9658821"
+        ]
+      },
+      "waistHip": {
+        "grade": 3,
+        "note": "2024 年 1 月，新浪作者阳光八卦君在微博之夜的红毯评论中具体称赞她穿旗袍时的腰臀比例。另有上海活动评论认为礼服的紧腰和薄纱裙摆令腰臀转折显得突兀，穿衣观感存在差异。",
+        "sources": [
+          "https://k.sina.com.cn/article_1225899402_4911bd8a00101sgf1.html",
+          "https://yule.360.com/detail/4954409"
+        ]
+      },
+      "bust": {
+        "grade": 4,
+        "note": "NOWnews 在戛纳首映中直接描述了现场照的胸前弧线，指出工作室图对外缘作过修改；联合报在另一组街头造型中亦指出贴身上衣下侧面胸部轮廓突出。",
+        "sources": [
+          "https://www.nownews.com/news/6435573",
+          "https://style.udn.com/style/story/8065/9658821"
+        ]
+      },
+      "sCurve": {
+        "grade": 4,
+        "note": "联合报在 2025 年维密红毯报道中直接以 S 型形容她的整体轮廓；2026 年刊出的 360 娱乐评论在回顾另一套蓝色旗袍时，也具体描述胸前、收腰与臀后起伏。属于穿衣状态下的文字估评。",
+        "sources": [
+          "https://style.udn.com/style/story/8065/9073295",
+          "https://yule.360.com/detail/5161404"
+        ]
+      }
+    }
   },
   {
     "id": "kuo-shu-yao",
@@ -1764,6 +2055,24 @@
       "https://www.mirrormedia.mg/story/20260112ent013",
       "https://www.cna.com.tw/news/amov/202511070223.aspx",
       "https://piaofang.maoyan.com/i/celebrity/3548/intro"
-    ]
+    ],
+    "textEstimates": {
+      "bust": {
+        "grade": 4,
+        "note": "民视 2024 年街拍报道描述方领开口处可见的饱满上围轮廓；2025 年的训练报道点出贴身上衣下的胸前起伏，《镜报》在电视剧专访时也谈及她的上围特点。",
+        "sources": [
+          "https://www.4gtv.tv/article/2024092310000015",
+          "https://www.ftvnews.com.tw/news/detail/2025513W0529",
+          "https://www.mirrordaily.news/story/40831"
+        ]
+      },
+      "muscle": {
+        "grade": 3,
+        "note": "民视在健身房短片的说明中明确指出她上身线条紧实。镜头拍于用力时，因此只就报道所描述的外形作一般估评。",
+        "sources": [
+          "https://www.ftvnews.com.tw/news/detail/2025513W0529"
+        ]
+      }
+    }
   }
 ]

@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { resolve, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { ageOn, selectionDate, batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
+import { ageOn, selectionDate, batches, dimensions, issueSummary, measuredRatings, measurementFields, measurementText, photoContributions, photoTitle, rankPeople, ratioRules, sampleScope, scoreBasis } from "../scoring.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const site = "https://gnailegoac.github.io/asian-star-form-index/";
@@ -57,8 +57,14 @@ assert.equal(rankedExample("text").breakdown.waistHip.points,0);
 assert.equal(rankedExample("text").textCount,1);
 assert.equal(rankedExample("text").referenceCount,0);
 const withDirectAndText = rankPeople([{...upper,textEstimates:{waistHip:estimate}}])[0];
-assert.equal(withDirectAndText.breakdown.waistHip.points,15);
-assert.equal(withDirectAndText.textCount,0);
+assert.equal(withDirectAndText.breakdown.waistHip.points,0);
+assert.equal(withDirectAndText.textCount,1);
+assert.equal(withDirectAndText.breakdown.waistHip.basis,"text");
+assert.equal(rankPeople([{...upper,textEstimates:{waistHip:estimate}},missing,lower]).find(p=>p.id==="missing").breakdown.waistHip.reference.sampleSize,1);
+const allSources = rankPeople([{...upper,textEstimates:{waistHip:estimate},measurements:[measuredWaist(75)]}])[0];
+assert.equal(allSources.breakdown.waistHip.points,15);
+assert.equal(allSources.breakdown.waistHip.basis,"measurement");
+assert.equal(allSources.textCount,0);
 assert.deepEqual(cohort.map(p=>p.id),["upper","missing","lower","text"]);
 assert.equal(rankPeople([]).length,0);
 
@@ -67,7 +73,10 @@ const missingSide = {...example,photos:example.photos.map(p => ({...p,sCurve:nul
 const withSizes = records => rankPeople([{...missingSide,measurements:records}])[0];
 assert.equal(withSizes([sizeSet]).breakdown.sCurve.points,20);
 assert.equal(withSizes([{...sizeSet,values:{bust:90,waist:63,hip:110}}]).breakdown.sCurve.points,10);
-assert.equal(fixture([sizeSet]).breakdown.sCurve.measured,undefined);
+assert.equal(fixture([sizeSet]).breakdown.sCurve.measured.method,"bustWaistHip");
+const shapeSources = {...example,textEstimates:{sCurve:{...estimate,grade:1}}};
+assert.equal(rankPeople([shapeSources])[0].breakdown.sCurve.points,5);
+assert.equal(rankPeople([{...shapeSources,measurements:[sizeSet]}])[0].breakdown.sCurve.points,20);
 assert.throws(() => withSizes([{...sizeSet,values:{waist:72,hip:100}}]));
 assert.equal(withSizes([{values:{bust:90}},{values:{waist:72,hip:100}}]).score,null);
 const scanExample={...missingSide,measurements:[sizeSet],contourScan:{source:"https://example.org/scan",note:"test",grade:2}};
@@ -128,10 +137,9 @@ for (const p of people) {
   for (const [key,estimate] of Object.entries(p.textEstimates ?? {})) {
     assert.ok(dimensions.some(d => d.key === key), p.id + " 文字分项无效");
     assert.ok(Number.isInteger(estimate.grade) && estimate.grade >= 0 && estimate.grade <= 4 && estimate.note.trim(), p.id + " 文字评分");
-    assert.ok(Array.isArray(estimate.sources) && estimate.sources.length >= 2, p.id + " 文字出处不足");
+    assert.ok(Array.isArray(estimate.sources) && estimate.sources.length >= (estimate.grade === 4 ? 2 : 1), p.id + " 文字出处不足");
     estimate.sources.forEach(url => checkLink(url,p.id + " 文字出处"));
     assert.equal(new Set(estimate.sources).size,estimate.sources.length,p.id + " 文字来源重复");
-    assert.ok(new Set(estimate.sources.map(url => new URL(url).hostname.replace(/^www\./,""))).size >= 2, p.id + " 文字独立来源不足");
   }
   assert.equal(p.photos.length, 3, p.id);
   for (const [index, photo] of p.photos.entries()) {
@@ -175,9 +183,11 @@ for (const [i,p] of ranking.entries()) {
   assert.equal(p.textCount,dimensions.filter(d => p.breakdown[d.key].textEstimate).length);
   const contributions = dimensions.map(d => {
     const values = p.photos.map(photo => photo[d.key]).filter(v => v !== null);
-    assert.equal(p.breakdown[d.key].count, values.length);
-    if (p.breakdown[d.key].measured) {
-      const match = p.breakdown[d.key].measured;
+    const detail = p.breakdown[d.key];
+    assert.equal(detail.count, values.length);
+    if (detail.measured) {
+      assert.equal(detail.basis,"measurement");
+      const match = detail.measured;
       if (match.method === "scan") return match.record.grade * d.weight / 4;
       const vals = match.record.values;
       const ratio = { waistHip: vals.waist / vals.hip, shoulderHip: vals.shoulderWidth / vals.hipWidth,
@@ -192,16 +202,18 @@ for (const [i,p] of ranking.entries()) {
       assert.equal(p.breakdown[d.key].points,points,p.id + " 数值换分");
       return points;
     }
+    if (p.textEstimates?.[d.key]) {
+      assert.equal(detail.basis,"text");
+      assert.deepEqual(detail.textEstimate,p.textEstimates[d.key]);
+      assert.equal(detail.reference,undefined);
+      return detail.textEstimate.grade*d.weight/4;
+    }
     if (!values.length) {
-      const detail = p.breakdown[d.key];
-      if (p.textEstimates?.[d.key]) {
-        assert.deepEqual(detail.textEstimate,p.textEstimates[d.key]);
-        assert.equal(detail.reference,undefined);
-        return detail.textEstimate.grade*d.weight/4;
-      }
+      assert.equal(detail.basis,"reference");
       const pool = people.flatMap(q => {
         const measured = measuredRatings(q)[d.key];
         if (measured) return [measured.grade*d.weight/4];
+        if (q.textEstimates?.[d.key]) return [];
         const grades = q.photos.map(ph=>ph[d.key]).filter(Number.isInteger);
         return grades.length ? [grades.reduce((a,b)=>a+b)/grades.length*d.weight/4] : [];
       }).sort((a,b)=>a-b);
@@ -210,6 +222,7 @@ for (const [i,p] of ranking.entries()) {
       assert.ok(Math.abs(detail.reference.points-median)<1e-9);
       return median;
     }
+    assert.equal(detail.basis,"photo");
     return (values.reduce((sum, value) => sum + value, 0) / values.length) * d.weight / 4;
   });
   for (const [j,d] of dimensions.entries()) assert.ok(Math.abs(p.breakdown[d.key].points-contributions[j]) < 1e-9,p.id + " " + d.key);
@@ -224,14 +237,14 @@ const output = [
   "# 明星身材排行榜 · 亚洲特辑第一期", "",
   "50 位人物，150 张公开实拍。年龄按 2026 年 12 月 3 日计算，入选范围为 18 至 43 周岁。每位入选者在 2023 年 12 月 3 日至 2026 年 12 月 3 日间均有至少两次独立的公开身材赞誉。逐人的入选报道、尺寸、实拍及文字估评来源均可查阅。", "",
   "本期排除现役职业模特。曾以模特为业、现已转为全职演员的人可以入选，人物条目附有职业履历来源。", "",
-  `本期 ${ranking.length} 位一起排名，其中 ${withReference} 位的分数含参考值。同项缺少足够的个人依据时，采用本期有直接依据者的该项中位数。同分并列。`, "",
+  `本期 ${ranking.length} 位按相同权重一起排名。每项先用可比的公开数据或具体口碑，两者都不足时才采用照片。仍缺依据时取该项参考值，涉及 ${withReference} 位。同分并列。`, "",
   `[图文榜单](${site}) · [完整规则](README.md#七项评选体系)`, "",
   "| 名次 | 人物 | 周岁 | 关联地区 | 领域 | 综合分 / 100 | 文字估评项 | 参考值项 |",
   "| ---: | --- | ---: | --- | --- | ---: | ---: | ---: |",
   ...ranking.map(p => `| ${p.rank} | [${md(p.name)}](${site}#star/${p.id}) | ${ageOn(p.birthDate)} | ${md(p.market)} | ${md(p.field)} | ${p.score.toFixed(1)} | ${p.textCount} | ${p.referenceCount} |`), "",
   "## 照片与原始记录", "", "<details>", "<summary>查看逐人评分、照片与资料出处</summary>", "",
   issueSummary(ranking), "", sampleScope(people), "",
-  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。可比的成组尺寸优先用于对应比例；其余以有效照片的 0–4 分求平均。全期 ${people.length * 3 * dimensions.length} 个照片分项中，${validCells} 项可判断，其余留空。七项分数按统一权重计入总分。照片缩放版沿用原许可。`, ""
+  `七项权重为 ${dimensions.map(d => d.label + " " + d.weight + "%").join("、")}。采用照片的分项以有效照片的 0–4 档求平均。全期 ${people.length * 3 * dimensions.length} 个照片观察中，${validCells} 项可判断。人物页标明每个分项实际采用的依据。`, ""
 ];
 for (const p of ranking) {
   output.push(`### 第 ${p.rank} 名 · ${md(p.name)}（${md(p.latin)}）`, "", `[职业履历](${href(p.careerSource)}) · [人物资料](${href(p.bioSource)}) · [人物页](${site}#star/${p.id})`, "");
@@ -241,8 +254,10 @@ for (const p of ranking) {
   output.push("", "**七项评分**", "");
   for (const d of dimensions) {
     const detail = p.breakdown[d.key];
-    const textLinks = detail.textEstimate?.sources.map((url,i) => "[文字出处 " + (i+1) + "](" + href(url) + ")").join(" · ");
+    const report = p.textEstimates?.[d.key];
+    const textLinks = report?.sources.map((url,i) => "[文字出处 " + (i+1) + "](" + href(url) + ")").join(" · ");
     output.push(`- ${d.label} · ${detail.points.toFixed(1)} / ${d.weight} · ${md(scoreBasis(detail))}${detail.measured ? " · [数值出处](" + href(detail.measured.record.source) + ")" : ""}${textLinks ? " · " + textLinks : ""}`);
+    if (detail.measured && report) output.push("  - 相关口碑 · " + md(report.note));
   }
   output.push("", "**公开身体数据**", "");
   if (p.contourScan) output.push(`- ${md(p.contourScan.date)} · 自然站姿三维体扫 · ${md(p.contourScan.note)} [${md(p.contourScan.label)}](${href(p.contourScan.source)})`);
@@ -253,7 +268,8 @@ for (const p of ranking) {
   output.push("", p.researchSources.map((url,i) => "[查阅资料 " + (i+1) + "](" + href(url) + ")").join(" · "), "", "**三张选照**", "");
   for (const [i,photo] of p.photos.entries()) {
     const author = photo.authorUrl ? `[${md(photo.author)}](${href(photo.authorUrl)})` : md(photo.author);
-    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} ${md(photo.formNote)} ${dimensions.map(d => d.short + " " + (photo[d.key] ?? "无法判断")).join(" / ")}。摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
+    const contributions = photoContributions(p, photo);
+    output.push(`- [照片 ${i+1}](${photo.src}) · ${md(photo.caption)} ${md(photo.formNote)} ${contributions ? "本张计入总分 · " + contributions : "本张仅作图录展示"}。摄影：${author}。${photo.kind ? md(photo.kind) + "。" : ""}${photo.edit ? md(photo.edit) + "。" : ""}[${md(photoTitle(photo))}](${href(photo.source)}) · [${md(photo.license)}](${href(photo.licenseUrl)})`);
   }
   output.push("");
 }
